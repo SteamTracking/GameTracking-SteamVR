@@ -6066,7 +6066,7 @@ c:\buildslave\steamvr_rel_win64\build\src\vrlink\driver_vrlink\hmd.cpp:3483
 c:\buildslave\steamvr_rel_win64\build\src\vrlink\driver_vrlink\hmdd3d11.cpp:1443
 c:\buildslave\steamvr_rel_win64\build\src\vrlink\driver_vrlink\hmdd3d11.cpp:1519
 c:\buildslave\steamvr_rel_win64\build\src\vrlink\driver_vrlink\steamvrlink.cpp
-c:\buildslave\steamvr_rel_win64\build\src\vrlink\driver_vrlink\videonvenc.cpp:1435
+c:\buildslave\steamvr_rel_win64\build\src\vrlink\driver_vrlink\videonvenc.cpp:1551
 cACertificate
 cAoption requires an argument -- %c
 cAudBufAvg
@@ -8562,6 +8562,7 @@ number literal
 number overflow parsing '
 number too large
 nvEncDestroyEncoder() failed to destroy\n
+nvEncInitializeEncoder failed with %d with motion hints, retrying without them
 nvEncodeAPI64.dll
 nvapi_QueryInterface
 nvapi_pepQueryInterface

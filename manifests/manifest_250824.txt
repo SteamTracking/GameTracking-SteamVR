@@ -1,6 +1,6 @@
 Content Manifest for Depot 250824 
 
-Manifest ID / date     : 3569234662327032344 / 11/26/2026 18:57:01 
+Manifest ID / date     : 221554093702792564 / 11/30/2026 23:59:06 
 Total number of files  : 3587 
 Total number of chunks : 3557 
 Total bytes on disk    : 700744906 
@@ -8,7 +8,7 @@ Total bytes compressed : 367725152
 
 
           Size Chunks File SHA                                 Flags Name
-            12      1 d50f2aa46211177c63acf8ea2be124818d00e5ed     0 bin/version.txt
+            12      1 1406dde3f934ceb4eb151b0af5a0424b59c3527d     0 bin/version.txt
              0      0 0000000000000000000000000000000000000000    40 content/vrmonitor/demoloop
          34709      1 f7557b27d169b830a48321e3760e38e08e771172     0 content/vrmonitor/demoloop/card_aperture.png
          21464      1 b32ccaa0cd6d5d8b4acbdb11ea0c28bfe2791d0d     0 content/vrmonitor/demoloop/card_archery.png
@@ -926,7 +926,7 @@ Total bytes compressed : 367725152
           5707      1 44f43289f6e2f1f15b3f8c778e6687289206db10     0 drivers/lighthouse/resources/webinterface/images/pairingui/vive_wand_callouts.svg
           6043      1 7ecb337cfd5795f7e0ff416225080f05797c35a4     0 drivers/lighthouse/resources/webinterface/images/pairingui/vive_wand_callouts_text.svg
              0      0 0000000000000000000000000000000000000000    40 drivers/lighthouse/resources/webinterface/libraries
-        325014      1 683a4cc93ca0cf7706bd342c4b87dd1392c60635     0 drivers/lighthouse/resources/webinterface/libraries/libraries~782e4a39d.js
+        325014      1 d6479e40450fe9e9a08445368a5e7a058772d10a     0 drivers/lighthouse/resources/webinterface/libraries/libraries~782e4a39d.js
              0      0 0000000000000000000000000000000000000000    40 drivers/lighthouse/resources/webinterface/localization
           2643      1 f66cc2854a5164eb744d3b632b039659cb5c273b     0 drivers/lighthouse/resources/webinterface/localization/lighthouse_web_brazilian.json
           3753      1 06a8a651bf900cae9f77708ae450207b00153f9b     0 drivers/lighthouse/resources/webinterface/localization/lighthouse_web_bulgarian.json
@@ -956,8 +956,8 @@ Total bytes compressed : 367725152
           2873      1 8c4d7efbb7b1d73b8001765ae5c3999801ef0613     0 drivers/lighthouse/resources/webinterface/localization/lighthouse_web_turkish.json
           3570      1 df5830bbf45f712892f465b9485cc3555d0e3afb     0 drivers/lighthouse/resources/webinterface/localization/lighthouse_web_ukrainian.json
           3107      1 9720cf264a2f461590a5801d66acd1a650631599     0 drivers/lighthouse/resources/webinterface/localization/lighthouse_web_vietnamese.json
-          1622      1 2f7eeaccb9ae5c82d3e95a54ff96bcc567ae9c90     0 drivers/lighthouse/resources/webinterface/pairing.html
-       1247198      2 4647d3c7bbc7c5d096a812f7b3f99ecce8260fb0     0 drivers/lighthouse/resources/webinterface/pairing.js
+          1622      1 225c3670ec88d3509c27ce5443d6a7f649a7855f     0 drivers/lighthouse/resources/webinterface/pairing.html
+       1247198      2 d46cfd6576e2d9a3ae60284f6a615441e4019ce2     0 drivers/lighthouse/resources/webinterface/pairing.js
          21742      1 787df7b3fa16a276eb9f08474609b91613d5fef3     0 drivers/lighthouse/resources/webinterface/third_party_legal_notices_web.txt
              0      0 0000000000000000000000000000000000000000    40 drivers/null/bin
            136      1 22eb5482a4d344a6fe9a4ac2298639a76ce841a9     0 drivers/null/driver.vrdrivermanifest
@@ -3052,21 +3052,21 @@ Total bytes compressed : 367725152
            985      1 e40938f3cce2387e1b2d9b22056e66574f508731     0 resources/webinterface/console/console_colors.js
           2021      1 bd3b80338a12c2e5f06e6ec8d22f157cbde8060b     0 resources/webinterface/console/index.html
              0      0 0000000000000000000000000000000000000000    40 resources/webinterface/dashboard
-          2562      1 3f9ee8a6ea6a41e17ca28a418048b064abf0b9a4     0 resources/webinterface/dashboard/bindingcallouts.html
-         27322      1 4db505ab7a40e99b3895bf89f5807ae306ba83f6     0 resources/webinterface/dashboard/bindingcallouts.js
-         21921      1 6a28ec08799231ee735c94a42cc8fd4d3966d764     0 resources/webinterface/dashboard/chunk~0d3b9ff33.js
-         35874      1 06309c16d76e1797072732a65c94304f7bc3d573     0 resources/webinterface/dashboard/chunk~1a88854fa.js
-        257822      1 0d226b207d8275d4d14f64e5c6a39783985acb40     0 resources/webinterface/dashboard/chunk~2e670652e.js
-         13827      1 6a21760527728b16838e3bc658fc1f9e5289d3d3     0 resources/webinterface/dashboard/chunk~336cd93ad.js
-         14568      1 75d2c458125dce452c30395398e35ceb4b05e33a     0 resources/webinterface/dashboard/chunk~56fe39318.js
-         10152      1 1378fcc15a56e370c506baf32fdaefaa2af549ea     0 resources/webinterface/dashboard/chunk~5c2db6fe6.js
-         10172      1 0b313c71dea363dd97a6d054e8e0c9f145fa7258     0 resources/webinterface/dashboard/chunk~7f75cbff5.js
-        691131      1 8857c37185ec357d075ea839eedcf8c5bcaf08f4     0 resources/webinterface/dashboard/chunk~8012d0c89.js
-         21921      1 fa5ba36a0dd63a57626d28bb779f64f09becc12c     0 resources/webinterface/dashboard/chunk~b7706121d.js
-         86750      1 648c2a0e1552639f1751ca8e077e07207b0d4adf     0 resources/webinterface/dashboard/chunk~bd288592d.js
-         37787      1 00eedd87f397d183028d6aa06a30b000c9a3be4b     0 resources/webinterface/dashboard/chunk~edeac9135.js
-          2396      1 cdcad3d65cf7c5b7ea2f25930a745abe63b701c2     0 resources/webinterface/dashboard/controllerbinding.html
-        309650      1 54c757e222a90a320691a5cd851019520140d258     0 resources/webinterface/dashboard/controllerbindingui.js
+          2562      1 8175ae367bf9252c7fa1100dd51cbbb0deeff2af     0 resources/webinterface/dashboard/bindingcallouts.html
+         27322      1 4cfe4abd40e68c0585ab3e084180dd12f49af928     0 resources/webinterface/dashboard/bindingcallouts.js
+         21921      1 78a7944a6a93c4d1804ae82c25b571ec1276b494     0 resources/webinterface/dashboard/chunk~0d3b9ff33.js
+         35874      1 cb091e66feab13e87244d05f9cf0f95ea7795415     0 resources/webinterface/dashboard/chunk~1a88854fa.js
+        257822      1 cbd58e9ae159211fcc51048f2afe9b5ad0522ae3     0 resources/webinterface/dashboard/chunk~2e670652e.js
+         13827      1 04a20069626c137bc7954961514d333f843b1267     0 resources/webinterface/dashboard/chunk~336cd93ad.js
+         14568      1 1c891b3abdfff90e1b37625526c7e3ceb5381731     0 resources/webinterface/dashboard/chunk~56fe39318.js
+         10152      1 d40187bfd38012511724dcada84df47ffed8e06d     0 resources/webinterface/dashboard/chunk~5c2db6fe6.js
+         10172      1 825d1f91cb727983e68e6a01968322a0180339ae     0 resources/webinterface/dashboard/chunk~7f75cbff5.js
+        691131      1 f8cfb8c22a4d5e0f33bc19685bf539854bc3d61d     0 resources/webinterface/dashboard/chunk~8012d0c89.js
+         21921      1 6ea1b7ca2d0d2377102bf3e19cbb7e72eecd8f51     0 resources/webinterface/dashboard/chunk~b7706121d.js
+         86750      1 4d5f29354e681835d08f91b2b7fc7b308225141f     0 resources/webinterface/dashboard/chunk~bd288592d.js
+         37787      1 1cb43c65ea63cd44c46e712c1b1e38461c3db303     0 resources/webinterface/dashboard/chunk~edeac9135.js
+          2396      1 584b089050b9ea8410387ac6e996be62f0f6d588     0 resources/webinterface/dashboard/controllerbinding.html
+        309650      1 de6cb4c0b72c383a62412bc16a073fdce2af7d45     0 resources/webinterface/dashboard/controllerbindingui.js
              0      0 0000000000000000000000000000000000000000    40 resources/webinterface/dashboard/css
          22285      1 c8524f296a642b2d10171107e00b96da327247bf     0 resources/webinterface/dashboard/css/chunk~66c0d1388.css
          64359      1 05b47ffe0601ca9abc3651a0db3c672c1c0aed7a     0 resources/webinterface/dashboard/css/chunk~93a8598f9.css
@@ -3078,8 +3078,8 @@ Total bytes compressed : 367725152
          17597      1 e3b16742bf9efd42c8537543cf82f6952d3d39e0     0 resources/webinterface/dashboard/css/settings_desktop.css
           7434      1 db11f3b87380bee0b79208e94b38568de0f05ab9     0 resources/webinterface/dashboard/css/systemreportviewer.css
          12493      1 050a1a65767ddc95e632a0c3e45ce6b75aa4c416     0 resources/webinterface/dashboard/css/systemui.css
-          2469      1 c7391525b11775126a68f53649f8366bfc31cfdc     0 resources/webinterface/dashboard/debugcommands.html
-         14350      1 5cf01f6e68c2033b5274300bb055ece156b84e29     0 resources/webinterface/dashboard/debugcommands.js
+          2469      1 63cd4ce46b86ad3bea671ee83a15aa6f764db9be     0 resources/webinterface/dashboard/debugcommands.html
+         14350      1 ad0889d9e2b48ac5abd9591e53e1bdc4b2def72d     0 resources/webinterface/dashboard/debugcommands.js
              0      0 0000000000000000000000000000000000000000    40 resources/webinterface/dashboard/images
         161535      1 be0971632f9eeb21c69f21bca2e07b94e7689489     0 resources/webinterface/dashboard/images/appimage_default.png
           4488      1 c34f552b150f52c5b54a17a9542b356797653b6b     0 resources/webinterface/dashboard/images/appimage_default_portrait.png
@@ -3286,8 +3286,8 @@ Total bytes compressed : 367725152
           2694      1 9ffc0fa19e2a436b6e40a667a55aa6bc392a1e8f     0 resources/webinterface/dashboard/images/vrkeyboard/shift.png
           1779      1 5556d5b252131a74fc73ad0f4e4b4fbf39ca413f     0 resources/webinterface/dashboard/images/vrkeyboard/symbols.png
           2372      1 4ade0a5e8df8a980597e0d56ecf739dda27691d1     0 resources/webinterface/dashboard/images/vrkeyboard/textinput_touchpointer.png
-          2628      1 eb8cc7641719c7368cc79fec790dfffadcea4e27     0 resources/webinterface/dashboard/keyboard.html
-         25448      1 faf87ddba3bb0997466724c3529d63c5b37e1b44     0 resources/webinterface/dashboard/keyboard.js
+          2628      1 bbd87ee57f031b97be179e527a140268415f4b63     0 resources/webinterface/dashboard/keyboard.html
+         25448      1 7140f8fca2c429275dd3d4669988d788cbb88637     0 resources/webinterface/dashboard/keyboard.js
              0      0 0000000000000000000000000000000000000000    40 resources/webinterface/dashboard/keyboards
           3481      1 53406bba10a649542c44da02b3e69e2c4cb3541f     0 resources/webinterface/dashboard/keyboards/layout_base_overlay.json
           7074      1 2fe200da46cbf0660aa2daae3a52cfaf749a9138     0 resources/webinterface/dashboard/keyboards/layout_brazilian_overlay.json
@@ -3309,17 +3309,17 @@ Total bytes compressed : 367725152
           7065      1 24ed81cb282a08a0c670f4762d9d5cc67f0b3412     0 resources/webinterface/dashboard/keyboards/layout_turkish_overlay.json
           7123      1 af317dd439c8c7bff954a1de199a988fbd588541     0 resources/webinterface/dashboard/keyboards/layout_ukranian_overlay.json
              0      0 0000000000000000000000000000000000000000    40 resources/webinterface/dashboard/libraries
-         13241      1 b585cc6bc7aad2570db0b11250cf162658864c0d     0 resources/webinterface/dashboard/libraries/libraries~2f4d5a466.js
-         13241      1 367a8045b216533f8a3e6026c92f90866b0ca265     0 resources/webinterface/dashboard/libraries/libraries~384a8a9f6.js
-         13241      1 83ed92f2b47e9896e201f30496c6d49b12707ac6     0 resources/webinterface/dashboard/libraries/libraries~462078e7f.js
-         13241      1 05aff43c8e3d30371322aae4f02d07e19f1862b5     0 resources/webinterface/dashboard/libraries/libraries~7316aad94.js
-        160399      1 168ad3b0cebd777ad8c32cb0208c28c7390d11b2     0 resources/webinterface/dashboard/libraries/libraries~8012d0c89.js
-         15832      1 87bbfd82da7f5c8175a3b8e9a52b6705526037b3     0 resources/webinterface/dashboard/libraries/libraries~837d8d061.js
-        152426      1 f18be6bcffae74014dc079525952e242c88955ae     0 resources/webinterface/dashboard/libraries/libraries~989880c99.js
-         13241      1 5a83a67ef4eb9bd6bd4944091926e71a685923b9     0 resources/webinterface/dashboard/libraries/libraries~b09699436.js
-         13241      1 543eeb07003f10690d0b68548b85c1254c5074ee     0 resources/webinterface/dashboard/libraries/libraries~d57015099.js
-         57352      1 c22968cefe592733335a6cf36ff37d43e07846c8     0 resources/webinterface/dashboard/libraries/libraries~e59f90316.js
-         61424      1 a0f73c4266eb85899942c19c328b6e1541452c77     0 resources/webinterface/dashboard/libraries/libraries~f9de2b6b6.js
+         13241      1 fe0b7b7dcfbb255a07ddb7fa2ab7235764639fa2     0 resources/webinterface/dashboard/libraries/libraries~2f4d5a466.js
+         13241      1 65d07bdd987b06aa510b536c2cda700d18716b12     0 resources/webinterface/dashboard/libraries/libraries~384a8a9f6.js
+         13241      1 9df8878e01d6ed47763f24f9046cddefe7d07dd3     0 resources/webinterface/dashboard/libraries/libraries~462078e7f.js
+         13241      1 ad1d9ce58b315aa68cca14a646a2722d3e2aae20     0 resources/webinterface/dashboard/libraries/libraries~7316aad94.js
+        160399      1 ff7997498ac38d60614fd0429d8abd0281d07d6c     0 resources/webinterface/dashboard/libraries/libraries~8012d0c89.js
+         15832      1 00193c4e7c10950cbbf8d630e269482208dc6427     0 resources/webinterface/dashboard/libraries/libraries~837d8d061.js
+        152426      1 1c1754a0b3e7434c2c23d23ececb6a394545f6a6     0 resources/webinterface/dashboard/libraries/libraries~989880c99.js
+         13241      1 f8d2498ffbede6feadbbde70374e3f77b5796f8a     0 resources/webinterface/dashboard/libraries/libraries~b09699436.js
+         13241      1 70925dc9397dc8d89b3a6fa1a818ab2f5cd478dd     0 resources/webinterface/dashboard/libraries/libraries~d57015099.js
+         57352      1 58280ba137c4cd7aaf9dee39a320267ce26de590     0 resources/webinterface/dashboard/libraries/libraries~e59f90316.js
+         61424      1 8f943c948f6e4fb6eb601aeb7c190a7a9b2cf999     0 resources/webinterface/dashboard/libraries/libraries~f9de2b6b6.js
              0      0 0000000000000000000000000000000000000000    40 resources/webinterface/dashboard/localization
          41530      1 eaa1b90aad257e631b90c1d31ed7bfab7ceea22a     0 resources/webinterface/dashboard/localization/bindingui_brazilian.json
          58319      1 c4357419b3577e1987576d735f2828c624c325c2     0 resources/webinterface/dashboard/localization/bindingui_bulgarian.json
@@ -3433,12 +3433,12 @@ Total bytes compressed : 367725152
           4041      1 f1d7a222f5030d71ee1530ac44d04d58d589bea9     0 resources/webinterface/dashboard/localization/webhelper_turkish.json
           5069      1 a263c91f0ea8e86d8ab78e33812d4b5c29486661     0 resources/webinterface/dashboard/localization/webhelper_ukrainian.json
           4254      1 68f090a1656fbcd410073ec5620a2766d51379f3     0 resources/webinterface/dashboard/localization/webhelper_vietnamese.json
-          2471      1 06f5a5ada2717907b3cbca5194efcde9a45e3d49     0 resources/webinterface/dashboard/messageoverlay.html
-         18192      1 04bbb2fc8a3909da189425abd4b0bd2a027f54a5     0 resources/webinterface/dashboard/messageoverlay.js
-          2744      1 f003741c871a3d80809681835c340e9d20130429     0 resources/webinterface/dashboard/notificationtoast.html
-          3402      1 1ed4400dd5624c6c52f7ac910fab59787139853c     0 resources/webinterface/dashboard/notificationtoast.js
-          2741      1 be23d3abf29a3e3f0ef7e4e9108a94297d5dcb5d     0 resources/webinterface/dashboard/settings_desktop.html
-          2550      1 c111ec04b46220e9c390b8874b8259a939ca154d     0 resources/webinterface/dashboard/settings_desktop.js
+          2471      1 c8af374d05a4781c20b28a54d02482a1bd3aba6b     0 resources/webinterface/dashboard/messageoverlay.html
+         18192      1 2c42303a73ca3c77b07291d13ce358bd444c2ca7     0 resources/webinterface/dashboard/messageoverlay.js
+          2744      1 99e100b430b5a073177999c311c2a1ca73d311a2     0 resources/webinterface/dashboard/notificationtoast.html
+          3402      1 1ef45c861a6b9b694384318d6d1751ff5fecc6ac     0 resources/webinterface/dashboard/notificationtoast.js
+          2741      1 fef174642cd33daae61560913c60f5b3b9e6ee86     0 resources/webinterface/dashboard/settings_desktop.html
+          2550      1 976013dcff2043acf8c90a8ce7a30505928ba6d0     0 resources/webinterface/dashboard/settings_desktop.js
              0      0 0000000000000000000000000000000000000000    40 resources/webinterface/dashboard/sounds
         151956      1 caf6737eafb496dc300b7d7e0ec7a9e8f87f799e     0 resources/webinterface/dashboard/sounds/activation.wav
         118218      1 7641783cfac973ee2cd4bde3825e50dce3947e6b     0 resources/webinterface/dashboard/sounds/activation_change_fail.wav
@@ -3491,10 +3491,10 @@ Total bytes compressed : 367725152
        2089014      2 e57e3548b85061188a27d73ef3f6c222db732d61     0 resources/webinterface/dashboard/suggestions/russian_compiled_words.dict
        1899183      2 ea052b25ca43011621259565e168992670d09030     0 resources/webinterface/dashboard/suggestions/spanish_compiled_words.dict
        1844461      2 ba84b935f9aef2457d8e030f3e97ab663924c442     0 resources/webinterface/dashboard/suggestions/swedish_compiled_words.dict
-          1845      1 07e2df5142990bb1709363b3ba95f1e4f243e714     0 resources/webinterface/dashboard/systemreportviewer.html
-         17308      1 83bb7789b3fe1caa463dae850f7b4b33c3db6618     0 resources/webinterface/dashboard/systemreportviewer.js
-          2626      1 3700081f659c078b711ad881a3095f4ad9a25f0c     0 resources/webinterface/dashboard/systemui.html
-        348967      1 20b69142079b628a998550c57ab1b7a1853b306a     0 resources/webinterface/dashboard/systemui.js
+          1845      1 7819ef40a612e96f5e69cbd8a61238765173b1d1     0 resources/webinterface/dashboard/systemreportviewer.html
+         17308      1 5825533194af78174f0f35e14d67c73b8cf8a3c7     0 resources/webinterface/dashboard/systemreportviewer.js
+          2626      1 8f664e7dc391f934a34ef2caca5945ac9f83d781     0 resources/webinterface/dashboard/systemui.html
+        348967      1 4b0c910db4d49468eb81f1a07efc90fb7fe1b6c3     0 resources/webinterface/dashboard/systemui.js
           1406      1 57477c2180cc7b6b9e3064a46cf8da4ad7555540     0 resources/webinterface/favicon.ico
              0      0 0000000000000000000000000000000000000000    40 resources/webinterface/fonts
              0      0 0000000000000000000000000000000000000000     0 resources/webinterface/fonts/empty.dir

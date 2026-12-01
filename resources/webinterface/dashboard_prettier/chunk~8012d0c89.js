@@ -1,4 +1,4 @@
-var CLSTAMP = "11280111";
+var CLSTAMP = "11288001";
 (self.webpackChunkvrwebui = self.webpackChunkvrwebui || []).push([
   [305],
   {
@@ -6704,7 +6704,7 @@ var CLSTAMP = "11280111";
           }),
           l.createElement(v.WZ, {
             label: (0, p.we)("#Settings_VersionInfo_WebpackBuildTime"),
-            value: new Date(1795717871e3).toLocaleString() + "",
+            value: new Date(1796081291e3).toLocaleString() + "",
           }),
           l.createElement(v.WZ, {
             label: (0, p.we)("#Settings_VersionInfo_SteamVRHmdTrackingInfo"),

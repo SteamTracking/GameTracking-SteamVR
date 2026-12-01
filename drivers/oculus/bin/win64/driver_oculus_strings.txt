@@ -727,6 +727,7 @@ Program Files
 QueryPerformanceCounter
 QueryPerformanceFrequency
 RPCRT4.dll
+RSDS
 RaiseException
 ReadbackTexture Resolve
 ReadbackTexture Staging

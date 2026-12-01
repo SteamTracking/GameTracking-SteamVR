@@ -1,17 +1,17 @@
 Content Manifest for Depot 250821 
 
-Manifest ID / date     : 2620903481036118920 / 11/26/2026 18:56:28 
+Manifest ID / date     : 1883760736391025034 / 11/30/2026 23:58:33 
 Total number of files  : 685 
 Total number of chunks : 1615 
-Total bytes on disk    : 1211755051 
-Total bytes compressed : 454868608 
+Total bytes on disk    : 1211757099 
+Total bytes compressed : 454870272 
 
 
           Size Chunks File SHA                                 Flags Name
-       4386456      5 a2a5bbb2c6e597f13aec4fcd90789cadfb0787c5     0 bin/vrclient.dll
-          1450      1 d2aa356c02dfd666b261562a0589f3371be16dbd     0 bin/vrclient.dll.sig
-       5731480      6 ab29997c0c186f967c9011f88d7983fd5de55d4c     0 bin/vrclient_x64.dll
-          1450      1 a41be52ab017bd465a906afdce781662dd97ef5c     0 bin/vrclient_x64.dll.sig
+       4386456      5 13a4ddccb925241db61854c8d1acf4bcf0ec1f33     0 bin/vrclient.dll
+          1450      1 5099a90298d43b339b90e2618e5453fd355f7b13     0 bin/vrclient.dll.sig
+       5731480      6 a498dabfcb5e1ae8bc648470a312a6667b091c3d     0 bin/vrclient_x64.dll
+          1450      1 b66d50b0b03fb5c019e803186fa16dcb0ca4a3ac     0 bin/vrclient_x64.dll.sig
        2498048      3 27cf54129f561270bc5ecb0d762f6ca65a72c206     0 bin/vrwebhelper/win64/cefclient.exe
        1619456      2 33f6e8b18773b00c354bdba9d5b9d4e638b0895c     0 bin/vrwebhelper/win64/cefsimple.exe
         681785      1 970648389f20e19a53c6e26029d9532e98b0429c     0 bin/vrwebhelper/win64/chrome_100_percent.pak
@@ -85,7 +85,7 @@ Total bytes compressed : 454868608
         483559      1 6bc30b6529069df8c76672c9e0e0ec6697e566e7     0 bin/vrwebhelper/win64/locales/zh-TW.pak
        2294424      3 8f71636659d1563b6bb61175749ecfb8c78de026     0 bin/vrwebhelper/win64/msdia140.dll
         548504      1 17324be4b791b0b4e802785237f5b4a80aaa6202     0 bin/vrwebhelper/win64/msvcp140.dll
-        837784      1 6ea9f6665db4454427c922911106d29cf5c93978     0 bin/vrwebhelper/win64/openvr_api.dll
+        837784      1 0f34cf6f246041d84d47dce798fd8a95e747a68d     0 bin/vrwebhelper/win64/openvr_api.dll
        8669955     11 82906962ef4c658dd46e9556000c47ba03212b36     0 bin/vrwebhelper/win64/resources.pak
        1077200      2 3b54db23cb00cfeb385b223dab5834784752c352     0 bin/vrwebhelper/win64/SDL2.dll
         301928      1 0c67ff54afa0e53f82659abeeea0d8ab1dcad1ed     0 bin/vrwebhelper/win64/steam_api64.dll
@@ -96,8 +96,8 @@ Total bytes compressed : 454868608
       16662680     16 88d73633ab46b1e3110e02fa1371ef3263bee096     0 bin/vrwebhelper/win64/VkLayer_khronos_validation.dll
        5307032      6 0fe7bdf0f6e0e43c6e03f78f43d28311b1eb5269     0 bin/vrwebhelper/win64/vk_swiftshader.dll
            106      1 9c06735c31cec00600fd763a92f8112d085bd12a     0 bin/vrwebhelper/win64/vk_swiftshader_icd.json
-       2095256      2 a4b5f6f97ce5ee4f1524c7884af4d97d9b91e4ce     0 bin/vrwebhelper/win64/vrwebhelper.exe
-          1450      1 ca789ad65b31e25ca95eb445d12c40cacb9953c2     0 bin/vrwebhelper/win64/vrwebhelper.exe.sig
+       2095256      2 4e151db362afc767100ee3a3bcad9b6351bc723d     0 bin/vrwebhelper/win64/vrwebhelper.exe
+          1450      1 08663d55077a767f94d891e40c90f9cd2a694bcd     0 bin/vrwebhelper/win64/vrwebhelper.exe.sig
         963736      1 2c3d9d12253b3e9fc7ae81dde7dee421efa88157     0 bin/vrwebhelper/win64/vulkan-1.dll
         163104      1 b687d48e4b63cc632dacc13dce5b6b153b7536d2     0 bin/win32/audio.dll
         376096      1 d87f362c4ab51c0be44b626d2021223d22c3beee     0 bin/win32/crashhandler.dll
@@ -107,8 +107,8 @@ Total bytes compressed : 454868608
        2056704      2 f10dc15d4db5b9eb3501ebcb62cdbbd5b70aa0db     0 bin/win32/icuin54.dll
        1214240      2 43f604801117b0583dde283407fe6fc6ac4eb9a7     0 bin/win32/icuuc.dll
        1425408      2 646037efe371b911e791cdab50db257f1e8d525f     0 bin/win32/icuuc54.dll
-       4573848      5 6f5a68e477ed504cb3018187ed767d212e619d18     0 bin/win32/imagetool.dll
-          1450      1 5cccd4823179d42e8b8af458ffab7747e411bd66     0 bin/win32/imagetool.dll.sig
+       4573848      5 3a8d4aea839a1fb9b1531b3f25f728414069b8c1     0 bin/win32/imagetool.dll
+          1450      1 8d0302a810059537784d88bcf19a1c065bfeb9fc     0 bin/win32/imagetool.dll.sig
        2396672      3 1525c00138d226e58e0785d0dcb9efff5c21cd5d     0 bin/win32/libavcodec-56.dll
         479744      1 458464b431b5d23e2ac64ade16bb23c74f95cf19     0 bin/win32/libavformat-56.dll
         332800      1 8931fe6b4014838e4afa2db8de93d66e3a33ad44     0 bin/win32/libavresample-2.dll
@@ -117,25 +117,25 @@ Total bytes compressed : 454868608
         440320      1 e12800f2bf9e09e6ae9dda5ac2f4b775781993f2     0 bin/win32/mss32.dll
         421200      1 79bcaad3714433e01c7f153b05b781f8d7cb318d     0 bin/win32/msvcp100.dll
         773968      1 4e880fc7625ccf8d9ca799d5b94ce2b1e7597335     0 bin/win32/msvcr100.dll
-        533656      1 f7fa4e4d3000e5c445ee70108da7dcf7033a82c8     0 bin/win32/nrfserlib.dll
-          1450      1 97593e55e0f523d111d53c19627aa256adcdb1b6     0 bin/win32/nrfserlib.dll.sig
-        632472      1 f1e9a2941a17c2fbdff2a4964a8a81fc82306089     0 bin/win32/openvr_api.dll
-        151704      1 06337748abb4d2fa338bf8720626db2cf8332059     0 bin/win32/removeusbhelper.exe
-          1450      1 8253f1aac7e20712dc26b07c7ed69777cf43e877     0 bin/win32/removeusbhelper.exe.sig
+        533656      1 1e91503fa3753bcfcd7aceebd4f0620d191f3722     0 bin/win32/nrfserlib.dll
+          1450      1 672dec5dede83c8bf778ab4d9b8246f73320c13d     0 bin/win32/nrfserlib.dll.sig
+        632472      1 4efcd09a2d4d04c1d5a725a0397392c3474a302c     0 bin/win32/openvr_api.dll
+        151704      1 c78b92d6235ea0c48b506a9ba13d2af4a89b7764     0 bin/win32/removeusbhelper.exe
+          1450      1 3b7646efa9235d9919421bddee9c6f278de8f008     0 bin/win32/removeusbhelper.exe.sig
         898000      1 d3ee802766ee8a9e6666b30c5842deb667953c7b     0 bin/win32/SDL2.dll
         268136      1 a45a97d3cc60792df9946bccbba5e095d033e2ec     0 bin/win32/steam_api.dll
         278208      1 68fdbed948d51b909c405a4c5cbc9df05cfa5ad4     0 bin/win32/tier0_s.dll
         317216      1 b3a6e1cbd3cfb0159e69724e6abcbef2a0132f12     0 bin/win32/tier0_vr.dll
        4950304      5 b94701a8a994b6bd1c53873807477556ab3ef8c8     0 bin/win32/v8.dll
        2548512      3 45e7ecd243376d8a5888011d0806e612e6739e2f     0 bin/win32/video.dll
-        267928      1 6a2a98d6bae364eab2c5e134dad8248f398aa0a8     0 bin/win32/vivelinklib.dll
-          1450      1 3754481700d3b421bde9ba8d458d9aa8e9a1b774     0 bin/win32/vivelinklib.dll.sig
-        622744      1 206f7918cfe960d856e4a627f10f01f732b4f45a     0 bin/win32/vrpathreg.exe
-          1450      1 c4a0e40b9daca7710c19b7c3f8b1ce8d5fcd55c6     0 bin/win32/vrpathreg.exe.sig
-         35480      1 7aa8431206f509fb6b11589c710b8cf2a2c9167b     0 bin/win32/vrserverhelper.exe
-          1450      1 71cb22c998988a0dd44ebc0b21a5a6c81a237065     0 bin/win32/vrserverhelper.exe.sig
-        172184      1 55f0ed73288c8edfbcbee95ffdc0b3580c9d8089     0 bin/win32/vrurlhandler.exe
-          1450      1 41e0d3aaab7fe7de15523e9fc1a2601e949d26fc     0 bin/win32/vrurlhandler.exe.sig
+        267928      1 ca1f16512e75f22f061304c197f9e97c84d001e5     0 bin/win32/vivelinklib.dll
+          1450      1 3c42bdc055f86e2ec3ac01a833bbf6d77027a158     0 bin/win32/vivelinklib.dll.sig
+        622744      1 683ceef8e07021d35365b92387f1ce62a334dd4d     0 bin/win32/vrpathreg.exe
+          1450      1 322600603e9658dcdd6fe9a7c99fc0d68a0c847f     0 bin/win32/vrpathreg.exe.sig
+         35480      1 e438a31db20d665c5c7f0872abb09b51add2e1bb     0 bin/win32/vrserverhelper.exe
+          1450      1 9a67d61d61d6999209da79936cb215f070ffe8e8     0 bin/win32/vrserverhelper.exe.sig
+        172184      1 b066cbaa1473e72ecad38421f1cf85a535c4136e     0 bin/win32/vrurlhandler.exe
+          1450      1 1318795be41d3b72f5635b75afd19a4edd93c7ab     0 bin/win32/vrurlhandler.exe.sig
         266944      1 5d214815518e0825f432dbd77966653c9fdff479     0 bin/win32/vstdlib_s.dll
         317216      1 61e0847261ee822e041577ad93ea7fadf3713f84     0 bin/win32/vstdlib_vr.dll
              0      0 0000000000000000000000000000000000000000    40 bin/win64/audio
@@ -166,16 +166,16 @@ Total bytes compressed : 454868608
          83456      1 2a22475e6f6d08a88b628eb183df9ff9446e310e     0 bin/win64/imageformats/qwbmpd.dll
         371712      1 dd614c6f6ca52c2bc56fb2ba084945d79be32ecf     0 bin/win64/imageformats/qwebp.dll
         793088      1 f97679079ee0243f5625dcb215e3a96eaf554f33     0 bin/win64/imageformats/qwebpd.dll
-       5296280      6 02a29e6a6affd98daa41c1521a94cfdb77b57a00     0 bin/win64/imagetool.dll
-          1450      1 e0f5245bf236eef1c82981e6db125ad1daf18812     0 bin/win64/imagetool.dll.sig
+       5296280      6 d40579f8c8a48a96b477a3815a903d76c7c87dd8     0 bin/win64/imagetool.dll
+          1450      1 ef36c34b52ec492c0e326c7a3c993fa367c2fdb6     0 bin/win64/imagetool.dll.sig
         608080      1 a0b6de44255ce7bfade9a5b559dd04f2972bfdc8     0 bin/win64/msvcp100.dll
         829264      1 50db750522b9630757f91b53df377fd4ed4e2d66     0 bin/win64/msvcr100.dll
-        679064      1 18ba735254a4d71ae1327af33b9cf8320bc7b32d     0 bin/win64/nrfserlib.dll
-          1450      1 5a4959d5188469f9657424bc538ab9e5f32da804     0 bin/win64/nrfserlib.dll.sig
-        837784      1 6ea9f6665db4454427c922911106d29cf5c93978     0 bin/win64/openvr_api.dll
-        419992      1 11169cb6aba668ddbff8407e9bf390760d045290     0 bin/win64/openxr_loader.dll
-        308888      1 6368695ff4ce4ff86b2b07f7fd04a7818092f094     0 bin/win64/overlay_viewer.exe
-          1450      1 396f5d0d317c316fc566377263bb731a8421faab     0 bin/win64/overlay_viewer.exe.sig
+        679064      1 5220ecf4c6799849271d03f978097319f0dccba1     0 bin/win64/nrfserlib.dll
+          1450      1 52a4c8b429b7d2e92357908171e70de43cb784af     0 bin/win64/nrfserlib.dll.sig
+        837784      1 0f34cf6f246041d84d47dce798fd8a95e747a68d     0 bin/win64/openvr_api.dll
+        419992      1 df03c2772a5f2e6aa4f3a52384e3bf7beaebe7d1     0 bin/win64/openxr_loader.dll
+        308888      1 70ee4cc9024fc851b705a8ff44cc3e536a7233cf     0 bin/win64/overlay_viewer.exe
+          1450      1 aaa63c407e11495fd020bd800c00a9c1a0b6f5fb     0 bin/win64/overlay_viewer.exe.sig
              0      0 0000000000000000000000000000000000000000    40 bin/win64/platforms
          35328      1 2c902b10a86a0b2168c27818938abaccedfdad45     0 bin/win64/platforms/qminimal.dll
         102400      1 14e8774c04357ace3f3fd0acbf05cb311ab3824c     0 bin/win64/platforms/qminimald.dll
@@ -183,8 +183,8 @@ Total bytes compressed : 454868608
        1281024      2 17de51f09e2cacf5d698952d7a857a4d9f3c72c8     0 bin/win64/platforms/qoffscreend.dll
        1178112      2 12f3dd3d8438ec073ec413595e06e65a1b8903b5     0 bin/win64/platforms/qwindows.dll
        2510848      3 0c4d6e9bf3fe4c365c7fdef456aea4045cbda0fa     0 bin/win64/platforms/qwindowsd.dll
-        661656      1 d6d4c2bc062689509e29d8c7aa340846bf45abfb     0 bin/win64/prism.dll
-          1450      1 0a61851c570513186c2a567d1332d4bb741a5f44     0 bin/win64/prism.dll.sig
+        661656      1 28ef30a32d2aa27fd3fe248d782c1609adcaaed2     0 bin/win64/prism.dll
+          1450      1 7fd645e916925f8f73e2819df3bff46ceabc0d3a     0 bin/win64/prism.dll.sig
        5677568      6 e0cec60a865631c64647497038398f8d4e031a93     0 bin/win64/Qt5Core.dll
        5945856      6 45c967a76971c309e3439635e64f00e86d3940e5     0 bin/win64/Qt5Gui.dll
         746496      1 e1f0c414c5863c520b7852c94a9ce2cf62e265da     0 bin/win64/Qt5Multimedia.dll
@@ -192,111 +192,111 @@ Total bytes compressed : 454868608
        2890752      3 4756cbe485af6b5cc09a22aa6b4100ee93bd8f0c     0 bin/win64/Qt5Network.dll
         327168      1 9daed7734d71dd3793ad658b7a402b011c906644     0 bin/win64/Qt5OpenGL.dll
        5520896      6 fdf9999635e1183208379342a2596a7f13708f23     0 bin/win64/Qt5Widgets.dll
-        195224      1 25d3c0b2eb787b269d1d5412e8506d5dc64fd64a     0 bin/win64/removeusbhelper.exe
-          1450      1 bd8d232545b5dc8779279105eb2334ecdc07b8e8     0 bin/win64/removeusbhelper.exe.sig
-         38552      1 fa61f4619e916e315abe4317cba2ba58d38c97a9     0 bin/win64/restarthelper.exe
-          1450      1 73707c4bedd0b0f0defd48431ceee5b148ea0939     0 bin/win64/restarthelper.exe.sig
+        195224      1 2bf7905176c60a101d7c29061488871b93adc54e     0 bin/win64/removeusbhelper.exe
+          1450      1 3e4cf123137a85685f2abcde60698dccc131463c     0 bin/win64/removeusbhelper.exe.sig
+         38552      1 d385f7ed0edd5075284b3a38ff819459fb639db7     0 bin/win64/restarthelper.exe
+          1450      1 bff3cfee4a580cf2547b323910a40d4bdae170c9     0 bin/win64/restarthelper.exe.sig
        1077200      2 3b54db23cb00cfeb385b223dab5834784752c352     0 bin/win64/SDL2.dll
         301928      1 0c67ff54afa0e53f82659abeeea0d8ab1dcad1ed     0 bin/win64/steam_api64.dll
         333736      1 a5ae475b77fe75b47dd09e3d83f018c9d7dcf0cb     0 bin/win64/tier0_s64.dll
-        337048      1 f5b574ce5db63b3eb10c60696909f11223f55e3e     0 bin/win64/vivelinklib.dll
-          1450      1 f289c06e6c3eb3b624875741102c41bcb63153a7     0 bin/win64/vivelinklib.dll.sig
-        999064      1 72df7130b865f778c593bcf9a6739a654fc8cd1e     0 bin/win64/vrcmd.exe
-          1450      1 3e984ae929012378655139a6cd350c47ac203c18     0 bin/win64/vrcmd.exe.sig
-       3946136      4 1635f86c3d55db153935a6b541e1d9a65c68da5a     0 bin/win64/vrcompositor.exe
-          1450      1 8a92c36dc5a24356c2372ff3fe739539daa01c1f     0 bin/win64/vrcompositor.exe.sig
-        260248      1 61d6859435c8b627b0ae90ef47fdf4cd04379559     0 bin/win64/vrdashboard.exe
-          1450      1 a71e4cf80f966c408066e2bd5128e6e2c47ad5c0     0 bin/win64/vrdashboard.exe.sig
-        222360      1 28ec718cb65752c724b0953d28de52e21725a015     0 bin/win64/vrdesktop.dll
-          1450      1 cb3e1ed91669208aa75d6996ff803348969ea77a     0 bin/win64/vrdesktop.dll.sig
-        273048      1 378b14125bd05446bbbaeb370664e5d06a629a93     0 bin/win64/vrdesktop_graphics_capture.dll
-          1450      1 d6f144384d771246a60a816d06b5cef559b6f436     0 bin/win64/vrdesktop_graphics_capture.dll.sig
-       3209880      4 9027058bde4eb69ccf4272dcfab857c1399b5b81     0 bin/win64/vrmonitor.exe
-          1450      1 14d7806fef90cab2a588e4dc31c77340d54b2034     0 bin/win64/vrmonitor.exe.sig
-        840856      1 a75eb5ddf621d764c8f3d83998fa0207484560ee     0 bin/win64/vrpathreg.exe
-          1450      1 d10e8b567c1e95ae3b1d910a28765ec5d3bb78fb     0 bin/win64/vrpathreg.exe.sig
-        362136      1 e9d412149192c29efc246cb1be4dff93d8442359     0 bin/win64/vrprismhost.exe
-          1450      1 9ca37833223afbd20128627241d923a51b37aeab     0 bin/win64/vrprismhost.exe.sig
-       4890264      5 11b0b240c13fdeb34956682e526ca40b392c3787     0 bin/win64/vrserver.exe
-          1450      1 cc5ff50ca0e4b222dd84ea550a949a96ae616c87     0 bin/win64/vrserver.exe.sig
-         37528      1 28792e4eb2175275055cd6796d561aca76f8c9b6     0 bin/win64/vrserverhelper.exe
-          1450      1 7d1b9ae76d6c89e1723f4c48352a7f5e58119ddf     0 bin/win64/vrserverhelper.exe.sig
-       2325144      3 ff4eb2d68250b2def4524d95f3874b9f2776a747     0 bin/win64/vrservice.exe
-          1450      1 e20aad55e10c4b672e73b3680fa31e8a847e7587     0 bin/win64/vrservice.exe.sig
-        257176      1 035f25edd2142f66906c19175306ece83cd6e5b0     0 bin/win64/vrstartup.exe
-          1450      1 f4df508feac1018840223104681365cc0e9b150f     0 bin/win64/vrstartup.exe.sig
+        337048      1 5bb76ac248aa77d03f6d1117f731ae209f2a27c2     0 bin/win64/vivelinklib.dll
+          1450      1 7bad3044a5f17a5bb57f7b7116f546217477a05a     0 bin/win64/vivelinklib.dll.sig
+        999064      1 51f21d8f029465aa290f9439094ef3f25badefc5     0 bin/win64/vrcmd.exe
+          1450      1 f06481332d2b69345a849f323ac9c82579fa89f7     0 bin/win64/vrcmd.exe.sig
+       3946136      4 b6364b9ded9a70f9f771f90f4a04a4aa58f86984     0 bin/win64/vrcompositor.exe
+          1450      1 6da125b2ea54401f1df302da5ffec37f4eeccc36     0 bin/win64/vrcompositor.exe.sig
+        260248      1 b9dd13ffb255e2d3577d7591c0466771932a1ecb     0 bin/win64/vrdashboard.exe
+          1450      1 d89e1301c3a2df4c194381406cdabb3449911f40     0 bin/win64/vrdashboard.exe.sig
+        222360      1 697a6af982bd0e8ba5ca804e163a588281aac6bc     0 bin/win64/vrdesktop.dll
+          1450      1 f7a5ae5918838387bdc77b9077c507c78a29d560     0 bin/win64/vrdesktop.dll.sig
+        273048      1 1b0773fc7f187e5a1092a3415f0582a4d7dc2695     0 bin/win64/vrdesktop_graphics_capture.dll
+          1450      1 5094cbf1457b1269ee68a6b279955b0cea3b9196     0 bin/win64/vrdesktop_graphics_capture.dll.sig
+       3209880      4 3b95072f6cb810b825b805642b5b279d8bb3e550     0 bin/win64/vrmonitor.exe
+          1450      1 2eadc839a7d8f3a76666f3c7c7359912a2283a42     0 bin/win64/vrmonitor.exe.sig
+        840856      1 28dd2af38a7f637b09f42710a7ab70fb2f32a578     0 bin/win64/vrpathreg.exe
+          1450      1 1ab12557b17008a97ca4e8f28130f141139339a6     0 bin/win64/vrpathreg.exe.sig
+        362136      1 57716209a59bebb349a5de2b5c0e80c3db2f4d52     0 bin/win64/vrprismhost.exe
+          1450      1 141d91ef1de3943affaeda36cac1ba9863291272     0 bin/win64/vrprismhost.exe.sig
+       4890264      5 059e583c5c931cf268437d4a03291af31624f121     0 bin/win64/vrserver.exe
+          1450      1 20d2b0ee9bbe323dfa68d32a877d8c5befb98aaf     0 bin/win64/vrserver.exe.sig
+         37528      1 9ba371c6bb9aa1cc643e53b7c2e3544b4af931eb     0 bin/win64/vrserverhelper.exe
+          1450      1 7346e0aec71efa21cde50081600216284936e802     0 bin/win64/vrserverhelper.exe.sig
+       2325144      3 cdb2b855ea1206f60929d6007436fdec6744b9ae     0 bin/win64/vrservice.exe
+          1450      1 1be0eaa1272d7b92c8f91fb6b01556b255972d78     0 bin/win64/vrservice.exe.sig
+        257176      1 f5475ca245623eec6a5d3fbe48bb370d9bda6289     0 bin/win64/vrstartup.exe
+          1450      1 7481ce52bbf67ae1eed28df1216732d4430941ef     0 bin/win64/vrstartup.exe.sig
         106496      1 dfda2f90fac30ebd2d3aa1cab9bac0958f7dbd65     0 bin/win64/vrtest_api_x64.dll
-        219800      1 79f4d754b2d10de3e3ef85d568f9991302d65b8d     0 bin/win64/vrurlhandler.exe
-          1450      1 2b8cb4219f106a77f37269152dd28106b53c0fb5     0 bin/win64/vrurlhandler.exe.sig
+        219800      1 87c815954b15e2294b385129158de9dde3cd649c     0 bin/win64/vrurlhandler.exe
+          1450      1 360d5d4a68104a47744bc045ca116511c944f65d     0 bin/win64/vrurlhandler.exe.sig
         324008      1 f977a9d1fdc3219539c36bbd02451e4956c1a376     0 bin/win64/vstdlib_s64.dll
-         75416      1 30e767b473c56bffd08c019e4182eac2d3845e7a     0 bin/win64/winrtdisplay.dll
-          1450      1 e2686c55a4720f1ec4c6615ebf2b2a87332ea131     0 bin/win64/winrtdisplay.dll.sig
-         49304      1 c4050a635e5bda8e19646ce29289c61c61cc5172     0 drivers/gamepad/bin/win32/driver_gamepad.dll
-          1450      1 9c178885332f1ebb738712f406c38b814c39895a     0 drivers/gamepad/bin/win32/driver_gamepad.dll.sig
-         54936      1 4c80ba9b2773240cd069ab6c6cc1545d4b6161a9     0 drivers/gamepad/bin/win64/driver_gamepad.dll
-          1450      1 b1daaa324b9116f4588dd6a6d5c5af7421973708     0 drivers/gamepad/bin/win64/driver_gamepad.dll.sig
-        168088      1 11593193daea54b936e0dfd629bbb52c3b5716d6     0 drivers/lighthouse/bin/win32/aitcamlib.dll
-          1450      1 e41233f675993004ed876c1b749061bff4233ef7     0 drivers/lighthouse/bin/win32/aitcamlib.dll.sig
+         75416      1 acc3cc49dfa56276b070ad38131ea998da19ee68     0 bin/win64/winrtdisplay.dll
+          1450      1 d9ba3762fac622a24212cc586e554eb178dc4617     0 bin/win64/winrtdisplay.dll.sig
+         49304      1 97d15e5893579d6183d8a50e740caa7da175389f     0 drivers/gamepad/bin/win32/driver_gamepad.dll
+          1450      1 a0347b41dec8d355da1a0cb2d129574a0138c390     0 drivers/gamepad/bin/win32/driver_gamepad.dll.sig
+         54936      1 64a93ef67347d14b60457fc4888b7c3cd008547a     0 drivers/gamepad/bin/win64/driver_gamepad.dll
+          1450      1 52a0b389a1a7aa355fe0ef0a70949b36d3e392c2     0 drivers/gamepad/bin/win64/driver_gamepad.dll.sig
+        168088      1 77f0e23f18ad3552ca766eed8b65e8c788109bc3     0 drivers/lighthouse/bin/win32/aitcamlib.dll
+          1450      1 44dfe31f9fa85f236b458b2295a45f8fb77a7ad1     0 drivers/lighthouse/bin/win32/aitcamlib.dll.sig
         322560      1 1046d0e850053772cb73507ce6e15b364af34d07     0 drivers/lighthouse/bin/win32/AitH264Capture.dll
         167936      1 1a8b690adeddee3ef185cd1bad1a7db1af619779     0 drivers/lighthouse/bin/win32/AitUVCExtApi.dll
-       2149016      3 792afda9ebbb4be0179c56c37b44d89055f0741d     0 drivers/lighthouse/bin/win32/driver_lighthouse.dll
-          1450      1 01bd0f4b6fd82eebea3c7dbc2e7eef3a2431b845     0 drivers/lighthouse/bin/win32/driver_lighthouse.dll.sig
+       2149016      3 6c944351cd5421c10f204812a4990e1bf274073b     0 drivers/lighthouse/bin/win32/driver_lighthouse.dll
+          1450      1 8ff6c0c669c247c990118c4e8f003b02b6cae415     0 drivers/lighthouse/bin/win32/driver_lighthouse.dll.sig
         114176      1 44cc9bf6c9e539d5c992b26ccbf9a2064bc39ff5     0 drivers/lighthouse/bin/win32/EZDUMP.ax
         136192      1 6dfeea5ef31778dd719cde5c6a8d0da0570d33a2     0 drivers/lighthouse/bin/win32/VideoSinkFilter.ax
-        487576      1 3d183fbecb298b0662f8563ffae0e54306343645     0 drivers/lighthouse/bin/win32/vrcamera_api.dll
-          1450      1 dfb44036e98b9c05b222cb3b882875e44a9e6d23     0 drivers/lighthouse/bin/win32/vrcamera_api.dll.sig
-        198296      1 b6523657e828e196424bbedb78e96f8dec47432a     0 drivers/lighthouse/bin/win64/aitcamlib.dll
-          1450      1 d7fad621ff81704feca94bf2440cddd6086c3410     0 drivers/lighthouse/bin/win64/aitcamlib.dll.sig
+        487576      1 1811294fabfc7d82999ca8eb3cac877093830e38     0 drivers/lighthouse/bin/win32/vrcamera_api.dll
+          1450      1 815b720f223b2950017536060a0c8d290dcaa5e5     0 drivers/lighthouse/bin/win32/vrcamera_api.dll.sig
+        198296      1 e21baab53a5014d070106b7b193053e0c9262404     0 drivers/lighthouse/bin/win64/aitcamlib.dll
+          1450      1 0e73c6d1cee6ee481b44eb094b852c3e5ac011e7     0 drivers/lighthouse/bin/win64/aitcamlib.dll.sig
        2597376      3 6330265da37b0705ae6d10857d26ae1f9d715dcd     0 drivers/lighthouse/bin/win64/AitH264Capture.dll
          94720      1 81d04150a17cee6cbef114c63f8284d26143319c     0 drivers/lighthouse/bin/win64/AitUVCExtApi.dll
        6910464      7 00695192ec254e777bb6d0510c7f58768f569de1     0 drivers/lighthouse/bin/win64/ArcturusPerception.dll
-       2756248      3 30665ecd24e3d054b20381d61ddb89489d085e9f     0 drivers/lighthouse/bin/win64/driver_lighthouse.dll
-          1450      1 13a25162470909793221835ff9432f0bf52ac0fb     0 drivers/lighthouse/bin/win64/driver_lighthouse.dll.sig
+       2756248      3 5bc9f4901cbcef09d75b7e4ac877f10babf4611b     0 drivers/lighthouse/bin/win64/driver_lighthouse.dll
+          1450      1 eaf035e3e65af0e0469fb00c4ab120203d8e5f71     0 drivers/lighthouse/bin/win64/driver_lighthouse.dll.sig
          77824      1 70731f9ec92d64e737638fdce449c3d6d7172ad1     0 drivers/lighthouse/bin/win64/EZDUMP.ax
          77312      1 07493b194262e1badb49c6f9ea74c2194b5ed447     0 drivers/lighthouse/bin/win64/VideoSinkFilter.ax
-        682648      1 c7fe141a75bd142cefdd5942bec9f00bbc083025     0 drivers/lighthouse/bin/win64/vrcamera_api.dll
-          1450      1 aac3410e3ea7dfb5a5244056c0041f7d6bfb403e     0 drivers/lighthouse/bin/win64/vrcamera_api.dll.sig
-         35480      1 411580b03854ba05795f65a120c0a7b6e32caa62     0 drivers/null/bin/win32/driver_null.dll
-          1450      1 f90a16642fff884a188f676c5f51a1d8905bf9e7     0 drivers/null/bin/win32/driver_null.dll.sig
-         38040      1 8a907e656830d4829bf3c4d7d3585b736d4ec152     0 drivers/null/bin/win64/driver_null.dll
-          1450      1 54f7b5355d929db802180b6e8112e20dfad60f24     0 drivers/null/bin/win64/driver_null.dll.sig
-        722584      1 5e64b6177ff9b99a768d2b7b9543076a58902317     0 drivers/oculus/bin/win32/driver_oculus.dll
-          1450      1 b1823aa60404a837a7e0d51266f23e0eeefbdd63     0 drivers/oculus/bin/win32/driver_oculus.dll.sig
+        682648      1 d3a5ddb2b7f7a448f304ddc67c8ff8f6a1a0f4f4     0 drivers/lighthouse/bin/win64/vrcamera_api.dll
+          1450      1 13cd942e00e8d16461f298ef80c4a90254792976     0 drivers/lighthouse/bin/win64/vrcamera_api.dll.sig
+         35480      1 ec6661afb87d063c661e093e33acac82408c6a0c     0 drivers/null/bin/win32/driver_null.dll
+          1450      1 dc542d0d5e163a7e771120dd562f3ce90a8c3d4b     0 drivers/null/bin/win32/driver_null.dll.sig
+         38040      1 7268dc3b7d5804b70ccf928e2ba39b413d560d3b     0 drivers/null/bin/win64/driver_null.dll
+          1450      1 9ccd4768c2353053210e93c90bce56abf67058b4     0 drivers/null/bin/win64/driver_null.dll.sig
+        722584      1 68b35b8343eb25786ca89c3d04475b468ab4c723     0 drivers/oculus/bin/win32/driver_oculus.dll
+          1450      1 6197361d80400510a91d4a19c87c0b54620926f7     0 drivers/oculus/bin/win32/driver_oculus.dll.sig
         898000      1 d3ee802766ee8a9e6666b30c5842deb667953c7b     0 drivers/oculus/bin/win32/SDL2.dll
-        946840      1 4658b0545e9d66c4171134ae5a76adfef2ab0fa7     0 drivers/oculus/bin/win64/driver_oculus.dll
-          1450      1 ca0789a9b8b8b34be3660412ce38ef3eb82646bc     0 drivers/oculus/bin/win64/driver_oculus.dll.sig
+        946840      1 989c9e11d4327776bf420222794372ce053eee37     0 drivers/oculus/bin/win64/driver_oculus.dll
+          1450      1 c0a2290da67a48b7c2673123915fc4fd54a18d05     0 drivers/oculus/bin/win64/driver_oculus.dll.sig
        1077200      2 3b54db23cb00cfeb385b223dab5834784752c352     0 drivers/oculus/bin/win64/SDL2.dll
-         68248      1 c8fc1712ac01041d18f5570c1e150b32071e2359     0 drivers/oculus_legacy/bin/win32/driver_oculus_legacy.dll
-          1450      1 e3e6b5ecfb7661fa55c627baf6f623052ddb86d8     0 drivers/oculus_legacy/bin/win32/driver_oculus_legacy.dll.sig
+         68248      1 4540aa911ab42652f7f20f0a68dbcc76ffc7c2ef     0 drivers/oculus_legacy/bin/win32/driver_oculus_legacy.dll
+          1450      1 820b7e9494feb0c3ae83bc7a8868803fd771cf39     0 drivers/oculus_legacy/bin/win32/driver_oculus_legacy.dll.sig
         778752      1 b3a82f1c5004468cd96ce65a07885bc37858de13     0 drivers/oculus_legacy/bin/win32/SDL2.dll
-         82584      1 1a2951395616d6387b9c926a0a538d2c2a0f8aa8     0 drivers/oculus_legacy/bin/win64/driver_oculus_legacy.dll
-          1450      1 7d6cb514c6a5686240049e40868b7d28b70b6b03     0 drivers/oculus_legacy/bin/win64/driver_oculus_legacy.dll.sig
+         82584      1 f8e8b3300e9e7b776fff4b8daf8a55661be4b536     0 drivers/oculus_legacy/bin/win64/driver_oculus_legacy.dll
+          1450      1 21a931684af83b70a1e6fa665cdea84b3c0c1585     0 drivers/oculus_legacy/bin/win64/driver_oculus_legacy.dll.sig
         979456      1 c7e8f5ff29d876a8762a0db45a6c16a034a77d05     0 drivers/oculus_legacy/bin/win64/SDL2.dll
-        327832      1 4486a7d47c82993fd1cfc3c7fbe65c363efe84e0     0 drivers/prism/bin/win64/driver_prism.dll
-          1450      1 53d5d0af4d6c2322d85ad80dcc2457e97de99726     0 drivers/prism/bin/win64/driver_prism.dll.sig
-      14837400     15 0bc99dd0f56be4ca4f9b29b0f3dfa4654cf087fd     0 drivers/vrlink/bin/win64/driver_vrlink.dll
-          1450      1 360f6123a25a517fd73c51e4febb8f64642e9860     0 drivers/vrlink/bin/win64/driver_vrlink.dll.sig
+        327832      1 0cb8221b2a2f2f5f1a30124b2cb3718a426da984     0 drivers/prism/bin/win64/driver_prism.dll
+          1450      1 6b1ad34608c69756c4aca2d17f92258a17e6fb14     0 drivers/prism/bin/win64/driver_prism.dll.sig
+      14839448     15 fb5f04f60bd66fece195d4755fd6bff79132a7b7     0 drivers/vrlink/bin/win64/driver_vrlink.dll
+          1450      1 d5dc7ae57a93b04d64df1e3bcb9a2bff11aa1f48     0 drivers/vrlink/bin/win64/driver_vrlink.dll.sig
            416      1 30bf44c9d9a06cbd5f2b977ce1f6aa568c1b7182   100 installscript_817940.vdf
-        265880      1 6df4cbde46fab0ee87c4af623743bc03276e9120     0 prism/prism_graphics/bin/win64/prism_graphics.dll
-          1450      1 d9917d8928058b9e4948e852ed17937e5a07b13c     0 prism/prism_graphics/bin/win64/prism_graphics.dll.sig
-         64152      1 fe793d81c7d05398a36f36f7cde760d91333e8b4     0 prism/prism_liquidvr/bin/win64/prism_liquidvr.dll
-          1450      1 aeeac9af37726c9ea51d4a98998d2cff107382ef     0 prism/prism_liquidvr/bin/win64/prism_liquidvr.dll.sig
-        137880      1 629e513077d0dc80ddc3c2d0d7e59843b1aafe1b     0 prism/prism_nvapi/bin/win64/prism_nvapi.dll
-          1450      1 359a2aff7108d65c56d1751db12ff2ee315c8d83     0 prism/prism_nvapi/bin/win64/prism_nvapi.dll.sig
-         80536      1 7ddfc39a5290a1ee9dea798bb5dc39577bb36972     0 prism/prism_vulkandisplay/bin/win64/prism_vulkandisplay.dll
-          1450      1 76528112d04eafe6124798e32d3f73a3861fe995     0 prism/prism_vulkandisplay/bin/win64/prism_vulkandisplay.dll.sig
-         99480      1 c0b70c6e2cdd774a485d9656905ca64fb0402391     0 prism/prism_windowsdisplaycore/bin/win64/prism_windowsdisplaycore.dll
-          1450      1 53b19740b984bca7d9df979e0fc8c4f6519b461c     0 prism/prism_windowsdisplaycore/bin/win64/prism_windowsdisplaycore.dll.sig
+        265880      1 f12ec4fc1542102d8620ce54ab446a98f7d4aaee     0 prism/prism_graphics/bin/win64/prism_graphics.dll
+          1450      1 1efd1b89951a9be38676b34ce61cd34b88e1ade6     0 prism/prism_graphics/bin/win64/prism_graphics.dll.sig
+         64152      1 d8a3f7e6cf7a2b303948eb792db811f26d0af788     0 prism/prism_liquidvr/bin/win64/prism_liquidvr.dll
+          1450      1 72f5e55b64904c9e1a83fbd09dbb80ec18060dd6     0 prism/prism_liquidvr/bin/win64/prism_liquidvr.dll.sig
+        137880      1 f8bbea1e66b3a2c4fe27b66467542be7d0126742     0 prism/prism_nvapi/bin/win64/prism_nvapi.dll
+          1450      1 8264af20c51d0778b62a52abe643c61eef91150b     0 prism/prism_nvapi/bin/win64/prism_nvapi.dll.sig
+         80536      1 8ad19af95c257ed196d1d3eefd8ae6c171cc9b80     0 prism/prism_vulkandisplay/bin/win64/prism_vulkandisplay.dll
+          1450      1 9d4badf2535098492768a58309f3dea156c286c2     0 prism/prism_vulkandisplay/bin/win64/prism_vulkandisplay.dll.sig
+         99480      1 482e3481b01a1c38e41244d2489a90a249d38218     0 prism/prism_windowsdisplaycore/bin/win64/prism_windowsdisplaycore.dll
+          1450      1 3ba17ae2f4e6dbb2360ab978403f2f9f5553e4e8     0 prism/prism_windowsdisplaycore/bin/win64/prism_windowsdisplaycore.dll.sig
            164      1 29919af2788c9866e99a50d15c5d0ef91e48de05     0 steamxr_win32.json
            168      1 054a144c22c9162f1f13bb43ad3449a47b7629fc     0 steamxr_win64.json
-       1126040      2 d9fda4298b490313703b8cced4eb98f2f99baad3     0 tools/lighthouse/bin/win32/lighthouse_console.exe
-        243864      1 df556a0dfdc42221e376daaff9def290fbd8c95c     0 tools/lighthouse/bin/win32/lighthouse_watchman_update.exe
-          1450      1 4b2437aa17052f05455b12082704ed2052944c49     0 tools/lighthouse/bin/win32/lighthouse_watchman_update.exe.sig
+       1126040      2 f50431b14f72c20f440c4b368e857cefc2d0ccbf     0 tools/lighthouse/bin/win32/lighthouse_console.exe
+        243864      1 e7258a0a8f75d9e993a3af236ccc5c210c5c3ef7     0 tools/lighthouse/bin/win32/lighthouse_watchman_update.exe
+          1450      1 9b2bcea06e17331428a624d6ed9646a4aac5e8df     0 tools/lighthouse/bin/win32/lighthouse_watchman_update.exe.sig
       11403584     11 65b73bf6bee7f601e3906dd4c2efe38c47833fd1     0 tools/lighthouse/bin/win32/nrfutil.exe
-        487576      1 3d183fbecb298b0662f8563ffae0e54306343645     0 tools/lighthouse/bin/win32/vrcamera_api.dll
+        487576      1 1811294fabfc7d82999ca8eb3cac877093830e38     0 tools/lighthouse/bin/win32/vrcamera_api.dll
          23729      1 f02ac01aee4f14f8a582757c362a3f02aba8c0f1     0 tools/lighthouse/bin/win64/btui_cfg.txt
         184320      1 d01c88889a09b0ac77f02e55f45bf19c33e2db25     0 tools/lighthouse/bin/win64/CameraTasker-X64.dll
-       1420952      2 108bf702c27634e7c8da3e091dfc1751efc9908c     0 tools/lighthouse/bin/win64/lighthouse_console.exe
+       1420952      2 28f1abf9a51a2e503a382c809ff2c682b13aebab     0 tools/lighthouse/bin/win64/lighthouse_console.exe
        2761480      3 0021b0953a1cce10fb3da83eebc4f186fc8747dd     0 tools/lighthouse/bin/win64/vivebtdriver.exe
        2820360      3 696e2c936c020ba73816a44f43090e1fbef8e1bf     0 tools/lighthouse/bin/win64/vivebtdriver_win10.exe
        6329408      7 cfb665a90b1ec71fa63b7eb727e3a455cd21764a     0 tools/lighthouse/bin/win64/vivelink.exe
@@ -691,5 +691,5 @@ Total bytes compressed : 454868608
        1094088      2 70eb06832b15f243b3f8cc141503e91bc27ffc59     0 tools/steamvr_tutorial/win64/UnityCrashHandler64.exe
       25746888     25 2a0710c4df5a59efbb424c6d44bd4fbda634778e     0 tools/steamvr_tutorial/win64/UnityPlayer.dll
       65679872     63 d2def417f2563568d4a0fd81b7faa0b15351482a     0 tools/vrcalib/bin/win64/opencv_world470.dll
-       2229912      3 0f98f371926ae77eb98e01b21b9061ae9eec0530     0 tools/vrcalib/bin/win64/vrcalib.exe
-          1450      1 08f4d2087245142fe9e1d4238e3081d950f06a08     0 tools/vrcalib/bin/win64/vrcalib.exe.sig
+       2229912      3 f97c998779a27fd4960099e1f1b33ab71d6b1ca5     0 tools/vrcalib/bin/win64/vrcalib.exe
+          1450      1 41605108f09ec1188d6a3eba21a68f13b87afdfd     0 tools/vrcalib/bin/win64/vrcalib.exe.sig

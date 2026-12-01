@@ -1,6 +1,6 @@
-var CLSTAMP = "11280111";
+var CLSTAMP = "11288001";
 (self.webpackChunkvrwebui = self.webpackChunkvrwebui || []).push([
-  [982, 260, 154, 47, 264, 602],
+  [982, 154, 260, 47, 264, 602],
   {
     2505: (e, t, r) => {
       e.exports = r(8015);
