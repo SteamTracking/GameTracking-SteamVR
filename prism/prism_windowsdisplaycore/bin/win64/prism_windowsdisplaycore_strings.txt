@@ -124,6 +124,7 @@
 ADVAPI32.dll
 ASSERT: "%s" at %s:%d.\n
 C++/WinRT version:1.0.190111.3
+C:\buildworker\steamvr_rel_hotfix_win64\build\src\prism\plugins\prism_windowsdisplaycore\Retail\win64\2017\prism_windowsdisplaycore.pdb
 CVkAllocator::AllocateMemory
 CVkAllocator::AllocateMemoryFromType
 CVkAllocator::CreateImageWithFlags
@@ -297,12 +298,11 @@ api-ms-win-crt-stdio-l1-1-0.dll
 api-ms-win-crt-string-l1-1-0.dll
 bad allocation
 bad array new length
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\strtools_public.cpp
-c:\buildslave\steamvr_rel_win64\build\src\facet\include\facet\vkresource.h
-c:\buildslave\steamvr_rel_win64\build\src\facet\src\vkalloc.cpp
-c:\buildslave\steamvr_rel_win64\build\src\facet\src\vkresource.cpp
-c:\buildslave\steamvr_rel_win64\build\src\facet\src\vksync.cpp
-c:\buildslave\steamvr_rel_win64\build\src\prism\plugins\prism_windowsdisplaycore\Retail\win64\2017\prism_windowsdisplaycore.pdb
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\strtools_public.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\include\facet\vkresource.h
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\src\vkalloc.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\src\vkresource.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\src\vksync.cpp
 d3d11.dll
 dxgi.dll
 free

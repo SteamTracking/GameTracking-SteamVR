@@ -356,9 +356,9 @@ $0option $1;\n
 .?AU_Crt_new_delete@std@@
 .?AV<lambda_0071fdbcd7a365eddd749e64ff4b46b1>@@
 .?AV<lambda_0557c6dd6dd3323a6d88ad58705fe418>@@
+.?AV<lambda_1ee91583ea7efc78534f647b8e0a9ec8>@@
 .?AV<lambda_1f0a68b20b22887c0e785786564d1231>@@
 .?AV<lambda_2a43a36163a5abb0cd0e4ca423babb00>@@
-.?AV<lambda_66a5acfb77add1a8c34f8471abf17701>@@
 .?AV<lambda_8bb584773e73c7555aa89bfaeaceafb4>@@
 .?AV<lambda_a0d49f1d668fb94d279d38da558306c0>@@
 .?AV<lambda_ab7ceb0df539218cb09409470cecddf9>@@
@@ -415,9 +415,9 @@ $0option $1;\n
 .?AV?$_Func_impl_no_alloc@P6A_NPBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@0PBUImage@tinygltf@@_NPBUFsCallbacks@4@PBUURICallbacks@4@PAV12@PAX@Z_NPBV12@PBV12@PBU34@_NPBU54@PBU64@PAV12@PAX@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_0071fdbcd7a365eddd749e64ff4b46b1>@@_N$$V@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_0557c6dd6dd3323a6d88ad58705fe418>@@XPAVILighthouseDBListener@vortex@@@std@@
+.?AV?$_Func_impl_no_alloc@V<lambda_1ee91583ea7efc78534f647b8e0a9ec8>@@PAXPBD@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_1f0a68b20b22887c0e785786564d1231>@@_N$$V@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_2a43a36163a5abb0cd0e4ca423babb00>@@_N$$V@std@@
-.?AV?$_Func_impl_no_alloc@V<lambda_66a5acfb77add1a8c34f8471abf17701>@@PAXPBD@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_8bb584773e73c7555aa89bfaeaceafb4>@@XPAVILighthouseDBListener@vortex@@@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_a0d49f1d668fb94d279d38da558306c0>@@XPAVILighthouseDBListener@vortex@@@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_ab7ceb0df539218cb09409470cecddf9>@@XPAVILighthouseDBListener@vortex@@@std@@
@@ -458,7 +458,7 @@ $0option $1;\n
 .?AVCBoneMaskResource@@
 .?AVCDisambiguatorFramer@vortex@@
 .?AVCDisambiguatorSyncOnBeam@vortex@@
-.?AVCDisambiguatorTDM@?A0xf9547aae@vortex@@
+.?AVCDisambiguatorTDM@?A0x1603ea03@vortex@@
 .?AVCDynamicState@pb@lighthouse@@
 .?AVCFirmwareManifest@@
 .?AVCHandPoseLogic_IndexController@@
@@ -824,7 +824,6 @@ $0option $1;\n
 ??_7facet@locale@std@@6B@
 ??_7ios_base@std@@6B@
 ?UUUUUU
-?_BADOFF@std@@3_JB
 ?_Decref@facet@locale@std@@UAEPAV_Facet_base@3@XZ
 ?_Fiopen@std@@YAPAU_iobuf@@PBDHH@Z
 ?_Fiopen@std@@YAPAU_iobuf@@PB_WHH@Z
@@ -991,6 +990,7 @@ Boy/Girl
 Buffer
 BufferView
 Byte size calculation and serialization were inconsistent.  This may indicate a bug in protocol buffers or it may be caused by concurrent modification of the message.
+C:\buildworker\steamvr_rel_hotfix_win32\build\src\drivers\lighthouse\Retail_lighthouse\win32\2017\driver_lighthouse.pdb
 CAnimResource
 CAudioEndpointVolumeCallback::CAudioEndpointVolumeCallback
 CAudioEndpointVolumeCallback::Register
@@ -1208,6 +1208,7 @@ ERROR: GetVideoConfig (%d)\n
 ERROR: No display or device\n
 ERROR: SetEdidId (%d)\n
 ERROR: SetVideoConfig (%d)\n
+EV2.0
 Edid already edid_id %d, no change needed\n
 Empty escape sequence in string
 Empty file.
@@ -1724,6 +1725,7 @@ JSON string too short.\n
 KERNEL32.dll
 KHR_audio
 KHR_lights_punctual
+Knu RevB
 Knuckles
 Knuckles EV1.3
 Knuckles EV1.4
@@ -2017,6 +2019,7 @@ Returning failure when parsing lighthouse DB from %s because of universe errors\
 Right
 Robin
 Robin 2
+RootNode
 RootSerial %s\n
 Rotors on basestation out of 180-degree phase lock.\n
 RpcStringFreeA
@@ -2951,16 +2954,15 @@ byteLength
 byteOffset
 byteStride
 bytes
-c:\buildslave\steamvr_rel_win32\build\src\common\vrcommon\animation\animresourcemanager.cpp
-c:\buildslave\steamvr_rel_win32\build\src\common\vrcommon\openvrtools.cpp
-c:\buildslave\steamvr_rel_win32\build\src\common\vrcommon\vrmailbox.cpp
-c:\buildslave\steamvr_rel_win32\build\src\drivers\lighthouse\Retail_lighthouse\win32\2017\driver_lighthouse.pdb
-c:\buildslave\steamvr_rel_win32\build\src\drivers\lighthouse\lighthousehmddriver.cpp
-c:\buildslave\steamvr_rel_win32\build\src\drivers\lighthouse\lighthouseserverdriverprovider.cpp
-c:\buildslave\steamvr_rel_win32\build\src\thirdparty\protobuf-2.6.1\src\google\protobuf\repeated_field.h
-c:\buildslave\steamvr_rel_win32\build\src\vortexlib\distortion.cpp
-c:\buildslave\steamvr_rel_win32\build\src\vortexlib\generated_proto\lighthouse_debug.pb.cc
-c:\buildslave\steamvr_rel_win32\build\src\vortexlib\stereo_setup.cpp
+c:\buildworker\steamvr_rel_hotfix_win32\build\src\common\vrcommon\animation\animresourcemanager.cpp
+c:\buildworker\steamvr_rel_hotfix_win32\build\src\common\vrcommon\openvrtools.cpp
+c:\buildworker\steamvr_rel_hotfix_win32\build\src\common\vrcommon\vrmailbox.cpp
+c:\buildworker\steamvr_rel_hotfix_win32\build\src\drivers\lighthouse\lighthousehmddriver.cpp
+c:\buildworker\steamvr_rel_hotfix_win32\build\src\drivers\lighthouse\lighthouseserverdriverprovider.cpp
+c:\buildworker\steamvr_rel_hotfix_win32\build\src\thirdparty\protobuf-2.6.1\src\google\protobuf\repeated_field.h
+c:\buildworker\steamvr_rel_hotfix_win32\build\src\vortexlib\distortion.cpp
+c:\buildworker\steamvr_rel_hotfix_win32\build\src\vortexlib\generated_proto\lighthouse_debug.pb.cc
+c:\buildworker\steamvr_rel_hotfix_win32\build\src\vortexlib\stereo_setup.cpp
 cal_method
 calloc
 camera
@@ -3404,6 +3406,8 @@ ldexp
 ldiv
 left
 left eye
+left_hand
+lenscal
 lh_basestation_01_boysandgirls
 lh_basestation_03_robin
 lh_basestation_valve_gen2
@@ -3527,6 +3531,7 @@ ootxVersion
 open
 openvr
 openvrpaths.vrpath
+opt_out
 optional
 orthographic
 otds
@@ -3555,6 +3560,7 @@ perfcheck
 perspective
 pitch
 pl_pl
+play
 playing
 plss
 plus_x
@@ -3676,6 +3682,7 @@ skeleton
 skeletons
 skin
 skins
+slow-edid
 sobChannel
 source
 sources
@@ -3718,6 +3725,7 @@ strtol
 strtoll
 strtoul
 strtoull
+stylus
 subpixel_shift_blue_in_pixels
 subpixel_shift_red_in_pixels
 subtype mismatch
@@ -3784,6 +3792,7 @@ tracking_to_eye_transform
 trackref_from_head
 trackref_from_imu
 translation
+treadmill
 true
 true literal
 turkish
@@ -3821,6 +3830,7 @@ usePrism
 usedisambiguation
 userdata
 userinterface
+utah
 uvds
 uvlo
 value
@@ -3842,6 +3852,7 @@ video_mode
 vietnamese
 viveVR
 vive_controller
+vive_pro
 vivewand_hand_poses.glb
 vortex
 vr_glove_left_skeleton.glb

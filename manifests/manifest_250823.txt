@@ -1,10 +1,10 @@
 Content Manifest for Depot 250823 
 
-Manifest ID / date     : 1556809275660196400 / 11/30/2026 23:58:56 
+Manifest ID / date     : 3058211553786482553 / 12/11/2026 02:11:21 
 Total number of files  : 333 
 Total number of chunks : 1185 
-Total bytes on disk    : 1068338187 
-Total bytes compressed : 380718512 
+Total bytes on disk    : 1068342731 
+Total bytes compressed : 380721664 
 
 
           Size Chunks File SHA                                 Flags Name
@@ -13,17 +13,17 @@ Total bytes compressed : 380718512
           7469      1 e248517f6a39e1b75a37039d2c4bccb88c2b8c70     0 bin/linux64/gpu-trace
        5927296      6 af7b85f490cd69a25128934abd513e4b6c3db786     0 bin/linux64/gpuvis
         694944      1 870f71dea5a16d91b4293baa63c00196512524de     0 bin/linux64/helloxr
-       6601648      7 ca646386fab81ee9c6213396a046cb5a28ab3bed     0 bin/linux64/imagetool.so
+       6601648      7 b93d6aaa3a45f43ad7a0f7b7a97ad5750a732104     0 bin/linux64/imagetool.so
         209557      1 d2acea4bea63ba2751119f28db4639212917a061     0 bin/linux64/libaudio.so
        2726101      3 b010f3fe20daaf54aa3de732179896bd6fdf9903     0 bin/linux64/libicui18n.so
       12341952     12 d100285eae341c90742af141fa028fcdd220e420     0 bin/linux64/libicuuc.so
-        946312      1 92132f42377d55d3f4b03d66499af975c5cfe5f0     0 bin/linux64/libnrfserlib.so
-        670168      1 86579c72f6e0b3d7f631dd14c8eb5509226bb0a6     0 bin/linux64/libopenvr_api.so
+        946312      1 813ffb93fd8942b7c8b456ba0a0fa961081aba38     0 bin/linux64/libnrfserlib.so
+        670168      1 d44189322a646e6c6c6bdd9fa335fd93a09b0cfb     0 bin/linux64/libopenvr_api.so
         964808      1 b5caf2843da9f19317a1e73fe82a3e1b56730077     0 bin/linux64/libopenxr_loader.so
        2831996      3 808700926108f6e10397cd54f6237a3076d42310     0 bin/linux64/libpango-1.0.so
        6949851      7 80f6da038040b571172e4e6221a591526888ea42     0 bin/linux64/libpangoft2-1.0.so
         691250      1 788296aa55d9c9af7adad8f9fee8ac58094eaa93     0 bin/linux64/libpc_ble_driver_shared_sd_api_v6.so
-       1317504      2 87a29180e6eb895979af61b671e5745b0de3a262     0 bin/linux64/libprism.so
+       1317504      2 967ec9a7681766b46b1608f7b116fdae3015a719     0 bin/linux64/libprism.so
         395696      1 6168abb266945c10c017568d014dc1abf3f623ae     0 bin/linux64/libsteam_api.so
         204354      1 480f7058827ced170ba7330be672dc5713b0be64     0 bin/linux64/libtier0_s.so
         229787      1 46279da9796e16b6317a1115d8008d3aa86380ec     0 bin/linux64/libtier0_vr.so
@@ -32,9 +32,9 @@ Total bytes compressed : 380718512
         284551      1 d90af20a0a603a42541959c81bc7a427f9d66d81     0 bin/linux64/libvstdlib_s.so
         369343      1 7e0524415619caee6c4b3c7b99ca68a47ce879f7     0 bin/linux64/libvstdlib_vr.so
          64864      1 04ce499a7c14c4891d0de9a19339c8f0e31c9380     0 bin/linux64/libXpresent.so.1
-          4560      1 69348a3c0b608cfb50ba3849f2592c040d0c454f     0 bin/linux64/openvr_api_canary
+          4560      1 10e946f02d949e0589cd86acc346a88b64f32bb6     0 bin/linux64/openvr_api_canary
          35008      1 8f0dbcafac82020465d5809132bbc9d5fcac12c1     0 bin/linux64/openxr_runtimelist
-        775632      1 ee536a80fd4621ab2113fe60a34148783529fefc     0 bin/linux64/overlay_viewer
+        775632      1 40cba89f4c63d66386d3c40fea1b5d5e1a7c3bdc     0 bin/linux64/overlay_viewer
              0      0 0000000000000000000000000000000000000000    40 bin/linux64/qt
              0      0 0000000000000000000000000000000000000000    40 bin/linux64/qt/lib
       25337612     25 7ef481c4acf36c0d68424a7cffc1cf6b7753544a     0 bin/linux64/qt/lib/libicudata.so.54
@@ -73,24 +73,24 @@ Total bytes compressed : 380718512
         254464      1 6d9552e8c7d36cc6055e30994babbe1a6ce257a0     0 bin/linux64/qt/plugins/platformthemes/libqgtk2.so
              0      0 0000000000000000000000000000000000000000    40 bin/linux64/qt/plugins/xcbglintegrations
          63288      1 d30d56160e52a16b5e51d3fe464b6a8a452aa180     0 bin/linux64/qt/plugins/xcbglintegrations/libqxcb-glx-integration.so
-        578064      1 7ef09c8f49e90cffbc6932dcbe4e5b997db646d4     0 bin/linux64/restarthelper
+        578064      1 08d0bdcfef8fa1c58b3ac095b707253ac0cbfd0a     0 bin/linux64/restarthelper
         825504      1 9138686a8f60fdd89f8dcaa0f60c7d9eeddf1268     0 bin/linux64/trace-cmd
            989      1 954c9024dcbad624980a17423cae4feb448c1d59     0 bin/linux64/VkLayer_envextensions_layer.json
-       7608072      8 a52392590bf9f6e88c21b48e7ac651e6dffa5f89     0 bin/linux64/vrclient.so
-       1469392      2 d456139b68321593456fc83e44e82d184df04a50     0 bin/linux64/vrcmd
-       5320520      6 3ef5f7dfab9439906896937dee963f8e44cb3623     0 bin/linux64/vrcompositor
+       7608392      8 2941577db34271d7379e9bd9712a06b0a8002108     0 bin/linux64/vrclient.so
+       1469520      2 4b0421176368ae5861e5a1b2507902868d5a41ab     0 bin/linux64/vrcmd
+       5321480      6 c1c40aa04846157b3c7431367d6578e9f8e19307     0 bin/linux64/vrcompositor
         111976      1 d18d7433673c23edc12c5bb5190ba2907940afd7     0 bin/linux64/vrcompositor-launcher
           4219      1 4b6df562e866f0e56840afbccac500427e0bac40     0 bin/linux64/vrcompositor-launcher.sh
-        676744      1 a1babd5b3e9036aef00d113d1f5266c29fe08003     0 bin/linux64/vrdashboard
-       4344240      5 aae592d3107953ba10ba5af566ff438dc9283a84     0 bin/linux64/vrmonitor
-        651384      1 fb187a99eecab430c37cc2cdccc5461cb7374e76     0 bin/linux64/vrpathreg
-        833224      1 79d17cab771c7ca0be36f96d6df370598383c90a     0 bin/linux64/vrprismhost
-       5768320      6 d0eb9bd44e68dc2f4e4ff9cde26487ea8e9beb66     0 bin/linux64/vrserver
-        748840      1 df3b678a4e329b02fbfa92010b3c8ed6ff1f72a1     0 bin/linux64/vrstartup
-        790136      1 c6f5e9d1c8658160c0405023580e26ecacdfc7d3     0 bin/linux64/vrurlhandler
+        676744      1 fc4a5051ba40a28c8c0c384ecf546d6f6692f727     0 bin/linux64/vrdashboard
+       4344240      5 fe8ba0860214ce0b10facfb147d66f13e4dd24d0     0 bin/linux64/vrmonitor
+        651384      1 07e927f09bb02ba2ef5a510d12c36fee934e88c7     0 bin/linux64/vrpathreg
+        833224      1 d5cbc0b84bba1d758213e287dfc447364b22b51c     0 bin/linux64/vrprismhost
+       5770912      6 bb8c398ad12857c5d86c0b78c906014315542286     0 bin/linux64/vrserver
+        748840      1 aebab1477584953eec3d44edc39672b08280799d     0 bin/linux64/vrstartup
+        790136      1 0d21b380ea30f63ed10ce6c66bc516179a1526ca     0 bin/linux64/vrurlhandler
           2000      1 db3f880cc8b6ddb7d16464f37adecfb51b153a4e     0 bin/steamvr_msg.sh
            945      1 334c149e8a4cc9c0b0a35fce39e2da236bc39143     0 bin/steamvr_question.sh
-       7653624      8 0d5efbd00a0635f21765ce81deb5e029c43e2892     0 bin/vrclient.so
+       7654072      8 43258cef7e07351c6390173d6ef7865fbca6d24f     0 bin/vrclient.so
           2056      1 bccfa47f463a70aebd592f9d23aa8acf278cf006     0 bin/vrenv.sh
            359      1 f85179706133b8837ef657225c631fb23d0b04d8     0 bin/vrmonitor.sh
            471      1 c42cca9a05dc65d42735586a0da5e3c3500f585d     0 bin/vrpathreg.sh
@@ -106,7 +106,7 @@ Total bytes compressed : 380718512
      219452360    213 43c5f74219e3d8228ad65c65b44e3fb53abd4b93     0 bin/vrwebhelper/linux64/libcef.so
         267128      1 b9659f215cd5abd6582798e4a0822e5d13cf84db     0 bin/vrwebhelper/linux64/libEGL.so
        6899776      7 2a260c99e9fd0e3efd1dca5aa7df672d2f328710     0 bin/vrwebhelper/linux64/libGLESv2.so
-        670168      1 86579c72f6e0b3d7f631dd14c8eb5509226bb0a6     0 bin/vrwebhelper/linux64/libopenvr_api.so
+        670168      1 d44189322a646e6c6c6bdd9fa335fd93a09b0cfb     0 bin/vrwebhelper/linux64/libopenvr_api.so
       17486552     17 ce423b6e9e7f14b1d272a8803bb377e85c3028b2     0 bin/vrwebhelper/linux64/libVkLayer_khronos_validation.so
        4103376      4 0109a5fc944e322ee85d8e4c8821f500fcf362db     0 bin/vrwebhelper/linux64/libvk_swiftshader.so
              0      0 0000000000000000000000000000000000000000    40 bin/vrwebhelper/linux64/locales
@@ -167,21 +167,21 @@ Total bytes compressed : 380718512
         477144      1 047c2ed334256eba28e959bd895381e8cbcf4a1b     0 bin/vrwebhelper/linux64/locales/zh-TW.pak
        8733826     11 87b2ce0a69d5bb213fa2948161c3128229402758     0 bin/vrwebhelper/linux64/resources.pak
            107      1 08a83ab661feb866ab881fc7cf0e2b1dc4a5c43d     0 bin/vrwebhelper/linux64/vk_swiftshader_icd.json
-       2948360      3 2ac879442c6df7100c24dc37680a243f40193e65     0 bin/vrwebhelper/linux64/vrwebhelper
+       2948456      3 4dc3ee846888486611db9f9f2a0f14aadf0a9490     0 bin/vrwebhelper/linux64/vrwebhelper
            717      1 d8a9326b8b46b25c935d9fdd5148fd0e923ef685     0 bin/vrwebhelper/linux64/vrwebhelper.sh
-        577688      1 3ef5ac8cbde657dd1e7b9043628a1d193f96b6be     0 drivers/gamepad/bin/linux32/driver_gamepad.so
-        592712      1 60c86eebe0fdc8d41891a44ab6e001a540c74f9e     0 drivers/gamepad/bin/linux64/driver_gamepad.so
-       3580452      4 8e15d2db9db36fb49222af244e3475ff68939490     0 drivers/lighthouse/bin/linux32/driver_lighthouse.so
-       3645240      4 61fc739833b32cab8815ac7e1d1ce676341f34d9     0 drivers/lighthouse/bin/linux64/driver_lighthouse.so
+        577688      1 1f0afb4e3b938acae52ef5081c1dd5e8e15536cd     0 drivers/gamepad/bin/linux32/driver_gamepad.so
+        592712      1 3cda2f61f06b1508aaf8b0f77c8053f54edeae38     0 drivers/gamepad/bin/linux64/driver_gamepad.so
+       3580452      4 3a31f51a6e35479390335862624c05da170965c2     0 drivers/lighthouse/bin/linux32/driver_lighthouse.so
+       3645240      4 8cdb7e798d15453908800e4076bbf36a1d5e4ef0     0 drivers/lighthouse/bin/linux64/driver_lighthouse.so
              0      0 0000000000000000000000000000000000000000     0 drivers/lighthouse/bin/linux64/empty.dir
         164291      1 a0b48676165a9d5b7a9946e89a24ffc394f9f82d     0 drivers/lighthouse/bin/linux64/libaitcamlib.so
         232034      1 fd00f408f46152b02e7411ae4d6f3a5197548a90     0 drivers/null/bin/linux32/driver_null.so
-        571432      1 03d2d877c78cae354bd65fa18429069afad4681e     0 drivers/null/bin/linux64/driver_null.so
-       2869104      3 45e5cfd32da4b25fdf6c5aeba16e4fb6e4ed3b04     0 drivers/vrlink/bin/linux64/driver_vrlink.so
+        571432      1 0865a07b79089ad9822454a2c039c5a93c474b2b     0 drivers/null/bin/linux64/driver_null.so
+       2869104      3 a1d4d84b0b4824164f1c55579fd2f90bf5bfe275     0 drivers/vrlink/bin/linux64/driver_vrlink.so
            231      1 c6d0dcb896f89ef2245fea4f58f2363e1acb8287     0 steamxr_linux32.json
            239      1 0c4c3963821b625587a34077c0ca162ce01f2e14     0 steamxr_linux64.json
-       1959480      2 e021a23186e8fe316c02ae180a9eb66bd61942cf     0 tools/lighthouse/bin/linux64/lighthouse_console
-        796896      1 8ba6e833bd7b0e62e6f356ca26e2e6ab732ced58     0 tools/lighthouse/bin/linux64/lighthouse_watchman_update
+       1959480      2 a6306c67eb0210f01a82c56b59d3112b41b52f55     0 tools/lighthouse/bin/linux64/lighthouse_console
+        796896      1 43934d7576911708a8807a2f436c1b48fef33aa4     0 tools/lighthouse/bin/linux64/lighthouse_watchman_update
         661672      1 b6a054eb8eecf759c48128b42c6387ee53266efb     0 tools/lighthouse/bin/linux64/vivelink
        1173319      2 5288ecd9ecb4fe9b3967cf212759e2528ce743f9     0 tools/lighthouse/bin/linux64/vivetools
       31221760     30 6b7582e98f0aebf4102a41faf32525b678c67337     0 tools/steamvr_room_setup/linux64/steamvr_room_setup

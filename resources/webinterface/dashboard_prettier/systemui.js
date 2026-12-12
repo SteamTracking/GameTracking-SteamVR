@@ -1,4 +1,4 @@
-var CLSTAMP = "11288001";
+var CLSTAMP = "11333158";
 (() => {
   var e,
     t = {
@@ -4850,7 +4850,7 @@ var CLSTAMP = "11288001";
                 ? void 0
                 : e.call(VRHTML)) + "",
             ),
-              r.set_webpack_build_timestamp(1796081291);
+              r.set_webpack_build_timestamp(1796953147);
             const o =
               null ===
                 (t =
@@ -12352,7 +12352,7 @@ var CLSTAMP = "11288001";
                     s.OH$[(0, s.R$f)()],
                 );
               console.log("Bootstrapping " + e, o);
-              const a = 1e3 * (null !== (t = 1796081291) ? t : 0);
+              const a = 1e3 * (null !== (t = 1796953147) ? t : 0);
               console.log(
                 "SteamVR Version Info: " +
                   JSON.stringify({
@@ -14423,4 +14423,4 @@ var CLSTAMP = "11288001";
     () => o(4660),
   );
   n = o.O(n);
-})(); //# sourceMappingURL=file:///home/buildbot/buildslave/steamvr_rel_npm_vrwebui/build/public/runtime/resources/webinterface/dashboard/sourcemaps/systemui.js.map
+})(); //# sourceMappingURL=file:///home/buildbot/buildslave/steamvr_rel_hotfix_npm_vrwebui/build/public/runtime/resources/webinterface/dashboard/sourcemaps/systemui.js.map

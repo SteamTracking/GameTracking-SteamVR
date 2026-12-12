@@ -401,6 +401,7 @@ Backlight Compensation:\t\t
 Begin Streaming Depth...
 Begin Streaming Video...
 Beginning detectedStream 
+C:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcamera_api\Retail\win64\2017\vrcamera_api.pdb
 CVRCameraWindows Destructor...
 Camera Exception while adding configuration change handler to video stream: 
 Camera Exception while adding frame handler to video stream: 
@@ -739,9 +740,7 @@ _initialize_narrow_environment
 _initialize_onexit_table
 _initterm
 _initterm_e
-_invalid_parameter_noinfo
 _invalid_parameter_noinfo_noreturn
-_ismbblead
 _lock_file
 _lock_locales
 _purecall
@@ -762,7 +761,6 @@ api-ms-win-crt-filesystem-l1-1-0.dll
 api-ms-win-crt-heap-l1-1-0.dll
 api-ms-win-crt-locale-l1-1-0.dll
 api-ms-win-crt-math-l1-1-0.dll
-api-ms-win-crt-multibyte-l1-1-0.dll
 api-ms-win-crt-runtime-l1-1-0.dll
 api-ms-win-crt-stdio-l1-1-0.dll
 api-ms-win-crt-string-l1-1-0.dll
@@ -781,7 +779,6 @@ bad locale name
 bad message
 blank
 broken pipe
-c:\buildslave\steamvr_rel_win64\build\src\vrcamera_api\Retail\win64\2017\vrcamera_api.pdb
 calloc
 cntrl
 connection aborted
@@ -807,6 +804,7 @@ file too large
 filename too long
 fputc
 fputwc
+fread
 free
 frexp
 fseek

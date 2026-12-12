@@ -287,6 +287,7 @@ Bad dynamic_cast!
 Bad escape sequence in string
 Bad unicode escape sequence in string: four digits expected.
 Bad unicode escape sequence in string: hexadecimal digit expected.
+C:\buildworker\steamvr_rel_hotfix_win64\build\src\openvr_api\Retailopenvr_api\win64\2017\openvr_api.pdb
 ChangeTimerQueueTimer
 CloseHandle
 CloseThreadpoolTimer
@@ -910,7 +911,8 @@ __pascal
 __ptr64
 __restrict
 __stdcall
-__swift
+__swift_1
+__swift_2
 __thiscall
 __unaligned
 __vectorcall
@@ -982,7 +984,6 @@ bad file descriptor
 bad locale name
 bad message
 broken pipe
-c:\buildslave\steamvr_rel_win64\build\src\openvr_api\Retailopenvr_api\win64\2017\openvr_api.pdb
 ceil
 collectComments
 config

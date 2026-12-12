@@ -1,4 +1,4 @@
-var CLSTAMP = "11288001";
+var CLSTAMP = "11333158";
 (self.webpackChunkvrwebui = self.webpackChunkvrwebui || []).push([
   [170],
   {
@@ -4038,7 +4038,7 @@ var CLSTAMP = "11288001";
               ? void 0
               : e.call(VRHTML)) + "",
           ),
-            r.set_webpack_build_timestamp(1796081291);
+            r.set_webpack_build_timestamp(1796953147);
           const o =
             null ===
               (t =
@@ -9546,4 +9546,4 @@ var CLSTAMP = "11288001";
       const m = p;
     },
   },
-]); //# sourceMappingURL=file:///home/buildbot/buildslave/steamvr_rel_npm_vrwebui/build/public/runtime/resources/webinterface/dashboard/sourcemaps/chunk~2e670652e.js.map
+]); //# sourceMappingURL=file:///home/buildbot/buildslave/steamvr_rel_hotfix_npm_vrwebui/build/public/runtime/resources/webinterface/dashboard/sourcemaps/chunk~2e670652e.js.map

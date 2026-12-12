@@ -231,7 +231,6 @@
 ??_7ios_base@std@@6B@
 ?VRCamera_Open@vrcamera@@YA?AV?$unique_ptr@VIVRCamera@vrcamera@@U?$default_delete@VIVRCamera@vrcamera@@@std@@@std@@GG@Z
 ?VRCamera_Open@vrcamera@@YA?AV?$unique_ptr@VIVRCamera@vrcamera@@U?$default_delete@VIVRCamera@vrcamera@@@std@@@std@@XZ
-?_BADOFF@std@@3_JB
 ?_Decref@facet@locale@std@@UAEPAV_Facet_base@3@XZ
 ?_Fiopen@std@@YAPAU_iobuf@@PBDHH@Z
 ?_Getcat@?$codecvt@DDU_Mbstatet@@@std@@SAIPAPBVfacet@locale@2@PBV42@@Z
@@ -252,6 +251,7 @@
 ?_Pninc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEPADXZ
 ?_Throw_C_error@std@@YAXH@Z
 ?_Unlock@?$basic_streambuf@DU?$char_traits@D@std@@@std@@UAEXXZ
+?_Xbad_alloc@std@@YAXXZ
 ?_Xbad_function_call@std@@YAXXZ
 ?_Xlength_error@std@@YAXPBD@Z
 ?_Xout_of_range@std@@YAXPBD@Z
@@ -324,6 +324,7 @@ Bootloader version:
 Build lot:          
 Building user data image...
 Built user data image, size %ld\n
+C:\buildworker\steamvr_rel_hotfix_win32\build\src\lighthouse_watchman_update\Retail\win32\2017\lighthouse_watchman_update.pdb
 CHidDevice: Can't open USB device VID %08x, PID %08x %s %d\n
 CancelIo
 CloseHandle
@@ -502,7 +503,6 @@ Mark 2
 Mark 3
 Mark 4
 Max watchdog reset count
-MbP?
 NEO_VRC
 NRF52
 NRF52 DTM
@@ -679,7 +679,6 @@ _initialize_narrow_environment
 _initialize_onexit_table
 _initterm
 _initterm_e
-_invalid_parameter_noinfo
 _invalid_parameter_noinfo_noreturn
 _localtime64
 _lock_file
@@ -716,7 +715,6 @@ bad cast
 bad conversion
 bootloader
 buffer error
-c:\buildslave\steamvr_rel_win32\build\src\lighthouse_watchman_update\Retail\win32\2017\lighthouse_watchman_update.pdb
 calloc
 data error
 device
@@ -776,6 +774,8 @@ index hmd v20
 index hmd v21
 index hmd v22
 indexcontroller
+indexhmd
+indexvrc
 insufficient memory
 invalid bit length repeat
 invalid block type
@@ -789,6 +789,7 @@ invalid literal/lengths set
 invalid stored block lengths
 invalid string position
 invalid window size
+knuckles
 knuckles EV1
 lighthouse_watchman_update.exe
 malloc
@@ -821,11 +822,14 @@ unknown
 unknown compression method
 unknown header flags set
 user_data_image_%u.temp
+utah
 vector<T> too long
 vive pro controller
 vive pro hmd
 vive tracker
 viveprocontroller
+viveprohmd
+viveprovrc
 vivetracker
 vrcamera_api.dll
 wcsncmp

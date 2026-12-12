@@ -107,7 +107,7 @@
 .?AUVertexBuffer@D3D11VRRenderer@@
 .?AUVertexBufferBase@VRRenderer@@
 .?AU_Crt_new_delete@std@@
-.?AV<lambda_6bc426c35396bdea5e49056f57d7ec5a>@@
+.?AV<lambda_1749e031e48516e57d8acb1ab6f67bda>@@
 .?AV<lambda_c95cdcc8ed7ab36646e90c1ce3a5ffde>@@
 .?AV?$TypeInfoT@VCAnimResource@@@Detail@Reflection@@
 .?AV?$TypeInfoT@VCBoneMaskResource@@@Detail@Reflection@@
@@ -133,7 +133,7 @@
 .?AV?$_Func_impl_no_alloc@P6A_NPEAV?$vector@EV?$allocator@E@std@@@std@@PEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@AEBV32@PEAX@Z_NPEAV12@PEAV32@AEBV32@PEAX@std@@
 .?AV?$_Func_impl_no_alloc@P6A_NPEA_KPEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBV12@PEAX@Z_NPEA_KPEAV12@AEBV12@PEAX@std@@
 .?AV?$_Func_impl_no_alloc@P6A_NPEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@0PEBUImage@tinygltf@@_NPEBUFsCallbacks@4@PEBUURICallbacks@4@PEAV12@PEAX@Z_NPEBV12@PEBV12@PEBU34@_NPEBU54@PEBU64@PEAV12@PEAX@std@@
-.?AV?$_Func_impl_no_alloc@V<lambda_6bc426c35396bdea5e49056f57d7ec5a>@@PEAXPEBD@std@@
+.?AV?$_Func_impl_no_alloc@V<lambda_1749e031e48516e57d8acb1ab6f67bda>@@PEAXPEBD@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_c95cdcc8ed7ab36646e90c1ce3a5ffde>@@XW4ELogLevel@@PEBDPEAX@std@@
 .?AV?$_Func_impl_no_alloc@V?$_Binder@U_Unforced@std@@P8CVRMailbox@@EAAXAEBVValue@Json@@@ZPEAV3@AEBU?$_Ph@$00@2@@std@@XAEBVValue@Json@@@std@@
 .?AV?$_Iosb@H@std@@
@@ -356,7 +356,6 @@
 ??_7codecvt_base@std@@6B@
 ??_7facet@locale@std@@6B@
 ??_7ios_base@std@@6B@
-?_BADOFF@std@@3_JB
 ?_Decref@facet@locale@std@@UEAAPEAV_Facet_base@3@XZ
 ?_Fiopen@std@@YAPEAU_iobuf@@PEBDHH@Z
 ?_Fiopen@std@@YAPEAU_iobuf@@PEB_WHH@Z
@@ -376,6 +375,7 @@
 ?_Throw_C_error@std@@YAXH@Z
 ?_Throw_Cpp_error@std@@YAXH@Z
 ?_Unlock@?$basic_streambuf@DU?$char_traits@D@std@@@std@@UEAAXXZ
+?_Xbad_alloc@std@@YAXXZ
 ?_Xbad_function_call@std@@YAXXZ
 ?_Xlength_error@std@@YAXPEBD@Z
 ?_Xout_of_range@std@@YAXPEBD@Z
@@ -417,6 +417,7 @@ A valid JSON document must be either an array or an object value.
 ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/
 ADVAPI32.dll
 ASSERT: "%s" at %s:%d.\n
+AURA
 Accessor
 Adobe
 AnimationChannel
@@ -434,6 +435,7 @@ Bad unicode escape sequence in string: four digits expected.
 Bad unicode escape sequence in string: hexadecimal digit expected.
 Buffer
 BufferView
+C:\buildworker\steamvr_rel_hotfix_win64\build\src\drivers\oculus\Retail\win64\2017\driver_oculus.pdb
 CAnimResource
 CBoneMaskResource
 CD3D11VRRenderer::CreateGPUSemaphore - Failed to allocate  semaphore handle\n
@@ -543,6 +545,8 @@ GPUSemaphore::Signal(%llu)
 GPUSemaphore::Signal(%llu) FAILED!!
 GPUSemaphore::Wait(%llu)
 GPUSemaphore::Wait(%llu) FAILED!!
+Galaxy XR
+GearVR
 GetCurrentProcess
 GetCurrentProcessId
 GetCurrentThread
@@ -571,6 +575,7 @@ HeapAlloc
 HeapFree
 Hmd not found.\n
 HmdDriverFactory
+HmdModel
 ID3D11DeviceContext4::Signal
 IServerTrackedDeviceProvider_004
 ITrackedDeviceServerDriver_005
@@ -670,6 +675,9 @@ MSFT_lod
 MSVCP140.dll
 MainThrd
 Material has extension MSFT_lod, but does not reference other materials via their ids.\n
+Meta Quest 3
+Meta Quest 3S
+Meta Quest Pro
 Missing ',' or ']' in array declaration
 Missing ',' or '}' in object declaration
 Missing ':' after object member name
@@ -695,6 +703,9 @@ OVRSignalThread thread ending\n
 Object
 Oculus
 Oculus API has been in a failure state for at least %d ms, requesting disconnect/reconnect.
+Oculus Go
+Oculus Quest
+Oculus Quest2
 Oculus Touch controller driver rejected by vrserver\n
 Oculus device attached but Oculus service does not report it. The Oculus link has probably not been manually enabled.
 Oculus device attached but the Oculus service is uninstalled or not running.
@@ -715,19 +726,24 @@ OrthographicCamera
 Out of thread local storage!\n
 OutputDebugStringW
 PATH
+PICO 4
+PICO 4 Ultra
+PICO Space Pro
 PICT
 PNG\r\n
 POSITION
 Path_Exists( absFilePath )
 Perspective camera description not found.
 PerspectiveCamera
+Pico
+Play For Dream
+Play For Dream MR
 Positional emitter description not found.
 Primitive
 Program Files
 QueryPerformanceCounter
 QueryPerformanceFrequency
 RPCRT4.dll
-RSDS
 RaiseException
 ReadbackTexture Resolve
 ReadbackTexture Staging
@@ -746,6 +762,7 @@ SDL_DestroyWindow
 SDL_WaitEventTimeout
 SETUPAPI.dll
 STEAMVR_DISABLE_LOG_RATE_LIMITING
+Samsung
 SearchPathW
 Session created!\n
 SetEnvironmentVariableA
@@ -762,6 +779,7 @@ Sleep
 SleepConditionVariableCS
 SparseAccessor
 Spot light description not found.
+Steam Frame
 Syntax error: value, object or array expected.
 SystemTimeToFileTime
 TANGENT
@@ -809,6 +827,7 @@ VRInitError_VendorSpecific_OculusRuntimeBadInstall
 VR_CONFIG_PATH
 VR_LOG_PATH
 VR_OVERRIDE
+Valve
 VirtualDesktop.Injector64.dll
 VirtualDesktop.LibOVRRT64_1.dll
 WINMM.dll
@@ -819,6 +838,7 @@ WaitForSingleObjectEx
 WakeAllConditionVariable
 Warning: Watchdog %s not properly cleaned up%s%s\n
 WinVerifyTrust
+XREAL
 XXXX PNG chunk not known
 [AnimSkeleton] Failed to load GLTF file: %s
 [KeyFramedDataResource] Failed to load GLTF file: %s
@@ -913,7 +933,6 @@ _initialize_narrow_environment
 _initialize_onexit_table
 _initterm
 _initterm_e
-_invalid_parameter_noinfo
 _invalid_parameter_noinfo_noreturn
 _localtime64
 _lock_file
@@ -1034,19 +1053,18 @@ bulgarian
 byteLength
 byteOffset
 byteStride
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcommon\animation\animresourcemanager.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcommon\vrmailbox.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcommon\vrrenderer\d3d11renderer.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcommon\vrrenderer\ivrrenderer.h
-c:\buildslave\steamvr_rel_win64\build\src\drivers\oculus\Retail\win64\2017\driver_oculus.pdb
-c:\buildslave\steamvr_rel_win64\build\src\drivers\oculus\driver_oculus.cpp
-c:\buildslave\steamvr_rel_win64\build\src\drivers\oculus\oculusdirect.cpp
-c:\buildslave\steamvr_rel_win64\build\src\drivers\oculus\oculusdirect.cpp:1046
-c:\buildslave\steamvr_rel_win64\build\src\drivers\oculus\oculusdirect.cpp:1075
-c:\buildslave\steamvr_rel_win64\build\src\drivers\oculus\oculusdirect.cpp:1173
-c:\buildslave\steamvr_rel_win64\build\src\drivers\oculus\oculusdirect.cpp:1204
-c:\buildslave\steamvr_rel_win64\build\src\drivers\oculus\oculusdirect.cpp:295
-c:\buildslave\steamvr_rel_win64\build\src\drivers\oculus\oculusdirect.cpp:983
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcommon\animation\animresourcemanager.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcommon\vrmailbox.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcommon\vrrenderer\d3d11renderer.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcommon\vrrenderer\ivrrenderer.h
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\drivers\oculus\driver_oculus.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\drivers\oculus\oculusdirect.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\drivers\oculus\oculusdirect.cpp:1046
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\drivers\oculus\oculusdirect.cpp:1075
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\drivers\oculus\oculusdirect.cpp:1173
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\drivers\oculus\oculusdirect.cpp:1204
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\drivers\oculus\oculusdirect.cpp:295
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\drivers\oculus\oculusdirect.cpp:983
 camera
 cameras
 can't merge dc and ac

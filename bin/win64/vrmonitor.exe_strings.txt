@@ -270,11 +270,11 @@ $0option $1;\n
 .?AULiquidVRDll@LiquidVR@@
 .?AU_Crt_new_delete@std@@
 .?AV<lambda_04103da6412327e603633ce4cd0b1ff8>@@
+.?AV<lambda_0f17d2b530ae602b5e114b144729a313>@@
 .?AV<lambda_2d4b9bd805c205933c366a2a96e134e0>@@
 .?AV<lambda_3fd6e5ca82e0518e289160675f532929>@@
 .?AV<lambda_686bfc32f4bcce44b88d49e75aaf1c75>@@
 .?AV<lambda_687bbe8aaa1e7a7d821b415aa811bb6e>@@
-.?AV<lambda_c7298b5b8fc22256ffc62144976cec0d>@@
 .?AV<lambda_f616c03a6102f2dea4d043e167000184>@@
 .?AV?$CCallResult@VCQVRWorkshopUploadDialog@@UCreateItemResult_t@@@@
 .?AV?$CCallResult@VCQVRWorkshopUploadDialog@@USteamUGCQueryCompleted_t@@@@
@@ -296,11 +296,11 @@ $0option $1;\n
 .?AV?$_Func_impl_no_alloc@P6AXPEBD0I_NPEAXPEA_N@ZXPEBDPEBDI_NPEAXPEA_N@std@@
 .?AV?$_Func_impl_no_alloc@P6A_ND@Z_ND@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_04103da6412327e603633ce4cd0b1ff8>@@XW4ELogLevel@@PEBDPEAX@std@@
+.?AV?$_Func_impl_no_alloc@V<lambda_0f17d2b530ae602b5e114b144729a313>@@PEAXPEBD@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_2d4b9bd805c205933c366a2a96e134e0>@@XW4ELogLevel@@PEBDPEAX@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_3fd6e5ca82e0518e289160675f532929>@@_NPEAXPEAU_SP_DEVINFO_DATA@@@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_686bfc32f4bcce44b88d49e75aaf1c75>@@_NPEAXPEAU_SP_DEVINFO_DATA@@@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_687bbe8aaa1e7a7d821b415aa811bb6e>@@_NPEAXPEAU_SP_DEVINFO_DATA@@@std@@
-.?AV?$_Func_impl_no_alloc@V<lambda_c7298b5b8fc22256ffc62144976cec0d>@@PEAXPEBD@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_f616c03a6102f2dea4d043e167000184>@@_NPEAXPEAU_SP_DEVINFO_DATA@@@std@@
 .?AV?$_Func_impl_no_alloc@V?$_Binder@U_Unforced@std@@P8CVRMailbox@@EAAXAEBVValue@Json@@@ZPEAV3@AEBU?$_Ph@$00@2@@std@@XAEBVValue@Json@@@std@@
 .?AV?$_Iosb@H@std@@
@@ -803,7 +803,7 @@ $0option $1;\n
 0x%llx
 100%
 1000
-15:35:00
+17:45:12
 1DoAcquireData()
 1DoInit()
 1DoParseString( const QString & )
@@ -1793,7 +1793,6 @@ $0option $1;\n
 ??_7ios_base@std@@6B@
 ?QStringList_contains@QtPrivate@@YA_NPEBVQStringList@@AEBVQString@@W4CaseSensitivity@Qt@@@Z
 ?QStringList_join@QtPrivate@@YA?AVQString@@PEBVQStringList@@PEBVQChar@@H@Z
-?_BADOFF@std@@3_JB
 ?_Decref@facet@locale@std@@UEAAPEAV_Facet_base@3@XZ
 ?_Incref@facet@locale@std@@UEAAXXZ
 ?_Init@locale@std@@CAPEAV_Locimp@12@_N@Z
@@ -2032,6 +2031,7 @@ $0option $1;\n
 ?currentTime@QTime@@SA?AV1@XZ
 ?currentWidget@QTabWidget@@QEBAPEAVQWidget@@XZ
 ?customEvent@QObject@@MEAAXPEAVQEvent@@@Z
+?data@QArrayData@@QEAAPEAXXZ
 ?data@QByteArray@@QEAAPEADXZ
 ?data@QListWidgetItem@@UEBA?AVQVariant@@H@Z
 ?data@QMimeData@@QEBA?AVQByteArray@@AEBVQString@@@Z
@@ -3728,6 +3728,7 @@ Button0
 Button1
 ButtonRow
 Byte size calculation and serialization were inconsistent.  This may indicate a bug in protocol buffers or it may be caused by concurrent modification of the message.
+C:\buildworker\steamvr_rel_hotfix_win64\build\src\vrmonitor\Retail\win64\2017\vrmonitor.pdb
 CAudioEndpointVolumeCallback::CAudioEndpointVolumeCallback
 CAudioEndpointVolumeCallback::Register
 CD3D11::EndScene
@@ -4264,6 +4265,7 @@ DEVICENUM
 DISABLED
 DISPLAY
 DebuggerEnabled
+Dec 10 2026
 Default Playback Audio Devices: %s, %s (Comm)\n
 Default Record Audio Device: %s, %s (Comm)\n
 Default value for an enum field must be an identifier.
@@ -5587,7 +5589,6 @@ Not yet implemented
 NotReady
 Note that enum values use C++ scoping rules, meaning that enum values are siblings of their type, not children of it.  Therefore, "
 Nothing set.
-Nov 30 2026
 Null element passed
 NumDroppedFrames
 NumFramePresents
@@ -8146,20 +8147,19 @@ bugreport.zip
 bugsub
 bulgarian
 bytes
-c:\buildslave\steamvr_rel_win64\build\src\common\generated_proto_x64\steammessages_unified_base.steamclient.pb.cc
-c:\buildslave\steamvr_rel_win64\build\src\common\generated_proto_x64\vrshared_base.pb.cc
-c:\buildslave\steamvr_rel_win64\build\src\common\generated_proto_x64\vrshared_dashboardrequest.pb.cc
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcommon\vrmailbox.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcommon\vrserviceclient.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\ipcwin32.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\logbuffer.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\strtools_public.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\vrcrash.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\vripcsharedstate.cpp
-c:\buildslave\steamvr_rel_win64\build\src\overlay_viewer\d3drenderer_shared.cpp:414
-c:\buildslave\steamvr_rel_win64\build\src\overlay_viewer\d3drenderer_shared.cpp:421
-c:\buildslave\steamvr_rel_win64\build\src\vrmonitor\Retail\win64\2017\vrmonitor.pdb
-c:\buildslave\steamvr_rel_win64\build\src\vrmonitor\imagetool.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\generated_proto_x64\steammessages_unified_base.steamclient.pb.cc
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\generated_proto_x64\vrshared_base.pb.cc
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\generated_proto_x64\vrshared_dashboardrequest.pb.cc
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcommon\vrmailbox.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcommon\vrserviceclient.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\ipcwin32.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\logbuffer.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\strtools_public.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\vrcrash.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\vripcsharedstate.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\overlay_viewer\d3drenderer_shared.cpp:414
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\overlay_viewer\d3drenderer_shared.cpp:421
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrmonitor\imagetool.cpp
 calibratetrackpad
 called with mParentPlot already initialized
 called with parentPlot zero

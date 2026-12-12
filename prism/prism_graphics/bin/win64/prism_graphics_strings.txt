@@ -141,6 +141,7 @@ ASSERT: "%s" at %s:%d.\n
 AddStage and CopyStages are mutually exclusive.
 Already initialized
 Blank
+C:\buildworker\steamvr_rel_hotfix_win64\build\src\prism\plugins\prism_graphics\Retail\win64\2017\prism_graphics.pdb
 C:\workspace\vr\steamvr\main\src\thirdparty\renderpipelineshaders\src\runtime\common\rps_render_graph.cpp
 C:\workspace\vr\steamvr\main\src\thirdparty\renderpipelineshaders\src\runtime\vk\rps_vk_runtime_backend.cpp
 CPrismNode_CompositeLayersCompute::Initialize
@@ -389,22 +390,21 @@ argIndex >= pBackendContext->pNodeDeclInfo->params.size()
 backbuffer
 bad allocation
 bad array new length
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\strtools_public.cpp
-c:\buildslave\steamvr_rel_win64\build\src\facet\include\facet\vkalloc.h
-c:\buildslave\steamvr_rel_win64\build\src\facet\include\facet\vkcommand.h
-c:\buildslave\steamvr_rel_win64\build\src\facet\include\facet\vkresource.h
-c:\buildslave\steamvr_rel_win64\build\src\facet\include\facet\vkresourcepool.h
-c:\buildslave\steamvr_rel_win64\build\src\facet\src\panelmask.cpp
-c:\buildslave\steamvr_rel_win64\build\src\facet\src\vkalloc.cpp
-c:\buildslave\steamvr_rel_win64\build\src\facet\src\vkcommand.cpp
-c:\buildslave\steamvr_rel_win64\build\src\facet\src\vkcommand.cpp:308
-c:\buildslave\steamvr_rel_win64\build\src\facet\src\vkdescriptors.cpp
-c:\buildslave\steamvr_rel_win64\build\src\facet\src\vkresource.cpp
-c:\buildslave\steamvr_rel_win64\build\src\facet\src\vkshaderpipeline.cpp
-c:\buildslave\steamvr_rel_win64\build\src\facet\src\vksync.cpp
-c:\buildslave\steamvr_rel_win64\build\src\facet\src\vkutils.cpp
-c:\buildslave\steamvr_rel_win64\build\src\prism\plugins\prism_graphics\Retail\win64\2017\prism_graphics.pdb
-c:\buildslave\steamvr_rel_win64\build\src\prism\plugins\prism_graphics\composite.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\strtools_public.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\include\facet\vkalloc.h
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\include\facet\vkcommand.h
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\include\facet\vkresource.h
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\include\facet\vkresourcepool.h
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\src\panelmask.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\src\vkalloc.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\src\vkcommand.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\src\vkcommand.cpp:308
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\src\vkdescriptors.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\src\vkresource.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\src\vkshaderpipeline.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\src\vksync.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\src\vkutils.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\prism\plugins\prism_graphics\composite.cpp
 clear_color
 context.pRuntimeCmd == nullptr
 createInfo.pComputeDistortion

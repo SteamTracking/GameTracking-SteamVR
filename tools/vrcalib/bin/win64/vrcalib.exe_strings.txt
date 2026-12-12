@@ -696,6 +696,7 @@ Bracket found: current step (
 Bracketing phase found step size: 
 Bset requires a single right-hand side
 Bset requires xtype of L and B to match
+C:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcalib\Retailvrcalib_public\win64\2017\vrcalib_public.pdb
 C:\temp\
 C:\tmp\
 CFF 
@@ -1546,7 +1547,6 @@ _initialize_narrow_environment
 _initialize_onexit_table
 _initterm
 _initterm_e
-_invalid_parameter_noinfo
 _invalid_parameter_noinfo_noreturn
 _isnan
 _localtime64_s
@@ -1653,12 +1653,11 @@ blue_dest
 blue_src
 bracket width: 
 bracketing containing such a point. Accepting 
-c:\buildslave\steamvr_rel_win64\build\src\vortexcameralib\opencv_misc.cpp
-c:\buildslave\steamvr_rel_win64\build\src\vortexlib\distortion.cpp
-c:\buildslave\steamvr_rel_win64\build\src\vortexlib\stereo_setup.cpp
-c:\buildslave\steamvr_rel_win64\build\src\vrcalib\Retailvrcalib_public\win64\2017\vrcalib_public.pdb
-c:\buildslave\steamvr_rel_win64\build\src\vrcalib\terminal.cpp
-c:\buildslave\steamvr_rel_win64\build\src\vrcalib\vrcalib_utils.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vortexcameralib\opencv_misc.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vortexlib\distortion.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vortexlib\stereo_setup.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcalib\terminal.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcalib\vrcalib_utils.cpp
 cal_method
 calibrate_eye_to_head
 calloc

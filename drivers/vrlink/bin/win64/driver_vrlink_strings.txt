@@ -364,7 +364,6 @@ $0option $1;\n
 .?AUToBase_t@Detail@Reflection@@
 .?AU_Crt_new_delete@std@@
 .?AV<lambda_04103da6412327e603633ce4cd0b1ff8>@@
-.?AV<lambda_0881c9906f05f503e42109ac226d18eb>@@
 .?AV<lambda_091a95096c4d84b5e5bd0b9ad9faa18e>@@
 .?AV<lambda_18a314cd491848b72f3b3e9798065abb>@@
 .?AV<lambda_18c16c7f54b6ef613ac8ab67a502910f>@@
@@ -392,6 +391,7 @@ $0option $1;\n
 .?AV<lambda_72dc3f5b1a8101cc2c468d2120a50486>@@
 .?AV<lambda_73c8c56af3739440ca8f423c010128b0>@@
 .?AV<lambda_758218a6081bd8528f1dbb1a976afb78>@@
+.?AV<lambda_75c42eca9d03d2bb1fcd4c5999a3ca49>@@
 .?AV<lambda_7cb3ae86a555bd1884286d99351cb75a>@@
 .?AV<lambda_80ca4e5c2af80191d4f999830d198e9f>@@
 .?AV<lambda_81c470c46a3ead630399065a6d3a0c8e>@@
@@ -461,7 +461,6 @@ $0option $1;\n
 .?AV?$_Func_impl_no_alloc@P6A_NPEA_KPEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBV12@PEAX@Z_NPEA_KPEAV12@AEBV12@PEAX@std@@
 .?AV?$_Func_impl_no_alloc@P6A_NPEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@0PEBUImage@tinygltf@@_NPEBUFsCallbacks@4@PEBUURICallbacks@4@PEAV12@PEAX@Z_NPEBV12@PEBV12@PEBU34@_NPEBU54@PEBU64@PEAV12@PEAX@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_04103da6412327e603633ce4cd0b1ff8>@@XW4ELogLevel@@PEBDPEAX@std@@
-.?AV?$_Func_impl_no_alloc@V<lambda_0881c9906f05f503e42109ac226d18eb>@@PEAXPEBD@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_091a95096c4d84b5e5bd0b9ad9faa18e>@@XAEBUSVLReconstructionSequence@@@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_18a314cd491848b72f3b3e9798065abb>@@XW4ValueTransportID@@_N@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_18c16c7f54b6ef613ac8ab67a502910f>@@XW4ValueTransportID@@_N@std@@
@@ -489,6 +488,7 @@ $0option $1;\n
 .?AV?$_Func_impl_no_alloc@V<lambda_72dc3f5b1a8101cc2c468d2120a50486>@@XAEBVValue@Json@@@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_73c8c56af3739440ca8f423c010128b0>@@XW4ValueTransportID@@_N@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_758218a6081bd8528f1dbb1a976afb78>@@XW4ValueTransportID@@_N@std@@
+.?AV?$_Func_impl_no_alloc@V<lambda_75c42eca9d03d2bb1fcd4c5999a3ca49>@@PEAXPEBD@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_7cb3ae86a555bd1884286d99351cb75a>@@XW4ValueTransportID@@_N@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_80ca4e5c2af80191d4f999830d198e9f>@@XW4ValueTransportID@@_N@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_81c470c46a3ead630399065a6d3a0c8e>@@XAEBVValue@Json@@@std@@
@@ -1106,7 +1106,6 @@ $0option $1;\n
 ??_7codecvt_base@std@@6B@
 ??_7facet@locale@std@@6B@
 ??_7ios_base@std@@6B@
-?_BADOFF@std@@3_JB
 ?_Decref@facet@locale@std@@UEAAPEAV_Facet_base@3@XZ
 ?_Execute_once@std@@YAHAEAUonce_flag@1@P6AHPEAX1PEAPEAX@Z1@Z
 ?_Fiopen@std@@YAPEAU_iobuf@@PEBDHH@Z
@@ -1695,6 +1694,7 @@ C420p10
 C://temp//firstframes_
 C:\Program Files\Common Files\SSL
 C:\Program Files\OpenSSL\lib\engines-1_1
+C:\buildworker\steamvr_rel_hotfix_win64\build\src\vrlink\driver_vrlink\Retail\win64\2017\driver_vrlink.pdb
 C:\temp
 C:\temp\eventlog.txt
 C:\temp\firstframeslog.txt
@@ -6053,20 +6053,19 @@ c2tnb239v2
 c2tnb239v3
 c2tnb359v1
 c2tnb431r1
-c:\buildslave\steamvr_rel_win64\build\src\common\generated_proto_x64\steammessages_unified_base.steamclient.pb.cc
-c:\buildslave\steamvr_rel_win64\build\src\common\generated_proto_x64\vrshared_base.pb.cc
-c:\buildslave\steamvr_rel_win64\build\src\common\generated_proto_x64\vrshared_dashboardrequest.pb.cc
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcommon\animation\animresourcemanager.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcommon\vrmailbox.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\logbuffer.cpp
-c:\buildslave\steamvr_rel_win64\build\src\vrlink\driver_vrlink\Retail\win64\2017\driver_vrlink.pdb
-c:\buildslave\steamvr_rel_win64\build\src\vrlink\driver_vrlink\hmd.cpp:3216
-c:\buildslave\steamvr_rel_win64\build\src\vrlink\driver_vrlink\hmd.cpp:3364
-c:\buildslave\steamvr_rel_win64\build\src\vrlink\driver_vrlink\hmd.cpp:3483
-c:\buildslave\steamvr_rel_win64\build\src\vrlink\driver_vrlink\hmdd3d11.cpp:1443
-c:\buildslave\steamvr_rel_win64\build\src\vrlink\driver_vrlink\hmdd3d11.cpp:1519
-c:\buildslave\steamvr_rel_win64\build\src\vrlink\driver_vrlink\steamvrlink.cpp
-c:\buildslave\steamvr_rel_win64\build\src\vrlink\driver_vrlink\videonvenc.cpp:1551
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\generated_proto_x64\steammessages_unified_base.steamclient.pb.cc
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\generated_proto_x64\vrshared_base.pb.cc
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\generated_proto_x64\vrshared_dashboardrequest.pb.cc
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcommon\animation\animresourcemanager.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcommon\vrmailbox.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\logbuffer.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrlink\driver_vrlink\hmd.cpp:3216
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrlink\driver_vrlink\hmd.cpp:3364
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrlink\driver_vrlink\hmd.cpp:3483
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrlink\driver_vrlink\hmdd3d11.cpp:1443
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrlink\driver_vrlink\hmdd3d11.cpp:1519
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrlink\driver_vrlink\steamvrlink.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrlink\driver_vrlink\videonvenc.cpp:1551
 cACertificate
 cAoption requires an argument -- %c
 cAudBufAvg

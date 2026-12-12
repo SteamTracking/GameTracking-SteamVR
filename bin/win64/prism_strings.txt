@@ -79,7 +79,6 @@
 %s: allocator not initialized
 %s: already created
 %s: at least one signal point is required
-%s: attempt to block on incomplete query set: %s
 %s: attempted to add additional compute stage to compute pipeline
 %s: attempted to add stage to already initalized pipeline
 %s: attempted to bind a non-initalized pipeline
@@ -245,7 +244,7 @@
 .?AV?$_Func_impl_no_alloc@P6AXW4ELogLevel@@PEBDPEAX@ZXW41@PEBDPEAX@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_2d4b9bd805c205933c366a2a96e134e0>@@XW4ELogLevel@@PEBDPEAX@std@@
 .?AV?$_LaunchPad@V?$unique_ptr@V?$tuple@V<lambda_3f2c4069fe6247a8c253571d67800091>@@@std@@U?$default_delete@V?$tuple@V<lambda_3f2c4069fe6247a8c253571d67800091>@@@std@@@2@@std@@@std@@
-.?AV?$_LaunchPad@V?$unique_ptr@V?$tuple@V<lambda_ad411c34508d3fca01cb19636afa7601>@@UPrismRunParameters_t@@@std@@U?$default_delete@V?$tuple@V<lambda_ad411c34508d3fca01cb19636afa7601>@@UPrismRunParameters_t@@@std@@@2@@std@@@std@@
+.?AV?$_LaunchPad@V?$unique_ptr@V?$tuple@V<lambda_e96792fd58b780b126d112be9a7bf6be>@@UPrismRunParameters_t@@@std@@U?$default_delete@V?$tuple@V<lambda_e96792fd58b780b126d112be9a7bf6be>@@UPrismRunParameters_t@@@std@@@2@@std@@@std@@
 .?AVAccessDAGBuilderPass@rps@@
 .?AVCNonCopyable@@
 .?AVCPrism@@
@@ -396,6 +395,7 @@ BC7_UNORM_SRGB
 Bind(nodeDeclId, nodeInfo.callbackInfo)
 Blank
 BlendState
+C:\buildworker\steamvr_rel_hotfix_win64\build\src\prism\Retail\win64\2017\prism.pdb
 C:\workspace\vr\steamvr\main\src\thirdparty\renderpipelineshaders\src\core/rps_persistent_index_generator.hpp
 C:\workspace\vr\steamvr\main\src\thirdparty\renderpipelineshaders\src\core/rps_util.hpp
 C:\workspace\vr\steamvr\main\src\thirdparty\renderpipelineshaders\src\core\rps_device.cpp
@@ -1188,41 +1188,40 @@ bad array new length
 before
 blockId != pPrevBlock->blockId
 buffer
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\ipcwin32.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\logbuffer.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\sharedresourcenamespace.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\strtools_public.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\threadwatchdog.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\vripcsharedstate.cpp
-c:\buildslave\steamvr_rel_win64\build\src\facet\include\facet\vkalloc.h
-c:\buildslave\steamvr_rel_win64\build\src\facet\include\facet\vkresource.h
-c:\buildslave\steamvr_rel_win64\build\src\facet\include\facet\vkresourcepool.h
-c:\buildslave\steamvr_rel_win64\build\src\facet\include\facet\vktimelinepoint.h
-c:\buildslave\steamvr_rel_win64\build\src\facet\src\facetutils.cpp
-c:\buildslave\steamvr_rel_win64\build\src\facet\src\meshutils.cpp
-c:\buildslave\steamvr_rel_win64\build\src\facet\src\vkalloc.cpp
-c:\buildslave\steamvr_rel_win64\build\src\facet\src\vkcommand.cpp
-c:\buildslave\steamvr_rel_win64\build\src\facet\src\vkcommand.cpp:308
-c:\buildslave\steamvr_rel_win64\build\src\facet\src\vkcommandbatch.cpp
-c:\buildslave\steamvr_rel_win64\build\src\facet\src\vkdescriptors.cpp
-c:\buildslave\steamvr_rel_win64\build\src\facet\src\vkdevice.cpp
-c:\buildslave\steamvr_rel_win64\build\src\facet\src\vkimagehistory.cpp
-c:\buildslave\steamvr_rel_win64\build\src\facet\src\vkresource.cpp
-c:\buildslave\steamvr_rel_win64\build\src\facet\src\vkshaderpipeline.cpp
-c:\buildslave\steamvr_rel_win64\build\src\facet\src\vksync.cpp
-c:\buildslave\steamvr_rel_win64\build\src\prism\Retail\win64\2017\prism.pdb
-c:\buildslave\steamvr_rel_win64\build\src\prism\src\clientswapchain.cpp
-c:\buildslave\steamvr_rel_win64\build\src\prism\src\framehallucination.cpp
-c:\buildslave\steamvr_rel_win64\build\src\prism\src\motionestimation.cpp
-c:\buildslave\steamvr_rel_win64\build\src\prism\src\motionestimation.cpp:1090
-c:\buildslave\steamvr_rel_win64\build\src\prism\src\motionsmoothing.cpp
-c:\buildslave\steamvr_rel_win64\build\src\prism\src\prism.cpp
-c:\buildslave\steamvr_rel_win64\build\src\prism\src\prism.cpp:1269
-c:\buildslave\steamvr_rel_win64\build\src\prism\src\prism.cpp:808
-c:\buildslave\steamvr_rel_win64\build\src\prism\src\prism.cpp:935
-c:\buildslave\steamvr_rel_win64\build\src\prism\src\prism_capi.cpp
-c:\buildslave\steamvr_rel_win64\build\src\prism\src\prismclient.cpp
-c:\buildslave\steamvr_rel_win64\build\src\prism\src\prismposeprovider_null.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\ipcwin32.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\logbuffer.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\sharedresourcenamespace.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\strtools_public.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\threadwatchdog.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\vripcsharedstate.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\include\facet\vkalloc.h
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\include\facet\vkresource.h
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\include\facet\vkresourcepool.h
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\include\facet\vktimelinepoint.h
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\src\facetutils.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\src\meshutils.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\src\vkalloc.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\src\vkcommand.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\src\vkcommand.cpp:308
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\src\vkcommandbatch.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\src\vkdescriptors.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\src\vkdevice.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\src\vkimagehistory.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\src\vkresource.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\src\vkshaderpipeline.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\src\vksync.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\prism\src\clientswapchain.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\prism\src\framehallucination.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\prism\src\motionestimation.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\prism\src\motionestimation.cpp:1090
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\prism\src\motionsmoothing.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\prism\src\prism.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\prism\src\prism.cpp:1269
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\prism\src\prism.cpp:808
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\prism\src\prism.cpp:935
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\prism\src\prism_capi.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\prism\src\prismclient.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\prism\src\prismposeprovider_null.cpp
 c:\workspace\vr\steamvr\main\src\thirdparty\renderpipelineshaders\src\core\rps_util.hpp
 c_builtInNodeNames[tableIdx].id != nodeDeclId
 ceilf
@@ -1269,7 +1268,6 @@ execInfo.numArgs == pSignature->GetParamDecls().size()
 execInfo.pProgram
 exp2f
 facet::CVkTimestampQueryPool<2>::Create
-facet::CVkTimestampQueryPool<2>::UpdateResults
 facet::CVkTimestampQueryPoolBase::Initialize
 facet::CVkTimestampQueryPoolBase::UpdateResults
 facet::GenerateVisibleAreaMesh
@@ -1293,7 +1291,6 @@ hRpslEntry != RPS_NULL_HANDLE
 indirect_arg
 input.colorIndices.nSwapchainIndex != SwapchainIndices_t::k_nInvalidSwapchainIndex
 invalid
-invalid bitset<N> position
 invalid string position
 isdigit
 it != m_importedClients.end()

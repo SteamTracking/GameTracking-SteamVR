@@ -143,6 +143,7 @@
 ?toInt@QString@@QEBAHPEA_NH@Z
 ?toUInt@QString@@QEBAIPEA_NH@Z
 ?wheelEvent@QWidget@@MEAAXPEAVQWheelEvent@@@Z
+C:\buildworker\steamvr_rel_hotfix_win64\build\src\restarthelper\Retail\win64\2017\restarthelper.pdb
 CQRestartHelperMainWindow
 CloseHandle
 CommandLineToArgvW
@@ -207,7 +208,6 @@ api-ms-win-crt-runtime-l1-1-0.dll
 api-ms-win-crt-stdio-l1-1-0.dll
 bad allocation
 bad array new length
-c:\buildslave\steamvr_rel_win64\build\src\restarthelper\Retail\win64\2017\restarthelper.pdb
 exit
 failed.
 free

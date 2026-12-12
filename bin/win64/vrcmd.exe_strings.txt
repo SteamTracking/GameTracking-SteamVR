@@ -230,8 +230,8 @@ $0option $1;\n
 .?AV<lambda_041ee88a809af1d97d17062a5ac7fcfc>@@
 .?AV<lambda_076f0acee9e6b14b08cad2ce3c484fd4>@@
 .?AV<lambda_099b98a67f727678d8deef3b05f99bf7>@@
+.?AV<lambda_0c23a1e2f6ee628f7f8fe1e5ac586266>@@
 .?AV<lambda_0f1c2df097fdebec82bd0a2df7b17557>@@
-.?AV<lambda_124ad2de1529221a6014ff59603fe040>@@
 .?AV<lambda_1426f16503e1a727439b55d2cca69a57>@@
 .?AV<lambda_1d4708d73330fcdc9413f7b42cf02484>@@
 .?AV<lambda_1ecd3b48a05adf783036af8718bb8837>@@
@@ -309,8 +309,8 @@ $0option $1;\n
 .?AV?$_Func_impl_no_alloc@V<lambda_041ee88a809af1d97d17062a5ac7fcfc>@@X$$V@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_076f0acee9e6b14b08cad2ce3c484fd4>@@X$$V@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_099b98a67f727678d8deef3b05f99bf7>@@X$$V@std@@
+.?AV?$_Func_impl_no_alloc@V<lambda_0c23a1e2f6ee628f7f8fe1e5ac586266>@@PEAXPEBD@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_0f1c2df097fdebec82bd0a2df7b17557>@@X$$V@std@@
-.?AV?$_Func_impl_no_alloc@V<lambda_124ad2de1529221a6014ff59603fe040>@@PEAXPEBD@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_1426f16503e1a727439b55d2cca69a57>@@X$$V@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_1d4708d73330fcdc9413f7b42cf02484>@@X$$V@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_1ecd3b48a05adf783036af8718bb8837>@@X$$V@std@@
@@ -595,7 +595,6 @@ $0option $1;\n
 ??_7codecvt_base@std@@6B@
 ??_7facet@locale@std@@6B@
 ??_7ios_base@std@@6B@
-?_BADOFF@std@@3_JB
 ?_Decref@facet@locale@std@@UEAAPEAV_Facet_base@3@XZ
 ?_Execute_once@std@@YAHAEAUonce_flag@1@P6AHPEAX1PEAPEAX@Z1@Z
 ?_Incref@facet@locale@std@@UEAAXXZ
@@ -669,6 +668,7 @@ Button 2 Text!
 Button 3 Text!
 Button event: %s from %u %s\n
 Byte size calculation and serialization were inconsistent.  This may indicate a bug in protocol buffers or it may be caused by concurrent modification of the message.
+C:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcmd\Retail\win64\2017\vrcmd.pdb
 CHECK failed: !coded_out.HadError(): 
 CHECK failed: !out.HadError(): 
 CHECK failed: (&from) != (this): 
@@ -1207,6 +1207,8 @@ Prop_Firmware_ProgrammingTarget_String
 Prop_Firmware_RemindUpdate_Bool
 Prop_Firmware_UpdateAvailable_Bool
 Prop_GraphicsAdapterLuid_Uint64
+Prop_HWSurveyManufacturerName_String
+Prop_HWSurveyModelNumber_String
 Prop_HardwareRevision_String
 Prop_HardwareRevision_Uint64
 Prop_HasCameraComponent_Bool
@@ -1946,16 +1948,15 @@ bool
 brazilian
 bulgarian
 bytes
-c:\buildslave\steamvr_rel_win64\build\src\common\generated_proto_x64\steammessages_unified_base.steamclient.pb.cc
-c:\buildslave\steamvr_rel_win64\build\src\common\generated_proto_x64\vrshared_base.pb.cc
-c:\buildslave\steamvr_rel_win64\build\src\common\generated_proto_x64\vrshared_dashboardrequest.pb.cc
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcommon\ilockablepropertycontainer.h
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcommon\openvr_internal.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcommon\propertymanager.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\ipcpipe.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\ipcwin32.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\strtools_public.cpp
-c:\buildslave\steamvr_rel_win64\build\src\vrcmd\Retail\win64\2017\vrcmd.pdb
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\generated_proto_x64\steammessages_unified_base.steamclient.pb.cc
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\generated_proto_x64\vrshared_base.pb.cc
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\generated_proto_x64\vrshared_dashboardrequest.pb.cc
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcommon\ilockablepropertycontainer.h
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcommon\openvr_internal.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcommon\propertymanager.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\ipcpipe.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\ipcwin32.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\strtools_public.cpp
 client
 collectComments
 compositor_stats

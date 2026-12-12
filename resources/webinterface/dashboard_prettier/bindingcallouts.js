@@ -1,4 +1,4 @@
-var CLSTAMP = "11288001";
+var CLSTAMP = "11333158";
 (() => {
   "use strict";
   var t,
@@ -1497,4 +1497,4 @@ var CLSTAMP = "11288001";
     () => n(1278),
   );
   i = n.O(i);
-})(); //# sourceMappingURL=file:///home/buildbot/buildslave/steamvr_rel_npm_vrwebui/build/public/runtime/resources/webinterface/dashboard/sourcemaps/bindingcallouts.js.map
+})(); //# sourceMappingURL=file:///home/buildbot/buildslave/steamvr_rel_hotfix_npm_vrwebui/build/public/runtime/resources/webinterface/dashboard/sourcemaps/bindingcallouts.js.map

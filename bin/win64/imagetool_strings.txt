@@ -2728,12 +2728,12 @@ $wtpt
 ?PKG
 ?UUUUUU
 ?XML
-?_BADOFF@std@@3_JB
 ?_Ios_base_dtor@ios_base@std@@CAXPEAV12@@Z
 ?_Ipfx@?$basic_istream@DU?$char_traits@D@std@@@std@@QEAA_N_N@Z
 ?_Lock@?$basic_streambuf@DU?$char_traits@D@std@@@std@@UEAAXXZ
 ?_Pninc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAPEADXZ
 ?_Unlock@?$basic_streambuf@DU?$char_traits@D@std@@@std@@UEAAXXZ
+?_Xbad_alloc@std@@YAXXZ
 ?_Xlength_error@std@@YAXPEBD@Z
 ?gibQ^AX>
 ?imbue@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAXAEBVlocale@2@@Z
@@ -3203,6 +3203,7 @@ Bytes: 0x%02X 0x%02X 0x%02X 0x%02X\n
 C %g %g %g %g %g %g Z\n
 C %g %g %g %g %g %g\n
 C14N 
+C:\buildworker\steamvr_rel_hotfix_win64\build\src\imagetool\Retail\win64\2017\imagetool.pdb
 C<Tn
 CACHE
 CACHEOFF
@@ -9917,7 +9918,6 @@ burlywood4
 bytes != NULL
 bzero
 c 92
-c:\buildslave\steamvr_rel_win64\build\src\imagetool\Retail\win64\2017\imagetool.pdb
 c:\users\aaronl\imagemagick-windows\glib\glib\gconvert.c
 c:\users\aaronl\imagemagick-windows\glib\glib\gdir.c
 c:\users\aaronl\imagemagick-windows\glib\glib\gerror.c

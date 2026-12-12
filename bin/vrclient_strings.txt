@@ -592,8 +592,8 @@ $0rpc $1(.$2) returns (.$3)
 /data/src/common/vrcommon/vrrenderer/ivrrenderer.h
 /data/src/common/vrcommon/vrrenderer/sharedresource_linux.cpp
 /data/src/common/vrcommon/vrrenderer/vulkanrenderer.cpp
-/data/src/common/vrcommon/vrrenderer/vulkanrenderer.cpp:4970
-/data/src/common/vrcommon/vrrenderer/vulkanrenderer.cpp:5060
+/data/src/common/vrcommon/vrrenderer/vulkanrenderer.cpp:4976
+/data/src/common/vrcommon/vrrenderer/vulkanrenderer.cpp:5066
 /data/src/common/vrcommon/vrsystem.cpp
 /data/src/common/vrcommon/vrsystemlayersharedstate.cpp
 /data/src/common/vrcommon/vulkan.cpp
@@ -782,9 +782,9 @@ $0rpc $1(.$2) returns (.$3)
 /data/src/vrclient/vrdebug.cpp:60
 /data/src/vrclient/vrinput.cpp:1611
 /data/src/vrclient/vrmailboxclient.cpp
-/data/src/vrclient/vroverlay.cpp:1197
-/data/src/vrclient/vroverlay.cpp:1228
-/data/src/vrclient/vroverlay.cpp:982
+/data/src/vrclient/vroverlay.cpp:1217
+/data/src/vrclient/vroverlay.cpp:1248
+/data/src/vrclient/vroverlay.cpp:986
 /data/src/vrclient/vrsteamprivate.cpp
 /dev/null
 /device_was_drawn
@@ -2105,7 +2105,7 @@ Bindings from OpenXR for
 BlankEyeBuffer
 BlockQueueHeaderMutex_
 BlockQueueHeader_
-Blocking dashboard activated/deactivated events for F1 25
+Blocking dashboard activated/deactivated events for F1 24/25
 Boolean default must be true or false.
 Bootstrapper init
 BorrowResource
@@ -2846,6 +2846,7 @@ Extension range end number must be greater than start number.
 Extensions of MessageSets must be optional messages.
 Extensions to non-lite types can only be declared in non-lite files.  Note that you cannot extend a non-lite type to contain a lite type, but the reverse is allowed.
 Extra non-whitespace after JSON value.
+F1_24
 F1_25
 FACET_VULKAN_VALIDATION
 FALSE
@@ -4346,6 +4347,8 @@ Prop_Firmware_ProgrammingTarget_String
 Prop_Firmware_RemindUpdate_Bool
 Prop_Firmware_UpdateAvailable_Bool
 Prop_GraphicsAdapterLuid_Uint64
+Prop_HWSurveyManufacturerName_String
+Prop_HWSurveyModelNumber_String
 Prop_HardwareRevision_String
 Prop_HardwareRevision_Uint64
 Prop_HasCameraComponent_Bool
@@ -9238,6 +9241,7 @@ stdin
 stdout
 steam-runtime-launch-client
 steam.app.
+steam.app.2488620
 steam.app.3059520
 steam.overlay.
 steamMatchesHMDFramerate

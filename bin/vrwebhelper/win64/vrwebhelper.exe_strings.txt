@@ -153,7 +153,6 @@ $0option $1;\n
 .?AU_cef_urlparts_t@@
 .?AU_cef_window_info_t@@
 .?AV<lambda_012af672f03eb47ca95bf1b70095c82d>@@
-.?AV<lambda_01d7d5b8902562eab3836f1974cc9178>@@
 .?AV<lambda_032620495d5f325825a66fde00f571d1>@@
 .?AV<lambda_03b11171db50d8799c7b7600a93ac168>@@
 .?AV<lambda_04103da6412327e603633ce4cd0b1ff8>@@
@@ -341,6 +340,7 @@ $0option $1;\n
 .?AV<lambda_f1ce2bbd04497c401bef74f01da686ba>@@
 .?AV<lambda_f359d456661894dbcd8c376374f8674b>@@
 .?AV<lambda_f686a36d8a596cc1cce1b1d0c2bdb438>@@
+.?AV<lambda_f771f3e09f3f789fb78093d5fce6d0e0>@@
 .?AV<lambda_ff4b697850055f4228e6089145f04b7a>@@
 .?AV?$CRadixTrieBase@UCPickledRadixTrieNode@@VCPickledRadixTrieNodeRef@@@@
 .?AV?$CTextInputSuggestRadixTree@VCPickledRadixTrie@@@@
@@ -357,7 +357,6 @@ $0option $1;\n
 .?AV?$_Func_base@XW4ELogLevel@@PEBDPEAX@std@@
 .?AV?$_Func_impl_no_alloc@P6AXPEBD0I_NPEAXPEA_N@ZXPEBDPEBDI_NPEAXPEA_N@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_012af672f03eb47ca95bf1b70095c82d>@@XPEAVCVRWebHelperRendererHandler@@V?$scoped_refptr@VCefV8Value@@@@AEBV?$vector@V?$scoped_refptr@VCefV8Value@@@@V?$allocator@V?$scoped_refptr@VCefV8Value@@@@@std@@@std@@AEAV3@AEAV?$CefStringBase@UCefStringTraitsUTF8@@@@@std@@
-.?AV?$_Func_impl_no_alloc@V<lambda_01d7d5b8902562eab3836f1974cc9178>@@PEAXPEBD@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_032620495d5f325825a66fde00f571d1>@@XPEAVCVRWebHelperRendererHandler@@V?$scoped_refptr@VCefV8Value@@@@AEBV?$vector@V?$scoped_refptr@VCefV8Value@@@@V?$allocator@V?$scoped_refptr@VCefV8Value@@@@@std@@@std@@AEAV3@AEAV?$CefStringBase@UCefStringTraitsUTF8@@@@@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_03b11171db50d8799c7b7600a93ac168>@@XPEAVCVRWebHelperRendererHandler@@V?$scoped_refptr@VCefV8Value@@@@AEBV?$vector@V?$scoped_refptr@VCefV8Value@@@@V?$allocator@V?$scoped_refptr@VCefV8Value@@@@@std@@@std@@AEAV3@AEAV?$CefStringBase@UCefStringTraitsUTF8@@@@@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_04103da6412327e603633ce4cd0b1ff8>@@XW4ELogLevel@@PEBDPEAX@std@@
@@ -545,6 +544,7 @@ $0option $1;\n
 .?AV?$_Func_impl_no_alloc@V<lambda_f1ce2bbd04497c401bef74f01da686ba>@@XPEAVCVRWebHelperRendererHandler@@V?$scoped_refptr@VCefV8Value@@@@AEBV?$vector@V?$scoped_refptr@VCefV8Value@@@@V?$allocator@V?$scoped_refptr@VCefV8Value@@@@@std@@@std@@AEAV3@AEAV?$CefStringBase@UCefStringTraitsUTF8@@@@@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_f359d456661894dbcd8c376374f8674b>@@XPEAVCVRWebHelperRendererHandler@@V?$scoped_refptr@VCefV8Value@@@@AEBV?$vector@V?$scoped_refptr@VCefV8Value@@@@V?$allocator@V?$scoped_refptr@VCefV8Value@@@@@std@@@std@@AEAV3@AEAV?$CefStringBase@UCefStringTraitsUTF8@@@@@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_f686a36d8a596cc1cce1b1d0c2bdb438>@@XPEAVCVRWebHelperRendererHandler@@V?$scoped_refptr@VCefV8Value@@@@AEBV?$vector@V?$scoped_refptr@VCefV8Value@@@@V?$allocator@V?$scoped_refptr@VCefV8Value@@@@@std@@@std@@AEAV3@AEAV?$CefStringBase@UCefStringTraitsUTF8@@@@@std@@
+.?AV?$_Func_impl_no_alloc@V<lambda_f771f3e09f3f789fb78093d5fce6d0e0>@@PEAXPEBD@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_ff4b697850055f4228e6089145f04b7a>@@XPEAVCVRWebHelperRendererHandler@@V?$scoped_refptr@VCefV8Value@@@@AEBV?$vector@V?$scoped_refptr@VCefV8Value@@@@V?$allocator@V?$scoped_refptr@VCefV8Value@@@@@std@@@std@@AEAV3@AEAV?$CefStringBase@UCefStringTraitsUTF8@@@@@std@@
 .?AV?$_Func_impl_no_alloc@V?$_Binder@U_Unforced@std@@P8CVRMailbox@@EAAXAEBVValue@Json@@@ZPEAV3@AEBU?$_Ph@$00@2@@std@@XAEBVValue@Json@@@std@@
 .?AV?$_Func_impl_no_alloc@V?$_Binder@U_Unforced@std@@P8CVRWebHelperApp@@EAAXAEBVValue@Json@@@ZPEAV3@AEBU?$_Ph@$00@2@@std@@XAEBVValue@Json@@@std@@
@@ -830,7 +830,7 @@ $0option $1;\n
 0755a0099cb84cb99d91b47ab7b616435f207952
 126.0.0-HEAD.3183+g659afd3+chromium-126.0.6478.183
 127.0.0.1
-15:35:00
+17:45:12
 1e+9999
 5I)7
 8c8f13b1-60eb-4b6a-a433-de86104115ac
@@ -872,7 +872,6 @@ $0option $1;\n
 ??_7codecvt_base@std@@6B@
 ??_7facet@locale@std@@6B@
 ??_7ios_base@std@@6B@
-?_BADOFF@std@@3_JB
 ?_Decref@facet@locale@std@@UEAAPEAV_Facet_base@3@XZ
 ?_Getcat@?$ctype@D@std@@SA_KPEAPEBVfacet@locale@2@PEBV42@@Z
 ?_Getcoll@_Locinfo@std@@QEBA?AU_Collvec@@XZ
@@ -974,6 +973,7 @@ Boolean default must be true or false.
 Break
 Browser context created for browser "%s" (overlay key: "%s")\n
 Byte size calculation and serialization were inconsistent.  This may indicate a bug in protocol buffers or it may be caused by concurrent modification of the message.
+C:\buildworker\steamvr_rel_hotfix_win64\build\src\vrwebhelper\Retail\win64\2017\vrwebhelper.pdb
 CAudioEndpointVolumeCallback::CAudioEndpointVolumeCallback
 CAudioEndpointVolumeCallback::Register
 CCefClientHandler::BStartup: Unknown type %s\n
@@ -1154,6 +1154,7 @@ DXGI1: Failed to find matching adapter!\n\n
 Debug
 DebuggerEnabled
 DebuggerPort
+Dec 10 2026
 Default
 Default value for an enum field must be an identifier.
 DeleteCriticalSection
@@ -1753,7 +1754,6 @@ Not available to watchdog apps (131)
 Not calling InitVRAndLogging() since VR is already initialized.\n
 Not starting vrserver for background app (121)
 Note that enum values use C++ scoping rules, meaning that enum values are siblings of their type, not children of it.  Therefore, "
-Nov 30 2026
 Num Lock
 Num Lock Toggle
 Numbers starting with leading zero must be in octal.
@@ -1903,12 +1903,14 @@ SDL_PollEvent
 SDL_QuitSubSystem
 SDL_RaiseWindow
 SDL_RestoreWindow
+SDL_SetHint
 SDL_SetWindowData
 SDL_SetWindowPosition
 SDL_SetWindowSize
 SDL_SetWindowTitle
 SDL_ShowWindow
 SDL_UpdateWindowSurface
+SDL_VIDEO_ALLOW_SCREENSAVER
 SHELL32.dll
 SHGetFolderPathW
 STEAMVR_APPKEY
@@ -2804,28 +2806,27 @@ bulgarian
 button
 bytes
 c++ NewPromise
-c:\buildslave\steamvr_rel_win64\build\src\common\generated_proto_x64\steammessages_unified_base.steamclient.pb.cc
-c:\buildslave\steamvr_rel_win64\build\src\common\generated_proto_x64\vrshared_base.pb.cc
-c:\buildslave\steamvr_rel_win64\build\src\common\generated_proto_x64\vrshared_dashboardrequest.pb.cc
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcommon\commonkeycode.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcommon\computedsettings.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcommon\vrmailbox.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\ipcwin32.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\logbuffer.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\strtools_public.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\vrcrash.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\vripcsharedstate.cpp
-c:\buildslave\steamvr_rel_win64\build\src\vrwebhelper\Retail\win64\2017\vrwebhelper.pdb
-c:\buildslave\steamvr_rel_win64\build\src\vrwebhelper\cefclient_handler.cpp
-c:\buildslave\steamvr_rel_win64\build\src\vrwebhelper\cefclient_handler.cpp:2616
-c:\buildslave\steamvr_rel_win64\build\src\vrwebhelper\cefexecuteprocess_handler.cpp
-c:\buildslave\steamvr_rel_win64\build\src\vrwebhelper\vrwebhelper_app.cpp
-c:\buildslave\steamvr_rel_win64\build\src\vrwebhelper\vrwebhelper_app.cpp:410
-c:\buildslave\steamvr_rel_win64\build\src\vrwebhelper\vrwebhelper_app.cpp:740
-c:\buildslave\steamvr_rel_win64\build\src\vrwebhelper\vrwebhelper_javascript.cpp
-c:\buildslave\steamvr_rel_win64\build\src\vrwebhelper\vrwebhelper_javascript.cpp:5025
-c:\buildslave\steamvr_rel_win64\build\src\vrwebhelper\vrwebhelper_javascript.cpp:5135
-c:\buildslave\steamvr_rel_win64\build\src\vrwebhelper\vrwebhelper_javascript.cpp:5586
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\generated_proto_x64\steammessages_unified_base.steamclient.pb.cc
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\generated_proto_x64\vrshared_base.pb.cc
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\generated_proto_x64\vrshared_dashboardrequest.pb.cc
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcommon\commonkeycode.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcommon\computedsettings.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcommon\vrmailbox.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\ipcwin32.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\logbuffer.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\strtools_public.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\vrcrash.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\vripcsharedstate.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrwebhelper\cefclient_handler.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrwebhelper\cefclient_handler.cpp:2616
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrwebhelper\cefexecuteprocess_handler.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrwebhelper\vrwebhelper_app.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrwebhelper\vrwebhelper_app.cpp:415
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrwebhelper\vrwebhelper_app.cpp:745
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrwebhelper\vrwebhelper_javascript.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrwebhelper\vrwebhelper_javascript.cpp:5025
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrwebhelper\vrwebhelper_javascript.cpp:5135
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrwebhelper\vrwebhelper_javascript.cpp:5586
 cef_api_hash
 cef_browser_host_create_browser
 cef_command_line_create

@@ -1,4 +1,4 @@
-var CLSTAMP = "11288001";
+var CLSTAMP = "11333158";
 (self.webpackChunkvrwebui = self.webpackChunkvrwebui || []).push([
   [305],
   {
@@ -2722,18 +2722,18 @@ var CLSTAMP = "11288001";
           return "CVRGamepadUI_Message_ShowOrHideDashboardOrFrame_Response";
         }
       }
-      class I extends n.Message {
+      class L extends n.Message {
         static ImplementsStaticInterface() {}
         constructor(e = null) {
           super(),
-            I.prototype.user_brightness_value || i.Sg(I.M()),
+            L.prototype.user_brightness_value || i.Sg(L.M()),
             n.Message.initialize(this, e, 0, -1, void 0, null);
         }
         static M() {
           return (
-            I.sm_m ||
-              (I.sm_m = {
-                proto: I,
+            L.sm_m ||
+              (L.sm_m = {
+                proto: L,
                 fields: {
                   user_brightness_value: {
                     n: 1,
@@ -2742,57 +2742,20 @@ var CLSTAMP = "11288001";
                   },
                 },
               }),
-            I.sm_m
+            L.sm_m
           );
         }
         static MBF() {
-          return I.sm_mbf || (I.sm_mbf = i.w0(I.M())), I.sm_mbf;
-        }
-        toObject(e = !1) {
-          return I.toObject(e, this);
-        }
-        static toObject(e, t) {
-          return i.BT(I.M(), e, t);
-        }
-        static fromObject(e) {
-          return i.Uq(I.M(), e);
-        }
-        static deserializeBinary(e) {
-          let t = new (a().BinaryReader)(e),
-            r = new I();
-          return I.deserializeBinaryFromReader(r, t);
-        }
-        static deserializeBinaryFromReader(e, t) {
-          return i.zj(I.MBF(), e, t);
-        }
-        serializeBinary() {
-          var e = new (a().BinaryWriter)();
-          return I.serializeBinaryToWriter(this, e), e.getResultBuffer();
-        }
-        static serializeBinaryToWriter(e, t) {
-          i.i0(I.M(), e, t);
-        }
-        serializeBase64String() {
-          var e = new (a().BinaryWriter)();
-          return I.serializeBinaryToWriter(this, e), e.getResultBase64String();
-        }
-        getClassName() {
-          return "CVRGamepadUI_Message_SetDisplayBrightness_Request";
-        }
-      }
-      class L extends n.Message {
-        static ImplementsStaticInterface() {}
-        constructor(e = null) {
-          super(), n.Message.initialize(this, e, 0, -1, void 0, null);
+          return L.sm_mbf || (L.sm_mbf = i.w0(L.M())), L.sm_mbf;
         }
         toObject(e = !1) {
           return L.toObject(e, this);
         }
         static toObject(e, t) {
-          return e ? { $jspbMessageInstance: t } : {};
+          return i.BT(L.M(), e, t);
         }
         static fromObject(e) {
-          return new L();
+          return i.Uq(L.M(), e);
         }
         static deserializeBinary(e) {
           let t = new (a().BinaryReader)(e),
@@ -2800,16 +2763,53 @@ var CLSTAMP = "11288001";
           return L.deserializeBinaryFromReader(r, t);
         }
         static deserializeBinaryFromReader(e, t) {
-          return e;
+          return i.zj(L.MBF(), e, t);
         }
         serializeBinary() {
           var e = new (a().BinaryWriter)();
           return L.serializeBinaryToWriter(this, e), e.getResultBuffer();
         }
-        static serializeBinaryToWriter(e, t) {}
+        static serializeBinaryToWriter(e, t) {
+          i.i0(L.M(), e, t);
+        }
         serializeBase64String() {
           var e = new (a().BinaryWriter)();
           return L.serializeBinaryToWriter(this, e), e.getResultBase64String();
+        }
+        getClassName() {
+          return "CVRGamepadUI_Message_SetDisplayBrightness_Request";
+        }
+      }
+      class I extends n.Message {
+        static ImplementsStaticInterface() {}
+        constructor(e = null) {
+          super(), n.Message.initialize(this, e, 0, -1, void 0, null);
+        }
+        toObject(e = !1) {
+          return I.toObject(e, this);
+        }
+        static toObject(e, t) {
+          return e ? { $jspbMessageInstance: t } : {};
+        }
+        static fromObject(e) {
+          return new I();
+        }
+        static deserializeBinary(e) {
+          let t = new (a().BinaryReader)(e),
+            r = new I();
+          return I.deserializeBinaryFromReader(r, t);
+        }
+        static deserializeBinaryFromReader(e, t) {
+          return e;
+        }
+        serializeBinary() {
+          var e = new (a().BinaryWriter)();
+          return I.serializeBinaryToWriter(this, e), e.getResultBuffer();
+        }
+        static serializeBinaryToWriter(e, t) {}
+        serializeBase64String() {
+          var e = new (a().BinaryWriter)();
+          return I.serializeBinaryToWriter(this, e), e.getResultBase64String();
         }
         getClassName() {
           return "CVRGamepadUI_Message_SetDisplayBrightness_Response";
@@ -4681,8 +4681,8 @@ var CLSTAMP = "11288001";
           strMethod: "ShowOrHideDashboardOrFrame",
         },
         "SetDisplayBrightness#1": {
-          msgClassRequest_t: I,
-          msgClassResponse_t: L,
+          msgClassRequest_t: L,
+          msgClassResponse_t: I,
           strMethod: "SetDisplayBrightness",
         },
         "SetHMDSettings#1": {
@@ -5186,20 +5186,9 @@ var CLSTAMP = "11288001";
         (0, n.Cg)([i.o], w.prototype, "stopTest", null);
       const C = (0, o.PA)(() =>
         R.c.m_bRoomViewMonochrome
-          ? l.createElement(v.tE, {
-              name: "/settings/camera/monochromeTintHue",
-              min: 0,
-              max: 1,
-              detents: [0.67],
+          ? l.createElement(v.Pw, {
+              nameHue: "/settings/camera/monochromeTintHue",
               label: (0, p.we)("#Settings_Camera_Color_Tint"),
-              valueStyleVariant: f.Te.OnHandle,
-              renderValue: (e) => {
-                var t;
-                return null !== (t = null == e ? void 0 : e.toFixed(2)) &&
-                  void 0 !== t
-                  ? t
-                  : "-";
-              },
             })
           : null,
       );
@@ -5291,10 +5280,33 @@ var CLSTAMP = "11288001";
       let B = class extends v.yO {
         constructor(e) {
           super(e),
+            (this.m_bPageEnabledRoomView = !1),
             (this.state = {
               cameraRateValue: this.fetchCameraRate(),
               showCameraTest: !1,
             });
+        }
+        componentDidMount() {
+          this.props.active && this.onPageShown();
+        }
+        componentDidUpdate(e) {
+          this.props.active && !e.active
+            ? this.onPageShown()
+            : !this.props.active && e.active && this.onPageHidden();
+        }
+        componentWillUnmount() {
+          this.onPageHidden();
+        }
+        onPageShown() {
+          (null === VRHTML || void 0 === VRHTML
+            ? void 0
+            : VRHTML.IsSteamFrame()) &&
+            !R.c.roomViewEnabled &&
+            ((0, R.s)(!0), (this.m_bPageEnabledRoomView = !0));
+        }
+        onPageHidden() {
+          this.m_bPageEnabledRoomView &&
+            ((0, R.s)(!1), (this.m_bPageEnabledRoomView = !1));
         }
         cameraEnabled() {
           return g.HR.settings.get(m.xz);
@@ -5545,8 +5557,8 @@ var CLSTAMP = "11288001";
         (0, n.Cg)([i.o], B.prototype, "onStopCameraTest", null),
         (0, n.Cg)([s.computed], B.prototype, "currentRoomViewStyle", null),
         (B = (0, n.Cg)([o.PA], B));
-      var I = r(2928),
-        L = r(1835);
+      var L = r(2928),
+        I = r(1835);
       let P = class extends v.yO {
         constructor(e) {
           super(e);
@@ -5556,7 +5568,7 @@ var CLSTAMP = "11288001";
             ? l.createElement(
                 l.Fragment,
                 null,
-                !L.SW.isVRGamepadUI &&
+                !I.SW.isVRGamepadUI &&
                   l.createElement(v.xS, {
                     name: m.md,
                     label: (0, p.we)("#Settings_Dashboard_Position"),
@@ -5591,13 +5603,13 @@ var CLSTAMP = "11288001";
                     g.HR.SetSettingsValue(m.p5, e ? 1 : 0);
                   },
                 }),
-                !L.SW.isVRGamepadUI &&
+                !I.SW.isVRGamepadUI &&
                   l.createElement(v.Al, {
                     name: "/settings/dashboard/showPowerOptions",
                     label: (0, p.we)("#Settings_ShowPowerMenu"),
                     visibility: v.Z3.Advanced,
                   }),
-                !L.SW.isVRGamepadUI &&
+                !I.SW.isVRGamepadUI &&
                   l.createElement(v.Al, {
                     name: "/settings/dashboard/showDesktop",
                     label: (0, p.we)("#Settings_ShowDesktopViews"),
@@ -5669,13 +5681,13 @@ var CLSTAMP = "11288001";
                   label: (0, p.we)("#Settings_TheaterScreenAlignment"),
                   items: [
                     {
-                      value: L.tb.PlayArea,
+                      value: I.tb.PlayArea,
                       sLabel: (0, p.we)(
                         "#Settings_TheaterScreenAlignment_PlayArea",
                       ),
                     },
                     {
-                      value: L.tb.Dashboard,
+                      value: I.tb.Dashboard,
                       sLabel: (0, p.we)(
                         "#Settings_TheaterScreenAlignment_Dashboard",
                       ),
@@ -6031,7 +6043,7 @@ var CLSTAMP = "11288001";
               : "#Advanced_TrackingRecordingStart",
           );
           function b() {
-            return L.SW.m_bTrackingRecording;
+            return I.SW.m_bTrackingRecording;
           }
           function S() {
             b()
@@ -6704,7 +6716,7 @@ var CLSTAMP = "11288001";
           }),
           l.createElement(v.WZ, {
             label: (0, p.we)("#Settings_VersionInfo_WebpackBuildTime"),
-            value: new Date(1796081291e3).toLocaleString() + "",
+            value: new Date(1796953147e3).toLocaleString() + "",
           }),
           l.createElement(v.WZ, {
             label: (0, p.we)("#Settings_VersionInfo_SteamVRHmdTrackingInfo"),
@@ -6938,7 +6950,7 @@ var CLSTAMP = "11288001";
                     label: (0, p.we)("#Settings_HomeAppCheck"),
                     title: (0, p.we)("#Settings_HomeAppDesc"),
                   }),
-                !L.SW.isVRGamepadUI &&
+                !I.SW.isVRGamepadUI &&
                   l.createElement(v.xS, {
                     name: m.md,
                     label: (0, p.we)("#Settings_Dashboard_Position"),
@@ -7792,7 +7804,7 @@ var CLSTAMP = "11288001";
               ),
           );
         });
-      function Ie() {
+      function Le() {
         const [e, t] = l.useState();
         return l.createElement(
           v.YO,
@@ -7820,7 +7832,7 @@ var CLSTAMP = "11288001";
           e && l.createElement("div", { className: "Subsection Label" }, e),
         );
       }
-      const Le = (0, o.PA)(() =>
+      const Ie = (0, o.PA)(() =>
           l.createElement(
             v.YO,
             { className: "SettingsItem" },
@@ -8435,7 +8447,7 @@ var CLSTAMP = "11288001";
             !1,
             l.createElement(Ue, null),
             l.createElement(Fe, null),
-            l.createElement(Le, null),
+            l.createElement(Ie, null),
             (null === VRHTML || void 0 === VRHTML
               ? void 0
               : VRHTML.IsSteamFrame()) &&
@@ -8519,7 +8531,7 @@ var CLSTAMP = "11288001";
             !1,
             !1,
             l.createElement(xe, null),
-            l.createElement(Ie, null),
+            l.createElement(Le, null),
             l.createElement(Oe, null),
             l.createElement(Ae, null),
             l.createElement(Be, null),
@@ -9625,8 +9637,8 @@ var CLSTAMP = "11288001";
         Tt = "/settings/driver_vrlink/streamFormatWidth",
         Dt = "/settings/driver_vrlink/enableEncryption",
         Bt = "/settings/driver_vrlink/wirelessShutdownTimeout",
-        It = "/settings/driver_vrlink/useSharpening",
-        Lt = "/settings/driver_vrlink/sharpeningStrength",
+        Lt = "/settings/driver_vrlink/useSharpening",
+        It = "/settings/driver_vrlink/sharpeningStrength",
         Pt = "/settings/steamvr/preferredFoveatedAngle",
         Vt = "/settings/driver_vrlink/useOSC",
         kt = "/settings/driver_vrlink/useOSCFace",
@@ -9645,8 +9657,8 @@ var CLSTAMP = "11288001";
           Tt,
           Dt,
           Bt,
-          It,
           Lt,
+          It,
           Pt,
           Vt,
           kt,
@@ -9834,10 +9846,10 @@ var CLSTAMP = "11288001";
           l.createElement(Kt, null),
           l.createElement(jt, null),
           l.createElement(v.Al, {
-            name: It,
+            name: Lt,
             label: (0, p.we)("#Settings_VRLink_Sharpening"),
             onSubsection: l.createElement(v.tE, {
-              name: Lt,
+              name: It,
               label: (0, p.we)("#Settings_VRLink_SharpeningStrength"),
               min: 0,
               max: 1,
@@ -10311,7 +10323,7 @@ var CLSTAMP = "11288001";
           const t = e.controller ? e.controller : "generic",
             r = this.state.sActiveSettingSection === e.controller,
             n =
-              [b, yt, lt, $.a5, B, ee, P, O, q, Ge, I.$, er].find(
+              [b, yt, lt, $.a5, B, ee, P, O, q, Ge, L.$, er].find(
                 (e) => e.Name === t,
               ) || v.yO;
           return l.createElement(n, { key: e.title, section: e, active: r });
@@ -11453,7 +11465,7 @@ var CLSTAMP = "11288001";
           );
         }
       }
-      class I extends a.Component {
+      class L extends a.Component {
         constructor(e) {
           super(e),
             (this.m_imageRef = a.createRef()),
@@ -11647,9 +11659,9 @@ var CLSTAMP = "11288001";
           );
         }
       }
-      (0, n.Cg)([i.o], I.prototype, "OnImageLoaded", null),
-        (0, n.Cg)([i.o], I.prototype, "OnImageReflow", null);
-      let L = class extends a.Component {
+      (0, n.Cg)([i.o], L.prototype, "OnImageLoaded", null),
+        (0, n.Cg)([i.o], L.prototype, "OnImageReflow", null);
+      let I = class extends a.Component {
         constructor(e) {
           super(e),
             (this.m_mailbox = new m._nH()),
@@ -11775,7 +11787,7 @@ var CLSTAMP = "11288001";
               }),
             },
             this.state.devicePath &&
-              a.createElement(I, {
+              a.createElement(L, {
                 devicePath: this.state.devicePath,
                 serialNumber: e,
                 visualizer: this,
@@ -11783,9 +11795,9 @@ var CLSTAMP = "11288001";
           );
         }
       };
-      (0, n.Cg)([i.o], L.prototype, "OnConnectedDevicesChanged", null),
-        (0, n.Cg)([i.o], L.prototype, "OnUpdateComponentStates", null),
-        (L = (0, n.Cg)([s.PA], L));
+      (0, n.Cg)([i.o], I.prototype, "OnConnectedDevicesChanged", null),
+        (0, n.Cg)([i.o], I.prototype, "OnUpdateComponentStates", null),
+        (I = (0, n.Cg)([s.PA], I));
       var P,
         V,
         k = r(917),
@@ -11878,7 +11890,7 @@ var CLSTAMP = "11288001";
               ),
             ),
             t &&
-              a.createElement(L, {
+              a.createElement(I, {
                 onDismissRequested: () => l.HR.setRoutePageSection(null),
               }),
           );
@@ -12468,7 +12480,7 @@ var CLSTAMP = "11288001";
                   break;
                 }
           }
-          const I =
+          const L =
               null ===
                 (h =
                   null === (d = this.state.currentBinding) || void 0 === d
@@ -12476,7 +12488,7 @@ var CLSTAMP = "11288001";
                     : d.options) || void 0 === h
                 ? void 0
                 : h.compatibility_mode,
-            L =
+            I =
               (null === (g = this.state.currentBinding) || void 0 === g
                 ? void 0
                 : g.controller_type) !=
@@ -12484,7 +12496,7 @@ var CLSTAMP = "11288001";
                 ? void 0
                 : v.controller_type),
             P = null == B && (null == D ? void 0 : D.startsWith("file://")),
-            V = I || L || P,
+            V = L || I || P,
             k =
               (null === (_ = this.state.currentActionManifest) || void 0 === _
                 ? void 0
@@ -13135,7 +13147,7 @@ var CLSTAMP = "11288001";
         tE: () => H,
         tR: () => J,
         xS: () => A,
-        yO: () => I,
+        yO: () => L,
         ym: () => F,
       });
       var n,
@@ -13314,7 +13326,7 @@ var CLSTAMP = "11288001";
         let u = null;
         switch (null == r ? void 0 : r.control) {
           case "checkbox":
-            u = s.createElement(L, {
+            u = s.createElement(I, {
               key: r.name,
               name: r.name,
               label: r.label ? (0, l.we)(r.label) : "",
@@ -13397,7 +13409,7 @@ var CLSTAMP = "11288001";
             );
         return u;
       });
-      class I extends s.Component {
+      class L extends s.Component {
         constructor(e) {
           super(e);
         }
@@ -13443,9 +13455,9 @@ var CLSTAMP = "11288001";
             : null;
         }
       }
-      (0, i.Cg)([o.o], I.prototype, "ResetToDefaults", null),
-        (0, i.Cg)([c.computed], I.prototype, "schemaComponents", null);
-      let L = class extends s.Component {
+      (0, i.Cg)([o.o], L.prototype, "ResetToDefaults", null),
+        (0, i.Cg)([c.computed], L.prototype, "schemaComponents", null);
+      let I = class extends s.Component {
         constructor(e) {
           if (
             (super(e),
@@ -13498,8 +13510,8 @@ var CLSTAMP = "11288001";
           );
         }
       };
-      (0, i.Cg)([o.o], L.prototype, "handleChange", null),
-        (L = (0, i.Cg)([u.PA], L));
+      (0, i.Cg)([o.o], I.prototype, "handleChange", null),
+        (I = (0, i.Cg)([u.PA], I));
       let P = class extends s.Component {
         constructor(e) {
           super(e);
@@ -14099,6 +14111,8 @@ var CLSTAMP = "11288001";
           return { hue: 360 * i, luminance: s };
         }
         onSliderChanged(e) {
+          this.props.nameHue &&
+            d.HR.SetSettingsValue(this.props.nameHue, e > 360 ? -1 : e / 360);
           let t = [255, 255, 255];
           if (
             (e <= 360 && (t = n.HSLToRGB(e, 1, 0.5).map((e) => 255 * e)),
@@ -14119,18 +14133,24 @@ var CLSTAMP = "11288001";
               this.props.onChange({ r: t[0], g: t[1], b: t[2] });
         }
         render() {
-          let e, t, r;
-          this.props.nameR && this.props.nameG && this.props.nameB
-            ? ((e = d.HR.settings.get(this.props.nameR)),
-              (t = d.HR.settings.get(this.props.nameG)),
-              (r = d.HR.settings.get(this.props.nameB)))
-            : this.props.value &&
-              ((e = this.props.value.r),
-              (t = this.props.value.g),
-              (r = this.props.value.b));
-          const a = n.RGBtoHueLuminance(e, t, r),
-            i = 360 / (1 - n.WHITE_SIZE_PERCENT),
-            o = 255 == e && 255 == t && 255 == r ? i : a.hue;
+          const e = 360 / (1 - n.WHITE_SIZE_PERCENT);
+          let t;
+          if (this.props.nameHue) {
+            const r = d.HR.settings.get(this.props.nameHue);
+            t = r < 0 ? e : 360 * Math.min(r, 1);
+          } else {
+            let r, a, i;
+            this.props.nameR && this.props.nameG && this.props.nameB
+              ? ((r = d.HR.settings.get(this.props.nameR)),
+                (a = d.HR.settings.get(this.props.nameG)),
+                (i = d.HR.settings.get(this.props.nameB)))
+              : this.props.value &&
+                ((r = this.props.value.r),
+                (a = this.props.value.g),
+                (i = this.props.value.b));
+            const s = n.RGBtoHueLuminance(r, a, i);
+            t = 255 == r && 255 == a && 255 == i ? e : s.hue;
+          }
           return s.createElement(H, {
             additionalClassName: "Hue",
             label: this.props.label,
@@ -14139,8 +14159,8 @@ var CLSTAMP = "11288001";
             styleVariant: f.uJ.Color,
             renderValue: (e) =>
               e > 360 ? "white" : "hsl(" + e + ", 100%, 50%)",
-            max: i,
-            value: o,
+            max: e,
+            value: t,
             onChange: this.onSliderChanged,
           });
         }
@@ -14971,15 +14991,15 @@ var CLSTAMP = "11288001";
             );
           }
         }),
-        I = 3240,
-        L = "/settings/steamvr/hwSharpening",
+        L = 3240,
+        I = "/settings/steamvr/hwSharpening",
         P = "/settings/steamvr/sharpening",
         V = () => {
           const [e, t] = s.useState(!1),
             r = (0, p.we)(
               "#Settings_Advanced_Supersampling_WidthByHeight",
-              I,
-              I,
+              L,
+              L,
             );
           return s.createElement(
             s.Fragment,
@@ -15074,7 +15094,7 @@ var CLSTAMP = "11288001";
           );
         },
         k = (0, i.PA)(
-          () => g.HR.settings.get(m.rG) == I && s.createElement(V, null),
+          () => g.HR.settings.get(m.rG) == L && s.createElement(V, null),
         ),
         O = (0, i.PA)(() => {
           if (!g.HR.systemInfo || g.HR.systemInfo.resolution_per_app)
@@ -16559,7 +16579,7 @@ var CLSTAMP = "11288001";
         }
         ResetToDefaults() {
           super.ResetToDefaults(),
-            g.HR.SetSettingsValue(L, null),
+            g.HR.SetSettingsValue(I, null),
             g.HR.SetSettingsValue(P, null);
         }
         render() {
@@ -16611,7 +16631,7 @@ var CLSTAMP = "11288001";
             i &&
               s.createElement(v.tE, {
                 label: (0, p.we)("#Settings_Advanced_DisplaySharpeness_Header"),
-                name: L,
+                name: I,
                 min: 0,
                 max: 1,
                 defaultValue: d,
@@ -27390,8 +27410,8 @@ var CLSTAMP = "11288001";
         T = r(7727),
         D = r(3215),
         B = r(6379),
-        I = r(9386),
-        L = r(323),
+        L = r(9386),
+        I = r(323),
         P = r(3124);
       const V = (0, b.PA)(function (e) {
         var { variant: t, gamepadFocused: r, focusRing: i, className: s } = e,
@@ -27412,11 +27432,11 @@ var CLSTAMP = "11288001";
               [
                 P.Highlighted,
                 u &&
-                  (null === I.L || void 0 === I.L
+                  (null === L.L || void 0 === L.L
                     ? void 0
-                    : I.L.computedInputFocus.m_eSystemPanelInteractionMode) ==
+                    : L.L.computedInputFocus.m_eSystemPanelInteractionMode) ==
                     a.wBp.LaserMouse &&
-                  !L.y.hasControllers,
+                  !I.y.hasControllers,
               ],
               [P.FocusRing, !!i],
               s,
@@ -28910,7 +28930,7 @@ var CLSTAMP = "11288001";
           { className: (0, R.FH)("ControlBarGroup", Ce[e.style]) },
           e.children,
         );
-      let Ie = class extends o.Component {
+      let Le = class extends o.Component {
         constructor(e) {
           super(e), (this.m_refTooltip = o.createRef());
         }
@@ -28985,14 +29005,14 @@ var CLSTAMP = "11288001";
           );
         }
       };
-      (0, n.Cg)([i.o], Ie.prototype, "onMouseEnter", null),
-        (0, n.Cg)([i.o], Ie.prototype, "onMouseLeave", null),
-        (Ie = (0, n.Cg)([b.PA], Ie));
-      const Le = (e) =>
+      (0, n.Cg)([i.o], Le.prototype, "onMouseEnter", null),
+        (0, n.Cg)([i.o], Le.prototype, "onMouseLeave", null),
+        (Le = (0, n.Cg)([b.PA], Le));
+      const Ie = (e) =>
         o.createElement(
           Be,
           { style: e.style },
-          o.createElement(Ie, Object.assign({}, e)),
+          o.createElement(Le, Object.assign({}, e)),
         );
       let Pe = class extends o.Component {
         constructor(e) {
@@ -29274,7 +29294,7 @@ var CLSTAMP = "11288001";
               a.call(n);
         }
         render() {
-          return o.createElement(Ie, {
+          return o.createElement(Le, {
             legacyImageUrl: _e.Instance.muted
               ? "/dashboard/images/icons/svr_volume_mute.svg"
               : "/dashboard/images/icons/svr_volume.svg",
@@ -30130,7 +30150,7 @@ var CLSTAMP = "11288001";
                   (M(0),
                   (0, k.Du)(k.yM.ShowFrame(m.frameID, "fnShowNowPlayingPage")));
             }, [D, y, m]),
-            I = o.useCallback(
+            L = o.useCallback(
               (e) => {
                 const t = `fnShowGameOrGameOverlayPage${e ? " - " : ""}${e}`,
                   r = null != h ? h : b;
@@ -30140,7 +30160,7 @@ var CLSTAMP = "11288001";
               },
               [D, h, b, m],
             ),
-            L = 2 != r.eUICompositionState && 3 != r.eUICompositionState;
+            I = 2 != r.eUICompositionState && 3 != r.eUICompositionState;
           let P = r.eUICompositionState;
           switch (P) {
             case 2:
@@ -30183,7 +30203,7 @@ var CLSTAMP = "11288001";
                 };
               }
             }, [i, s, r, n]);
-          })(l, i, L);
+          })(l, i, I);
           const V = null != i && !r.bStreamingClient,
             O =
               null != l &&
@@ -30287,7 +30307,7 @@ var CLSTAMP = "11288001";
                         o.createElement(C.vL, {
                           info: r,
                           showForSingleWindow: O || R,
-                          onInvoked: () => I("app window menu button"),
+                          onInvoked: () => L("app window menu button"),
                           allowShowAsActive: 1 == w,
                         }),
                       !V &&
@@ -30334,7 +30354,7 @@ var CLSTAMP = "11288001";
                       O &&
                         o.createElement(C.bQ, {
                           info: r,
-                          onInvoked: () => I("app overlay menu button"),
+                          onInvoked: () => L("app overlay menu button"),
                           allowShowAsActive: 1 == w,
                         }),
                     ),
@@ -30361,9 +30381,6 @@ var CLSTAMP = "11288001";
                     componentProps: {
                       inputFocus: {
                         steamInputAppID: r.bStreamingClient ? c.U5 : r.appid,
-                        vrClientPID: r.bStreamingClient
-                          ? i.unClientPID
-                          : void 0,
                       },
                     },
                   }),
@@ -31486,8 +31503,8 @@ var CLSTAMP = "11288001";
             T,
             D,
             B,
-            I,
             L,
+            I,
             P,
             V,
             k,
@@ -31631,12 +31648,12 @@ var CLSTAMP = "11288001";
                       ? void 0
                       : B.actionID,
                   parent_menu_action_id:
-                    null === (I = $.DZ[1]) || void 0 === I
+                    null === (L = $.DZ[1]) || void 0 === L
                       ? void 0
-                      : I.actionID,
+                      : L.actionID,
                 }),
               ),
-            (null === (L = $.DZ[4]) || void 0 === L ? void 0 : L.isValid) &&
+            (null === (I = $.DZ[4]) || void 0 === I ? void 0 : I.isValid) &&
               J.add_bar_buttons(
                 j.Gm.fromObject({
                   type: 1,
@@ -32764,7 +32781,7 @@ var CLSTAMP = "11288001";
           );
         }
         renderExternalOverlayDashboardBarButton(e) {
-          return o.createElement(Ie, {
+          return o.createElement(Le, {
             key: e.frameID,
             label: e.title,
             icon: e.icon,
@@ -32797,8 +32814,8 @@ var CLSTAMP = "11288001";
               void 0 !== s &&
               s
             ),
-            I = v.G.Instance.SceneApplicationState,
-            L = v.G.Instance.SceneAppIsHome,
+            L = v.G.Instance.SceneApplicationState,
+            I = v.G.Instance.SceneAppIsHome,
             P = d.SW.allowCurvature ? c.uv : void 0,
             V = v.G.Instance.SceneAppKey;
           let k = "images/appimage_default.png";
@@ -32837,7 +32854,7 @@ var CLSTAMP = "11288001";
                             "div",
                             { className: "Section Left" },
                             M &&
-                              o.createElement(Le, {
+                              o.createElement(Ie, {
                                 legacyImageUrl:
                                   "/dashboard/images/icons/svr_menu_c.svg",
                                 label: (0, u.we)("#Menu"),
@@ -32851,7 +32868,7 @@ var CLSTAMP = "11288001";
                               Be,
                               { style: Ce.Small },
                               T &&
-                                o.createElement(Ie, {
+                                o.createElement(Le, {
                                   label: (0, u.we)("#Library"),
                                   legacyImageUrl:
                                     "/dashboard/images/icons/svr_items.svg",
@@ -32867,7 +32884,7 @@ var CLSTAMP = "11288001";
                                   onClick: this.onLegacyQuickLaunchButtonClick,
                                 }),
                               E &&
-                                o.createElement(Ie, {
+                                o.createElement(Le, {
                                   legacyImageUrl:
                                     "/dashboard/images/icons/svr_desktop_alt.svg",
                                   label:
@@ -32890,7 +32907,7 @@ var CLSTAMP = "11288001";
                                   this.renderExternalOverlayDashboardBarButton,
                                 ),
                                 t.length > 0 &&
-                                  o.createElement(Ie, {
+                                  o.createElement(Le, {
                                     legacyImageUrl:
                                       "/dashboard/images/icons/svr_more.svg",
                                     label: (0, u.we)(
@@ -32910,7 +32927,7 @@ var CLSTAMP = "11288001";
                           o.createElement(
                             "div",
                             { className: "Section Center" },
-                            I != a.HWH.None &&
+                            L != a.HWH.None &&
                               o.createElement(
                                 "div",
                                 { className: "NowPlayingSpacer" },
@@ -32939,7 +32956,7 @@ var CLSTAMP = "11288001";
                                           "div",
                                           { className: "ControlBar" },
                                           o.createElement(Pe, {
-                                            label: L
+                                            label: I
                                               ? (0, u.we)("#SteamVR_Home")
                                               : (0, u.we)("#Now_Playing"),
                                             active:
@@ -32975,7 +32992,7 @@ var CLSTAMP = "11288001";
                               (null === (S = $.DZ[8]) || void 0 === S
                                 ? void 0
                                 : S.isValid) &&
-                                o.createElement(Ie, {
+                                o.createElement(Le, {
                                   icon: { enum: 3 },
                                   additionalClassNames: "CenterImageLarge",
                                   label: (0, u.we)("#Button_Recenter"),
@@ -32989,7 +33006,7 @@ var CLSTAMP = "11288001";
                               (null === (y = $.DZ[10]) || void 0 === y
                                 ? void 0
                                 : y.isValid) &&
-                                o.createElement(Ie, {
+                                o.createElement(Le, {
                                   legacyImageUrl:
                                     "/dashboard/images/icons/svr_room_setup.svg",
                                   additionalClassNames: "CenterImageLarge",
@@ -33004,7 +33021,7 @@ var CLSTAMP = "11288001";
                               (null === (f = $.DZ[4]) || void 0 === f
                                 ? void 0
                                 : f.isValid) &&
-                                o.createElement(Ie, {
+                                o.createElement(Le, {
                                   legacyImageUrl:
                                     "/dashboard/images/icons/svr_eye.svg",
                                   label: (0, u.we)("#Toggle_Room_View"),
@@ -33027,7 +33044,7 @@ var CLSTAMP = "11288001";
                               }),
                             ),
                             D &&
-                              o.createElement(Le, {
+                              o.createElement(Ie, {
                                 icon: { enum: 16 },
                                 active:
                                   (null ===
@@ -33221,7 +33238,7 @@ var CLSTAMP = "11288001";
                 o.createElement(
                   a.dLy,
                   { rotation: { x: y }, curvature_pitch: y },
-                  o.createElement(It, { curvature_origin_id: v }),
+                  o.createElement(Lt, { curvature_origin_id: v }),
                 ),
               o.createElement(X, { dashboardBarPitch: y }),
               1 == ct.Z.activeLegacyDashboardPopover &&
@@ -33531,7 +33548,7 @@ var CLSTAMP = "11288001";
               )
             : null;
         }),
-        It = (0, b.PA)(function (e) {
+        Lt = (0, b.PA)(function (e) {
           var t, r;
           if (
             (o.useLayoutEffect(
@@ -33637,7 +33654,7 @@ var CLSTAMP = "11288001";
               ),
           );
         }),
-        Lt = [
+        It = [
           (e) => {
             var t;
             return (
@@ -33677,9 +33694,9 @@ var CLSTAMP = "11288001";
       function Pt(e, t) {
         let r = -1,
           n = -1;
-        for (let a = 0; a < Lt.length && r < 0 && n < 0; a++)
-          Lt[a](e) && (r = a), Lt[a](t) && (n = a);
-        if ((r < 0 && (r = Lt.length), n < 0 && (n = Lt.length), r == n)) {
+        for (let a = 0; a < It.length && r < 0 && n < 0; a++)
+          It[a](e) && (r = a), It[a](t) && (n = a);
+        if ((r < 0 && (r = It.length), n < 0 && (n = It.length), r == n)) {
           const r = e.tab_id(),
             n = t.tab_id();
           return null == r || null == n ? 0 : r - n;
@@ -34364,7 +34381,7 @@ var CLSTAMP = "11288001";
             T = b ? [...M, ...E] : M,
             D = T.join(","),
             B = n.useMemo(() => T, [D]),
-            [I, L] = n.useState(void 0),
+            [L, I] = n.useState(void 0),
             P = n.useRef(void 0),
             V =
               o.inputFocus.frameControlsHaveGamepadFocus ||
@@ -34375,19 +34392,19 @@ var CLSTAMP = "11288001";
             O = (e) => {
               (P.current =
                 null != e ? { rgActionIDs: T, nActionID: e } : void 0),
-                L(e);
+                I(e);
             };
           n.useEffect(() => {
             const e = P.current;
-            if (!V) return void L(void 0);
+            if (!V) return void I(void 0);
             if (!e)
               return (
-                (P.current = { rgActionIDs: B, nActionID: B[0] }), void L(B[0])
+                (P.current = { rgActionIDs: B, nActionID: B[0] }), void I(B[0])
               );
             if (B.indexOf(e.nActionID) >= 0)
               return (
                 (P.current = { rgActionIDs: B, nActionID: e.nActionID }),
-                void L(e.nActionID)
+                void I(e.nActionID)
               );
             const t = (function (e, t, r) {
               if (0 == t.length) return;
@@ -34400,7 +34417,7 @@ var CLSTAMP = "11288001";
                 }
               return t[0];
             })(e.rgActionIDs, B, e.nActionID);
-            L(t);
+            I(t);
           }, [o, V, B]);
           const A = n.useRef(!1);
           n.useEffect(() => {
@@ -34413,7 +34430,7 @@ var CLSTAMP = "11288001";
                     k &&
                     (o.inputFocus.FocusFrameControls(), O(h)));
           }, [b]);
-          const F = b && null != I ? E.indexOf(I) : -1,
+          const F = b && null != L ? E.indexOf(L) : -1,
             H = (e) => {
               switch (e) {
                 case 11:
@@ -34421,7 +34438,7 @@ var CLSTAMP = "11288001";
                   if (F >= 0) return !0;
                   if (0 == M.length) return !1;
                   const t = 12 == e,
-                    r = null != I ? M.indexOf(I) : -1,
+                    r = null != L ? M.indexOf(L) : -1,
                     n =
                       r < 0
                         ? t
@@ -34433,7 +34450,7 @@ var CLSTAMP = "11288001";
                 case 9:
                   return F >= 0
                     ? (F > 0 && O(E[F - 1]), !0)
-                    : null != I && I == h && E.length > 0
+                    : null != L && L == h && E.length > 0
                       ? (o.SetControlAdditionalOptionsOpen(!0), !0)
                       : (o.inputFocus.FocusMainPanel(), !0);
                 case 2:
@@ -34452,7 +34469,7 @@ var CLSTAMP = "11288001";
             },
             N = (e) => {
               if (1 != e) return !1;
-              const t = null != I ? c.g.GetAction(I) : void 0;
+              const t = null != L ? c.g.GetAction(L) : void 0;
               return (
                 !!(null == t ? void 0 : t.isEnabled) && (t.Invoke(f(t)), !0)
               );
@@ -34506,7 +34523,7 @@ var CLSTAMP = "11288001";
                           n.createElement(S, {
                             control: e,
                             key: e.action_id,
-                            focused: V && I == e.action_id,
+                            focused: V && L == e.action_id,
                             onMouseDown: () => O(e.action_id),
                             translation: _,
                             popoutAnchorID:
@@ -34561,7 +34578,7 @@ var CLSTAMP = "11288001";
                             control: e,
                             key: e.action_id,
                             showLabel: !0,
-                            focused: V && I == e.action_id,
+                            focused: V && L == e.action_id,
                             onMouseDown: () => O(e.action_id),
                           }),
                         ),
@@ -34584,8 +34601,8 @@ var CLSTAMP = "11288001";
             T = C || E,
             D = null == S ? void 0 : S.action_id,
             B = null != D ? c.g.GetAction(D) : void 0,
-            I = (0, h.Q)(16, s.fkw.MutualLocal),
-            L =
+            L = (0, h.Q)(16, s.fkw.MutualLocal),
+            I =
               null === (t = null == B ? void 0 : B.isEnabled) ||
               void 0 === t ||
               t;
@@ -34652,7 +34669,7 @@ var CLSTAMP = "11288001";
                         ? void 0
                         : e.hide();
                     },
-                    enabled: L,
+                    enabled: I,
                   },
                   !C &&
                     n.createElement(d.p, {
@@ -34666,7 +34683,7 @@ var CLSTAMP = "11288001";
                     }),
                   n.createElement(u.D, {
                     icon: P,
-                    variant: I ? "steamui" : "legacy-vrwebui",
+                    variant: L ? "steamui" : "legacy-vrwebui",
                   }),
                   C &&
                     n.createElement(
@@ -35493,8 +35510,8 @@ var CLSTAMP = "11288001";
       const T = "/vrgamepadui/steamvr/dashboard_frames_tx",
         D = "/vrgamepadui/steamvr/dashboard_frames_remote",
         B = "/vrgamepadui/steamvr/desktop_windows_remote",
-        I = "/vrgamepadui/steamvr/unified_dashboard_state_tx",
-        L = "/vrgamepadui/steamvr/unified_dashboard_state_remote",
+        L = "/vrgamepadui/steamvr/unified_dashboard_state_tx",
+        I = "/vrgamepadui/steamvr/unified_dashboard_state_remote",
         P = new a.wd("VRLinkStore");
       class V {
         constructor() {
@@ -35552,7 +35569,7 @@ var CLSTAMP = "11288001";
                 null === VRHTML ||
                   void 0 === VRHTML ||
                   VRHTML.VRPathProperties.RegisterForStringPathPropertyChangedEvents(
-                    L,
+                    I,
                     (e) => {
                       this.onRemoteUnifiedDashboardStateUpdate(e);
                     },
@@ -35560,7 +35577,7 @@ var CLSTAMP = "11288001";
                 this.onRemoteUnifiedDashboardStateUpdate(
                   null === VRHTML || void 0 === VRHTML
                     ? void 0
-                    : VRHTML.VRPathProperties.GetStringPathProperty(L),
+                    : VRHTML.VRPathProperties.GetStringPathProperty(I),
                 ),
                 null === VRHTML ||
                   void 0 === VRHTML ||
@@ -35620,7 +35637,7 @@ var CLSTAMP = "11288001";
                     return void (
                       null === VRHTML ||
                       void 0 === VRHTML ||
-                      VRHTML.VRPathProperties.SetStringPathProperty(I, "")
+                      VRHTML.VRPathProperties.SetStringPathProperty(L, "")
                     );
                   const e = b.CT.fromObject(
                     this.unifiedDashboardState_Local,
@@ -35634,7 +35651,7 @@ var CLSTAMP = "11288001";
                     ),
                     null === VRHTML ||
                       void 0 === VRHTML ||
-                      VRHTML.VRPathProperties.SetStringPathProperty(I, e);
+                      VRHTML.VRPathProperties.SetStringPathProperty(L, e);
                 }),
                 (0, i.reaction)(
                   () => this.m_bIsVRLinkClient,
@@ -35993,4 +36010,4 @@ var CLSTAMP = "11288001";
       window.VRLinkStore = k;
     },
   },
-]); //# sourceMappingURL=file:///home/buildbot/buildslave/steamvr_rel_npm_vrwebui/build/public/runtime/resources/webinterface/dashboard/sourcemaps/chunk~8012d0c89.js.map
+]); //# sourceMappingURL=file:///home/buildbot/buildslave/steamvr_rel_hotfix_npm_vrwebui/build/public/runtime/resources/webinterface/dashboard/sourcemaps/chunk~8012d0c89.js.map

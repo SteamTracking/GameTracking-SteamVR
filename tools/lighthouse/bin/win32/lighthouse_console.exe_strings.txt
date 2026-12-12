@@ -244,7 +244,7 @@ $0option $1;\n
 .?AVCDataEvent@@
 .?AVCDisambiguatorFramer@vortex@@
 .?AVCDisambiguatorSyncOnBeam@vortex@@
-.?AVCDisambiguatorTDM@?A0xf9547aae@vortex@@
+.?AVCDisambiguatorTDM@?A0x1603ea03@vortex@@
 .?AVCDynamicState@pb@lighthouse@@
 .?AVCHeader@pb@lighthouse@@
 .?AVCHidDevice@vortex@@
@@ -478,7 +478,6 @@ $0option $1;\n
 ??_7facet@locale@std@@6B@
 ??_7ios_base@std@@6B@
 ?UUUUUU
-?_BADOFF@std@@3_JB
 ?_Decref@facet@locale@std@@UAEPAV_Facet_base@3@XZ
 ?_Incref@facet@locale@std@@UAEXXZ
 ?_Init@locale@std@@CAPAV_Locimp@12@_N@Z
@@ -568,6 +567,7 @@ Batt:
 Boolean default must be true or false.
 Boot to app
 Byte size calculation and serialization were inconsistent.  This may indicate a bug in protocol buffers or it may be caused by concurrent modification of the message.
+C:\buildworker\steamvr_rel_hotfix_win32\build\src\lighthouse_console\Retaillighthouse_console_public\win32\2017\lighthouse_console.pdb
 CDisambiguatorFramer: Non monotonicity in ProcessSensorHit\n
 CHECK failed: !coded_out.HadError(): 
 CHECK failed: !out.HadError(): 
@@ -1388,6 +1388,7 @@ audio_recording_device_name
 audio_recording_device_pid
 audio_recording_device_vid
 auto
+axis
 axis: %d (filter:%d, printInterval:%d)\n
 axis=%3d 
 axis=%d %d 
@@ -1419,11 +1420,10 @@ button\tToggle button data dumping\n
 buttons: h %016llx t %016llx p %016llx\n
 buttons: t %016llx p %016llx\n
 bytes
-c:\buildslave\steamvr_rel_win32\build\src\lighthouse_console\Retaillighthouse_console_public\win32\2017\lighthouse_console.pdb
-c:\buildslave\steamvr_rel_win32\build\src\thirdparty\protobuf-2.6.1\src\google\protobuf\repeated_field.h
-c:\buildslave\steamvr_rel_win32\build\src\vortexlib\distortion.cpp
-c:\buildslave\steamvr_rel_win32\build\src\vortexlib\generated_proto\lighthouse_debug.pb.cc
-c:\buildslave\steamvr_rel_win32\build\src\vortexlib\stereo_setup.cpp
+c:\buildworker\steamvr_rel_hotfix_win32\build\src\thirdparty\protobuf-2.6.1\src\google\protobuf\repeated_field.h
+c:\buildworker\steamvr_rel_hotfix_win32\build\src\vortexlib\distortion.cpp
+c:\buildworker\steamvr_rel_hotfix_win32\build\src\vortexlib\generated_proto\lighthouse_debug.pb.cc
+c:\buildworker\steamvr_rel_hotfix_win32\build\src\vortexlib\stereo_setup.cpp
 cal_method
 calloc
 capsensecalibrate
@@ -1433,6 +1433,7 @@ center_x
 center_y
 channelMap
 channelOrder
+clear
 clear\tClear the record buffer and accumulated statistics.\n
 closed
 coeffs
@@ -1461,6 +1462,7 @@ devicescannermsgwindow-
 direct_mode_edid_pid
 direct_mode_edid_vid
 dis [<type=auto>]\tToggle disambiguation. types={ auto, tdm, framer, synconbeam }\n
+disable
 disabled
 display_color_mult
 display_edid
@@ -1494,6 +1496,7 @@ dsc_bppx16
 dsc_slices
 dsc_version
 dual_extrinsics
+dump
 dump: %d\n
 dump\tToggle all dumping to the console. You must also turn on the individual { imu, sync, sample } flags.\n
 dutch
@@ -1509,6 +1512,7 @@ enable
 enabled
 english
 enum
+errors
 errors\tDump the lighthouse error/status structure.\n
 es-8R
 es_es
@@ -1553,6 +1557,7 @@ forcepairall
 fpgaread
 fpgaread addr\n
 fpgaread failed\n
+fpgareset
 fpgawrite
 fpgawrite addr data\n
 fpgawrite failed\n
@@ -1583,12 +1588,15 @@ group
 grow_for_undistort
 gyro_bias
 gyro_scale
+haptic
 haptic [<duration_us>] [<interval_us>] [<repeat_count>]\tTrigger haptic pulse\n
+haptic2
 haptic2 [<frequency_hz>] [<duration_ms>] [<amplitude_percent>]\tTrigger haptics\n
 head
 head_from_camera
 header crc mismatch
 height
+help
 hid.dll
 hid_close
 hid_enumerate
@@ -1620,6 +1628,7 @@ imu %.17g %.17g %.17g %.17g %.17g %.17g %.17g %u\n
 imu %u rate %0.1fHz interval %0.1fms sigma %0.3fms grav %0.2fm/s/s sigma %0.3f\n
 imu: %d\n
 imu\tToggle IMU data packet dumping\n
+imustats
 imustats: %d\n
 imustats\tPrint IMU statistics\n
 in Json::Value::asCString(): requires stringValue
@@ -1734,6 +1743,7 @@ pair
 pairall
 parallel_render_cameras
 parse
+period
 period\tPrint sync statistics\n
 pitch
 pl_pl
@@ -1741,6 +1751,7 @@ plus_x
 plus_z
 polish
 portuguese
+pose
 pose %08X %.17g %.8g %.8g %.8g %.8g %.8g %.8g %.8g\n
 pose solver: %d%s\n
 pose\tToggle static pose solver. Is 'dis' is not active, it will enable it.\n
@@ -1756,6 +1767,7 @@ pt_pt
 pulse_queue_overflow
 putchar
 queue_overflow
+quit
 quit\tQuit\n
 r2max
 reboot
@@ -1787,14 +1799,17 @@ roundf
 ru_ru
 runtime
 russian
+sample
 sample %d %.17g %.17g\n
 sample: %d\n
 sample\tToggle sample dumping\n
+save
 save [<filename="lighthouse_console_save.txt">]\tSave recorded events to a file on disk\n
 saw base %08X model %u firmware %u resets %u mode %s faults %s ootx %d nonce %d [
 sc_schinese
 scale
 scanout_scaling
+schedule
 schedule [|enable|disable|test]\tEnable, disabled, test mode, or display state of sensor scheduling\n
 schinese
 second_tracked_camera
@@ -1838,6 +1853,7 @@ succeeded
 supported
 sv_se
 swedish
+sync
 sync %08x %d %.17g\n
 sync: %d\n
 sync\tToggle sync dumping\n
@@ -1848,6 +1864,7 @@ tchinese
 tdm sync acquired\n
 tdm sync lost\n
 terminate
+test
 text format contains deprecated field "
 th_th
 thai
@@ -1893,7 +1910,9 @@ uploadconfig
 uploadconfig [<filename>]\tUpload the config file to the device\n
 usbPID
 usbVID
+usbcheck
 usbcheck\tContinuous once/sec print of USB packet rate stats\n
+usbstats
 usbstats\tOne-time dump of most recent USB packet rate stats\n
 userdata
 userdata\tGet a directory listing of the stored userdata\n

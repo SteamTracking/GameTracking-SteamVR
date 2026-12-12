@@ -1,4 +1,4 @@
-var CLSTAMP = "11288001";
+var CLSTAMP = "11333158";
 (() => {
   var e,
     t = {
@@ -1304,6 +1304,10 @@ var CLSTAMP = "11288001";
               (e[(e.IsDedicatedVRHeadset_Bool = 1058)] =
                 "IsDedicatedVRHeadset_Bool"),
               (e[(e.HasEyeTracker_Bool = 1060)] = "HasEyeTracker_Bool"),
+              (e[(e.HWSurveyManufacturerName_String = 1063)] =
+                "HWSurveyManufacturerName_String"),
+              (e[(e.HWSurveyModelNumber_String = 1064)] =
+                "HWSurveyModelNumber_String"),
               (e[(e.ReportsTimeSinceVSync_Bool = 2e3)] =
                 "ReportsTimeSinceVSync_Bool"),
               (e[(e.SecondsFromVsyncToPhotons_Float = 2001)] =
@@ -15605,6 +15609,8 @@ var CLSTAMP = "11288001";
             return { hue: 360 * a, luminance: s };
           }
           onSliderChanged(e) {
+            this.props.nameHue &&
+              $S.SetSettingsValue(this.props.nameHue, e > 360 ? -1 : e / 360);
             let t = [255, 255, 255];
             if (
               (e <= 360 && (t = uo.HSLToRGB(e, 1, 0.5).map((e) => 255 * e)),
@@ -15627,18 +15633,24 @@ var CLSTAMP = "11288001";
                 this.props.onChange({ r: t[0], g: t[1], b: t[2] });
           }
           render() {
-            let e, t, n;
-            this.props.nameR && this.props.nameG && this.props.nameB
-              ? ((e = $S.settings.get(this.props.nameR)),
-                (t = $S.settings.get(this.props.nameG)),
-                (n = $S.settings.get(this.props.nameB)))
-              : this.props.value &&
-                ((e = this.props.value.r),
-                (t = this.props.value.g),
-                (n = this.props.value.b));
-            const r = uo.RGBtoHueLuminance(e, t, n),
-              a = 360 / (1 - uo.WHITE_SIZE_PERCENT),
-              s = 255 == e && 255 == t && 255 == n ? a : r.hue;
+            const e = 360 / (1 - uo.WHITE_SIZE_PERCENT);
+            let t;
+            if (this.props.nameHue) {
+              const n = $S.settings.get(this.props.nameHue);
+              t = n < 0 ? e : 360 * Math.min(n, 1);
+            } else {
+              let n, r, i;
+              this.props.nameR && this.props.nameG && this.props.nameB
+                ? ((n = $S.settings.get(this.props.nameR)),
+                  (r = $S.settings.get(this.props.nameG)),
+                  (i = $S.settings.get(this.props.nameB)))
+                : this.props.value &&
+                  ((n = this.props.value.r),
+                  (r = this.props.value.g),
+                  (i = this.props.value.b));
+              const a = uo.RGBtoHueLuminance(n, r, i);
+              t = 255 == n && 255 == r && 255 == i ? e : a.hue;
+            }
             return i.createElement(Po, {
               additionalClassName: "Hue",
               label: this.props.label,
@@ -15647,8 +15659,8 @@ var CLSTAMP = "11288001";
               styleVariant: Cs.Color,
               renderValue: (e) =>
                 e > 360 ? "white" : "hsl(" + e + ", 100%, 50%)",
-              max: a,
-              value: s,
+              max: e,
+              value: t,
               onChange: this.onSliderChanged,
             });
           }
@@ -23733,7 +23745,7 @@ var CLSTAMP = "11288001";
                 ? void 0
                 : e.call(VRHTML)) + "",
             ),
-              n.set_webpack_build_timestamp(1796081291);
+              n.set_webpack_build_timestamp(1796953147);
             const r =
               null ===
                 (t =
@@ -41998,9 +42010,6 @@ var CLSTAMP = "11288001";
                       componentProps: {
                         inputFocus: {
                           steamInputAppID: n.bStreamingClient ? pr : n.appid,
-                          vrClientPID: n.bStreamingClient
-                            ? a.unClientPID
-                            : void 0,
                         },
                       },
                     }),
@@ -49980,20 +49989,9 @@ var CLSTAMP = "11288001";
           (0, r.Cg)([g], C_.prototype, "stopTest", null);
         const f_ = (0, s.PA)(() =>
           S_.m_bRoomViewMonochrome
-            ? i.createElement(Po, {
-                name: "/settings/camera/monochromeTintHue",
-                min: 0,
-                max: 1,
-                detents: [0.67],
+            ? i.createElement(Lo, {
+                nameHue: "/settings/camera/monochromeTintHue",
                 label: d("#Settings_Camera_Color_Tint"),
-                valueStyleVariant: fs.OnHandle,
-                renderValue: (e) => {
-                  var t;
-                  return null !== (t = null == e ? void 0 : e.toFixed(2)) &&
-                    void 0 !== t
-                    ? t
-                    : "-";
-                },
               })
             : null,
         );
@@ -50083,10 +50081,33 @@ var CLSTAMP = "11288001";
         let P_ = class extends bo {
           constructor(e) {
             super(e),
+              (this.m_bPageEnabledRoomView = !1),
               (this.state = {
                 cameraRateValue: this.fetchCameraRate(),
                 showCameraTest: !1,
               });
+          }
+          componentDidMount() {
+            this.props.active && this.onPageShown();
+          }
+          componentDidUpdate(e) {
+            this.props.active && !e.active
+              ? this.onPageShown()
+              : !this.props.active && e.active && this.onPageHidden();
+          }
+          componentWillUnmount() {
+            this.onPageHidden();
+          }
+          onPageShown() {
+            (null === VRHTML || void 0 === VRHTML
+              ? void 0
+              : VRHTML.IsSteamFrame()) &&
+              !S_.roomViewEnabled &&
+              (__(!0), (this.m_bPageEnabledRoomView = !0));
+          }
+          onPageHidden() {
+            this.m_bPageEnabledRoomView &&
+              (__(!1), (this.m_bPageEnabledRoomView = !1));
           }
           cameraEnabled() {
             return $S.settings.get(ti);
@@ -51447,7 +51468,7 @@ var CLSTAMP = "11288001";
             }),
             i.createElement(Co, {
               label: d("#Settings_VersionInfo_WebpackBuildTime"),
-              value: new Date(1796081291e3).toLocaleString() + "",
+              value: new Date(1796953147e3).toLocaleString() + "",
             }),
             i.createElement(Co, {
               label: d("#Settings_VersionInfo_SteamVRHmdTrackingInfo"),
@@ -56936,4 +56957,4 @@ var CLSTAMP = "11288001";
     })();
   var i = r.O(void 0, [851], () => r(5271));
   i = r.O(i);
-})(); //# sourceMappingURL=file:///home/buildbot/buildslave/steamvr_rel_npm_vrwebui/build/public/runtime/drivers/lighthouse/resources/webinterface/sourcemaps/pairing.js.map
+})(); //# sourceMappingURL=file:///home/buildbot/buildslave/steamvr_rel_hotfix_npm_vrwebui/build/public/runtime/drivers/lighthouse/resources/webinterface/sourcemaps/pairing.js.map

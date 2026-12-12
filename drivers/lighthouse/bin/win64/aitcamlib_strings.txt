@@ -6,11 +6,11 @@
 , last executing in 
 .00cfg
 .?AU_Crt_new_delete@std@@
-.?AV<lambda_022a9aff244731cf200ee99aeca958ed>@@
+.?AV<lambda_bfa299231a247126eb95334284981f84>@@
 .?AV?$_Binder@U_Unforced@std@@P8CEtronCamera@@EAAXV?$shared_ptr@VIVRCameraFrame@vrcamera@@@2@@ZPEAV3@AEBU?$_Ph@$00@2@@std@@
 .?AV?$_Func_base@PEAXPEBD@std@@
 .?AV?$_Func_base@XV?$shared_ptr@VIVRCameraFrame@vrcamera@@@std@@@std@@
-.?AV?$_Func_impl_no_alloc@V<lambda_022a9aff244731cf200ee99aeca958ed>@@PEAXPEBD@std@@
+.?AV?$_Func_impl_no_alloc@V<lambda_bfa299231a247126eb95334284981f84>@@PEAXPEBD@std@@
 .?AV?$_Func_impl_no_alloc@V?$_Binder@U_Unforced@std@@P8CEtronCamera@@EAAXV?$shared_ptr@VIVRCameraFrame@vrcamera@@@2@@ZPEAV3@AEBU?$_Ph@$00@2@@std@@XV?$shared_ptr@VIVRCameraFrame@vrcamera@@@2@@std@@
 .?AV?$codecvt@_WDU_Mbstatet@@@std@@
 .?AV?$codecvt_utf8_utf16@_W$0BAPPPP@$0A@@std@@
@@ -141,6 +141,7 @@ Adobe
 AitH264Capture.dll
 AitUVCExtApi.dll
 BMP RLE
+C:\buildworker\steamvr_rel_hotfix_win64\build\src\aitcamlib\Retail\win64\2017\aitcamlib.pdb
 CAMCMD_GET_OPENCAMERA_RESULT\n
 CallCreateObject
 CameraWork
@@ -411,10 +412,9 @@ bad zlib header
 bg_bg
 brazilian
 bulgarian
-c:\buildslave\steamvr_rel_win64\build\src\aitcamlib\Retail\win64\2017\aitcamlib.pdb
-c:\buildslave\steamvr_rel_win64\build\src\aitcamlib\aitcamera.cpp
-c:\buildslave\steamvr_rel_win64\build\src\aitcamlib\cbasecamera.cpp
-c:\buildslave\steamvr_rel_win64\build\src\aitcamlib\work_thread.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\aitcamlib\aitcamera.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\aitcamlib\cbasecamera.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\aitcamlib\work_thread.cpp
 cameraEdgeEnhancement
 cameraFrameCaptureOffsetTime
 cameraFrameRate

@@ -362,11 +362,11 @@ $tAUUPE
 .?AV<lambda_0088d02490873a7ab14b0c74d65c5fe9>@@
 .?AV<lambda_2d4b9bd805c205933c366a2a96e134e0>@@
 .?AV<lambda_44fa05ced2397b12e7cb91f2402b5ea0>@@
+.?AV<lambda_61efc32ad4b8f564b38e9b2a7f4439a5>@@
 .?AV<lambda_6ff2491101331d3b6b80f3dd1670e9e1>@@
 .?AV<lambda_964a3fa5f92718448580b0687711af46>@@
 .?AV<lambda_b4075912951e9099b7bdd3dd4d0c07a7>@@
 .?AV<lambda_b7bead9d7f5e4ba9f3f82c372d57656e>@@
-.?AV<lambda_bbf946103424aa0c20851f8b580f73f5>@@
 .?AV<lambda_c8cdb8a6f4ced2eeff10ac96ea7b52db>@@
 .?AV<lambda_c95cdcc8ed7ab36646e90c1ce3a5ffde>@@
 .?AV<lambda_f2718d821d56c40349629e6f0a6f2226>@@
@@ -422,11 +422,11 @@ $tAUUPE
 .?AV?$_Func_impl_no_alloc@V<lambda_0088d02490873a7ab14b0c74d65c5fe9>@@_N$$V@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_2d4b9bd805c205933c366a2a96e134e0>@@XW4ELogLevel@@PEBDPEAX@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_44fa05ced2397b12e7cb91f2402b5ea0>@@XPEAVILighthouseDBListener@vortex@@@std@@
+.?AV?$_Func_impl_no_alloc@V<lambda_61efc32ad4b8f564b38e9b2a7f4439a5>@@PEAXPEBD@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_6ff2491101331d3b6b80f3dd1670e9e1>@@XPEAVILighthouseDBListener@vortex@@@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_964a3fa5f92718448580b0687711af46>@@XPEAVILighthouseDBListener@vortex@@@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_b4075912951e9099b7bdd3dd4d0c07a7>@@XPEAVILighthouseDBListener@vortex@@@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_b7bead9d7f5e4ba9f3f82c372d57656e>@@_N$$V@std@@
-.?AV?$_Func_impl_no_alloc@V<lambda_bbf946103424aa0c20851f8b580f73f5>@@PEAXPEBD@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_c8cdb8a6f4ced2eeff10ac96ea7b52db>@@_N$$V@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_c95cdcc8ed7ab36646e90c1ce3a5ffde>@@XW4ELogLevel@@PEBDPEAX@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_f2718d821d56c40349629e6f0a6f2226>@@XPEAVILighthouseDBListener@vortex@@@std@@
@@ -470,7 +470,7 @@ $tAUUPE
 .?AVCDepthAugmentedPassthrough@@
 .?AVCDisambiguatorFramer@vortex@@
 .?AVCDisambiguatorSyncOnBeam@vortex@@
-.?AVCDisambiguatorTDM@?A0xdd5c741a@vortex@@
+.?AVCDisambiguatorTDM@?A0x320be4b7@vortex@@
 .?AVCDynamicState@pb@lighthouse@@
 .?AVCFirmwareManifest@@
 .?AVCHandPoseLogic_IndexController@@
@@ -801,6 +801,7 @@ $tAUUPE
 00010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899
 00010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899"
 0123456789abcdef
+0a\v6<
 0x%08llx
 1.2.5
 1/2/4/8/16-bit only
@@ -870,7 +871,6 @@ $tAUUPE
 ??_7ios_base@std@@6B@
 ?UUUUUU
 ?Zero@Intrinsics@ST@@SA?BU12@XZ
-?_BADOFF@std@@3_JB
 ?_Decref@facet@locale@std@@UEAAPEAV_Facet_base@3@XZ
 ?_Fiopen@std@@YAPEAU_iobuf@@PEBDHH@Z
 ?_Fiopen@std@@YAPEAU_iobuf@@PEB_WHH@Z
@@ -1064,6 +1064,7 @@ Boy/Girl
 Buffer
 BufferView
 Byte size calculation and serialization were inconsistent.  This may indicate a bug in protocol buffers or it may be caused by concurrent modification of the message.
+C:\buildworker\steamvr_rel_hotfix_win64\build\src\drivers\lighthouse\Retail_lighthouse\win64\2017\driver_lighthouse.pdb
 CAnimResource
 CAudioEndpointVolumeCallback::CAudioEndpointVolumeCallback
 CAudioEndpointVolumeCallback::Register
@@ -3063,18 +3064,17 @@ byteLength
 byteOffset
 byteStride
 bytes
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcommon\animation\animresourcemanager.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcommon\openvrtools.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcommon\vrmailbox.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\logbuffer.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\threadwatchdog.cpp
-c:\buildslave\steamvr_rel_win64\build\src\drivers\lighthouse\Retail_lighthouse\win64\2017\driver_lighthouse.pdb
-c:\buildslave\steamvr_rel_win64\build\src\drivers\lighthouse\lighthousehmddriver.cpp
-c:\buildslave\steamvr_rel_win64\build\src\drivers\lighthouse\lighthouseserverdriverprovider.cpp
-c:\buildslave\steamvr_rel_win64\build\src\thirdparty\protobuf-2.6.1\src\google\protobuf\repeated_field.h
-c:\buildslave\steamvr_rel_win64\build\src\vortexlib\distortion.cpp
-c:\buildslave\steamvr_rel_win64\build\src\vortexlib\generated_proto_x64\lighthouse_debug.pb.cc
-c:\buildslave\steamvr_rel_win64\build\src\vortexlib\stereo_setup.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcommon\animation\animresourcemanager.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcommon\openvrtools.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcommon\vrmailbox.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\logbuffer.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\threadwatchdog.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\drivers\lighthouse\lighthousehmddriver.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\drivers\lighthouse\lighthouseserverdriverprovider.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\thirdparty\protobuf-2.6.1\src\google\protobuf\repeated_field.h
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vortexlib\distortion.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vortexlib\generated_proto_x64\lighthouse_debug.pb.cc
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vortexlib\stereo_setup.cpp
 cal_method
 calloc
 camera

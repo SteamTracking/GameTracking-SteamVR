@@ -51,6 +51,7 @@
 ?_Throw_C_error@std@@YAXH@Z
 ?_Xbad_function_call@std@@YAXXZ
 ?_Xlength_error@std@@YAXPEBD@Z
+C:\buildworker\steamvr_rel_hotfix_win64\build\src\vrserverhelper\Retail\win64\2017\vrserverhelper.pdb
 CloseHandle
 CoCreateGuid
 CoCreateInstance
@@ -158,7 +159,6 @@ api-ms-win-crt-stdio-l1-1-0.dll
 api-ms-win-crt-string-l1-1-0.dll
 bad allocation
 bad array new length
-c:\buildslave\steamvr_rel_win64\build\src\vrserverhelper\Retail\win64\2017\vrserverhelper.pdb
 exit
 free
 get_CurrentProfile failed: 0x%08lx\n

@@ -1,4 +1,4 @@
-var CLSTAMP = "11288001";
+var CLSTAMP = "11333158";
 (self.webpackChunkvrwebui = self.webpackChunkvrwebui || []).push([
   [458],
   {
@@ -763,6 +763,10 @@ var CLSTAMP = "11288001";
             (e[(e.IsDedicatedVRHeadset_Bool = 1058)] =
               "IsDedicatedVRHeadset_Bool"),
             (e[(e.HasEyeTracker_Bool = 1060)] = "HasEyeTracker_Bool"),
+            (e[(e.HWSurveyManufacturerName_String = 1063)] =
+              "HWSurveyManufacturerName_String"),
+            (e[(e.HWSurveyModelNumber_String = 1064)] =
+              "HWSurveyModelNumber_String"),
             (e[(e.ReportsTimeSinceVSync_Bool = 2e3)] =
               "ReportsTimeSinceVSync_Bool"),
             (e[(e.SecondsFromVsyncToPhotons_Float = 2001)] =
@@ -1262,4 +1266,4 @@ var CLSTAMP = "11288001";
         })(A || (A = {}));
     },
   },
-]); //# sourceMappingURL=file:///home/buildbot/buildslave/steamvr_rel_npm_vrwebui/build/public/runtime/resources/webinterface/dashboard/sourcemaps/chunk~1a88854fa.js.map
+]); //# sourceMappingURL=file:///home/buildbot/buildslave/steamvr_rel_hotfix_npm_vrwebui/build/public/runtime/resources/webinterface/dashboard/sourcemaps/chunk~1a88854fa.js.map

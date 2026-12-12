@@ -368,7 +368,6 @@ $0option $1;\n
 .?AV<lambda_2b6946a8720252ff5d48d62f7b228872>@@
 .?AV<lambda_2d123b72a81c3a08505f3763cbbd4b1f>@@
 .?AV<lambda_2d4b9bd805c205933c366a2a96e134e0>@@
-.?AV<lambda_30d0f29d2aa872ae28db230989e45d5d>@@
 .?AV<lambda_34f2e444be6b87859e7d70c75d276085>@@
 .?AV<lambda_34fefb42b515d6eacd9e2f709e8b040e>@@
 .?AV<lambda_365adaeade691c6cde68fb743fbb4d92>@@
@@ -376,7 +375,6 @@ $0option $1;\n
 .?AV<lambda_3c85195176cd3898300602a21806a937>@@
 .?AV<lambda_4382378447db82575f2f4d648d18aed5>@@
 .?AV<lambda_4424f60dc6272e432e2332fad7aeb9c5>@@
-.?AV<lambda_4a9b2774a285f4dfe924e0309f606eba>@@
 .?AV<lambda_54acbce8f80b2b8330d7ca8793104353>@@
 .?AV<lambda_550909bf484c0ab2d7ef9670fc9a24b0>@@
 .?AV<lambda_59b9cd8463f3ed1408b8a16cd649c36c>@@
@@ -395,6 +393,7 @@ $0option $1;\n
 .?AV<lambda_86d59099bd136058f579e2d0755eafaa>@@
 .?AV<lambda_8eb6c423c9f6696d67855e61dd6c4560>@@
 .?AV<lambda_8f0b5e86cb8c7eaac9b7ce3a7ea3e987>@@
+.?AV<lambda_8fe026fccbd7650646eec64146717fbe>@@
 .?AV<lambda_90fc3535dc7c0cc464257484bcfcd68b>@@
 .?AV<lambda_929ccfb98ae45cb471ca2ff43621385c>@@
 .?AV<lambda_97e897445855b5c257ab424cdd8c8578>@@
@@ -419,6 +418,7 @@ $0option $1;\n
 .?AV<lambda_ebfb3060989199463f5c1ef7bf995d6c>@@
 .?AV<lambda_ef6977c74465a2876672a374c84289d2>@@
 .?AV<lambda_f49b65d11ef2d167ad4f340ec140166d>@@
+.?AV<lambda_f5fc9b5fc5d1d38838b5f75ed7b75931>@@
 .?AV<lambda_f766ba2fe7f115e7e0195e573d627269>@@
 .?AV<lambda_f960a9807a457412c4e279036762f0c8>@@
 .?AV<lambda_fc516da81c825e807315d1c3a1bd8f7a>@@
@@ -454,7 +454,6 @@ $0option $1;\n
 .?AV?$_Func_impl_no_alloc@V<lambda_2b6946a8720252ff5d48d62f7b228872>@@XAEBVValue@Json@@@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_2d123b72a81c3a08505f3763cbbd4b1f>@@XAEBVValue@Json@@@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_2d4b9bd805c205933c366a2a96e134e0>@@XW4ELogLevel@@PEBDPEAX@std@@
-.?AV?$_Func_impl_no_alloc@V<lambda_30d0f29d2aa872ae28db230989e45d5d>@@PEAXPEBD@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_34f2e444be6b87859e7d70c75d276085>@@X$$V@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_34fefb42b515d6eacd9e2f709e8b040e>@@XAEBVValue@Json@@@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_365adaeade691c6cde68fb743fbb4d92>@@XAEBVValue@Json@@@std@@
@@ -462,7 +461,6 @@ $0option $1;\n
 .?AV?$_Func_impl_no_alloc@V<lambda_3c85195176cd3898300602a21806a937>@@XAEBVValue@Json@@@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_4382378447db82575f2f4d648d18aed5>@@X$$V@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_4424f60dc6272e432e2332fad7aeb9c5>@@XAEBVValue@Json@@@std@@
-.?AV?$_Func_impl_no_alloc@V<lambda_4a9b2774a285f4dfe924e0309f606eba>@@_NW4EVREye@vr@@W4EVRDistortionChannel@3@_NIPEBUDistortionCoordinate_t@3@PEAU53@@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_54acbce8f80b2b8330d7ca8793104353>@@XAEBVValue@Json@@@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_550909bf484c0ab2d7ef9670fc9a24b0>@@XAEBVValue@Json@@@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_59b9cd8463f3ed1408b8a16cd649c36c>@@XAEBVValue@Json@@@std@@
@@ -481,6 +479,7 @@ $0option $1;\n
 .?AV?$_Func_impl_no_alloc@V<lambda_86d59099bd136058f579e2d0755eafaa>@@XAEBVValue@Json@@@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_8eb6c423c9f6696d67855e61dd6c4560>@@XAEBVValue@Json@@@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_8f0b5e86cb8c7eaac9b7ce3a7ea3e987>@@XAEBVValue@Json@@@std@@
+.?AV?$_Func_impl_no_alloc@V<lambda_8fe026fccbd7650646eec64146717fbe>@@PEAXPEBD@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_90fc3535dc7c0cc464257484bcfcd68b>@@XAEBVValue@Json@@@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_929ccfb98ae45cb471ca2ff43621385c>@@XAEBVValue@Json@@@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_97e897445855b5c257ab424cdd8c8578>@@XAEBVValue@Json@@@std@@
@@ -505,6 +504,7 @@ $0option $1;\n
 .?AV?$_Func_impl_no_alloc@V<lambda_ebfb3060989199463f5c1ef7bf995d6c>@@XAEBVValue@Json@@@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_ef6977c74465a2876672a374c84289d2>@@XAEBVValue@Json@@@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_f49b65d11ef2d167ad4f340ec140166d>@@XAEBVValue@Json@@@std@@
+.?AV?$_Func_impl_no_alloc@V<lambda_f5fc9b5fc5d1d38838b5f75ed7b75931>@@_NW4EVREye@vr@@W4EVRDistortionChannel@3@_NIPEBUDistortionCoordinate_t@3@PEAU53@@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_f766ba2fe7f115e7e0195e573d627269>@@XAEBVValue@Json@@@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_f960a9807a457412c4e279036762f0c8>@@XAEBVValue@Json@@@std@@
 .?AV?$_Func_impl_no_alloc@V<lambda_fc516da81c825e807315d1c3a1bd8f7a>@@XAEBVValue@Json@@@std@@
@@ -969,8 +969,8 @@ $0option $1;\n
 .?AVProtoFloatVec@@
 .?AVReflection@protobuf@google@@
 .?AVRuntimeError@Json@@
-.?AVSceneInfo@?A0xf548fe22@vr@@
-.?AVSceneResult@?A0xf548fe22@vr@@
+.?AVSceneInfo@?A0x9cd388e8@vr@@
+.?AVSceneResult@?A0x9cd388e8@vr@@
 .?AVServiceDescriptorProto@protobuf@google@@
 .?AVServiceOptions@protobuf@google@@
 .?AVSourceCodeInfo@protobuf@google@@
@@ -1243,7 +1243,7 @@ $0option $1;\n
 1.5.26
 1/2/4/8/16-bit only
 123456789
-15:35:00
+17:45:12
 1e+9999
 3333
 3333UUUU
@@ -1261,6 +1261,7 @@ $0option $1;\n
 <unknown>
 ================================================================================================\n
 ====> Detected GPU deadlock.. breaking cycle: %llu\n
+?333?fff?33
 ??0?$basic_ios@DU?$char_traits@D@std@@@std@@IEAA@XZ
 ??0?$basic_iostream@DU?$char_traits@D@std@@@std@@QEAA@PEAV?$basic_streambuf@DU?$char_traits@D@std@@@1@@Z
 ??0?$basic_istream@DU?$char_traits@D@std@@@std@@QEAA@PEAV?$basic_streambuf@DU?$char_traits@D@std@@@1@_N@Z
@@ -1292,7 +1293,6 @@ $0option $1;\n
 ??_7codecvt_base@std@@6B@
 ??_7facet@locale@std@@6B@
 ??_7ios_base@std@@6B@
-?_BADOFF@std@@3_JB
 ?_Decref@facet@locale@std@@UEAAPEAV_Facet_base@3@XZ
 ?_Fiopen@std@@YAPEAU_iobuf@@PEBDHH@Z
 ?_Getcat@?$codecvt@DDU_Mbstatet@@@std@@SA_KPEAPEBVfacet@locale@2@PEBV42@@Z
@@ -1463,6 +1463,7 @@ BuildRenderLists ProcessMessages
 BuildRenderLists Top Level Access
 BuildRenderLists VisitNodes
 Byte size calculation and serialization were inconsistent.  This may indicate a bug in protocol buffers or it may be caused by concurrent modification of the message.
+C:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\Retail\win64\2017\vrcompositor.pdb
 CAudioEndpointVolumeCallback::CAudioEndpointVolumeCallback
 CAudioEndpointVolumeCallback::Register
 CD3D11VRRenderer::CreateGPUSemaphore - Failed to allocate  semaphore handle\n
@@ -2054,6 +2055,7 @@ Dashboard Gaussian Blur V
 Dashboard View (Mirror Overlay)
 Dashboard tutorial requested\n
 Debug lines
+Dec 10 2026
 DefWindowProcW
 Default value for an enum field must be an identifier.
 DeleteCriticalSection
@@ -2094,6 +2096,7 @@ DistortMesh
 DistortMeshLayeredNoDistort
 DistortMeshSimple
 DistortQuad
+Distortion mesh resolution %d is too high, clamping to %d
 DistortionMeshConstantBuffer
 DoNotDisturb
 Done initializing CGraphicsDevice resources\n
@@ -3150,7 +3153,6 @@ Not starting vrserver for background app (121)
 Not writing %s because the texture was null
 Note that enum values use C++ scoping rules, meaning that enum values are siblings of their type, not children of it.  Therefore, "
 Notification mailbox init failed with %d\n
-Nov 30 2026
 Numbers starting with leading zero must be in octal.
 NvAPI
 NvAPI DisplayModes:
@@ -3398,6 +3400,8 @@ Prop_Firmware_ProgrammingTarget_String
 Prop_Firmware_RemindUpdate_Bool
 Prop_Firmware_UpdateAvailable_Bool
 Prop_GraphicsAdapterLuid_Uint64
+Prop_HWSurveyManufacturerName_String
+Prop_HWSurveyModelNumber_String
 Prop_HardwareRevision_String
 Prop_HardwareRevision_Uint64
 Prop_HasCameraComponent_Bool
@@ -5543,95 +5547,94 @@ brush-radius
 buffer error
 bulgarian
 bytes
-c:\buildslave\steamvr_rel_win64\build\src\common\generated_proto_x64\steammessages_unified_base.steamclient.pb.cc
-c:\buildslave\steamvr_rel_win64\build\src\common\generated_proto_x64\vr_messages.pb.cc
-c:\buildslave\steamvr_rel_win64\build\src\common\generated_proto_x64\vr_vrlink.pb.cc
-c:\buildslave\steamvr_rel_win64\build\src\common\generated_proto_x64\vrshared_base.pb.cc
-c:\buildslave\steamvr_rel_win64\build\src\common\generated_proto_x64\vrshared_dashboardrequest.pb.cc
-c:\buildslave\steamvr_rel_win64\build\src\common\generated_proto_x64\vrshared_pathproperties.pb.cc
-c:\buildslave\steamvr_rel_win64\build\src\common\generated_proto_x64\vrshared_vrgamepadui_action.pb.cc
-c:\buildslave\steamvr_rel_win64\build\src\common\generated_proto_x64\vrshared_vrgamepadui_common.pb.cc
-c:\buildslave\steamvr_rel_win64\build\src\common\generated_proto_x64\vrshared_vrgamepadui_icon.pb.cc
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcommon\drivermanager.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcommon\gputiming_d3d11.cpp:273
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcommon\nvopticalflow.cpp:195
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcommon\openvr_internal.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcommon\remoteperfstats.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcommon\vrkeyboard.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcommon\vrmailbox.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcommon\vrrenderer\d3d11renderer.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcommon\vrrenderer\ivrrenderer.h
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcommon\vrsystem.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcommon\vrsystemlayersharedstate.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcommon\vrsystemlayersharedstate.h
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\ipcpipe.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\ipcwin32.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\logbuffer.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\strtools_public.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\threadtools.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\threadwatchdog.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\vrcrash.cpp
-c:\buildslave\steamvr_rel_win64\build\src\common\vrcore\src\vripcsharedstate.cpp
-c:\buildslave\steamvr_rel_win64\build\src\facet\src\panelmask.cpp
-c:\buildslave\steamvr_rel_win64\build\src\thirdparty\protobuf-2.6.1\src\google\protobuf\repeated_field.h
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\Retail\win64\2017\vrcompositor.pdb
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\framemanager.cpp
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\geometry.cpp
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\graphicsdevice.cpp
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\graphicsdevice.cpp:10704
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\graphicsdevice.cpp:10915
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\graphicsdevice.cpp:11128
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\graphicsdevice.cpp:11434
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\graphicsdevice.cpp:11600
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\graphicsdevice.cpp:12676
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\graphicsdevice.cpp:14763
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\graphicsdevice.cpp:14773
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\graphicsdevice.cpp:14924
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\graphicsdevice.cpp:15581
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\graphicsdevice.cpp:15606
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\graphicsdevice.cpp:15775
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\graphicsdevice.cpp:21134
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\graphicsdevice.cpp:22346
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\graphicsdevice.cpp:23048
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\graphicsdevice.cpp:24051
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\graphicsdevice.cpp:24347
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\graphicsdevice.cpp:4734
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\graphicsdevice.cpp:5640
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\graphicsdevice.cpp:5652
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\graphicsdevice.cpp:6455
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\graphicsdevice.cpp:668
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\graphicsdevice.cpp:8572
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\graphicsdevice.cpp:8680
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\graphicsdevice.cpp:9381
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\lasermouse.cpp
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\newframehandler.cpp:430
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\newframehandler.cpp:480
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\rendererutils.cpp
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\scenegraph.cpp
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\scenegraphrenderer.cpp
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\scenegraphrenderer.cpp:1014
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\scenegraphrenderer.cpp:1125
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\scenegraphrenderer.cpp:1180
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\simpledraw.cpp
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\standaloneoverlays.cpp
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\standaloneoverlays.cpp:37
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\systemlayer.cpp
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\systemlayer.cpp:1018
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\systemlayer.cpp:1956
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\trackeddevicerenderer.cpp:33
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\trackeddevicerenderer.cpp:334
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\vrcompositor.cpp:1118
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\vrcompositor.cpp:1368
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\vrcompositor.cpp:1378
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\vrcompositor.cpp:1481
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\vrcompositor.cpp:1750
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\vrcompositor.cpp:2031
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\vrcompositor.cpp:259
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\vrcompositor.cpp:470
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\vrcompositor.cpp:6019
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\vrcompositor.cpp:860
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\vrmotionvectors.cpp
-c:\buildslave\steamvr_rel_win64\build\src\vrcompositor\vrmotionvectors.cpp:2188
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\generated_proto_x64\steammessages_unified_base.steamclient.pb.cc
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\generated_proto_x64\vr_messages.pb.cc
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\generated_proto_x64\vr_vrlink.pb.cc
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\generated_proto_x64\vrshared_base.pb.cc
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\generated_proto_x64\vrshared_dashboardrequest.pb.cc
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\generated_proto_x64\vrshared_pathproperties.pb.cc
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\generated_proto_x64\vrshared_vrgamepadui_action.pb.cc
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\generated_proto_x64\vrshared_vrgamepadui_common.pb.cc
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\generated_proto_x64\vrshared_vrgamepadui_icon.pb.cc
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcommon\drivermanager.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcommon\gputiming_d3d11.cpp:273
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcommon\nvopticalflow.cpp:195
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcommon\openvr_internal.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcommon\remoteperfstats.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcommon\vrkeyboard.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcommon\vrmailbox.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcommon\vrrenderer\d3d11renderer.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcommon\vrrenderer\ivrrenderer.h
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcommon\vrsystem.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcommon\vrsystemlayersharedstate.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcommon\vrsystemlayersharedstate.h
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\ipcpipe.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\ipcwin32.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\logbuffer.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\strtools_public.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\threadtools.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\threadwatchdog.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\vrcrash.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\common\vrcore\src\vripcsharedstate.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\facet\src\panelmask.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\thirdparty\protobuf-2.6.1\src\google\protobuf\repeated_field.h
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\framemanager.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\geometry.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\graphicsdevice.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\graphicsdevice.cpp:10714
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\graphicsdevice.cpp:10925
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\graphicsdevice.cpp:11138
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\graphicsdevice.cpp:11444
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\graphicsdevice.cpp:11610
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\graphicsdevice.cpp:12686
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\graphicsdevice.cpp:14773
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\graphicsdevice.cpp:14783
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\graphicsdevice.cpp:14934
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\graphicsdevice.cpp:15591
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\graphicsdevice.cpp:15616
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\graphicsdevice.cpp:15785
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\graphicsdevice.cpp:21144
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\graphicsdevice.cpp:22356
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\graphicsdevice.cpp:23058
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\graphicsdevice.cpp:24061
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\graphicsdevice.cpp:24357
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\graphicsdevice.cpp:4742
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\graphicsdevice.cpp:5648
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\graphicsdevice.cpp:5660
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\graphicsdevice.cpp:6463
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\graphicsdevice.cpp:668
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\graphicsdevice.cpp:8580
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\graphicsdevice.cpp:8688
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\graphicsdevice.cpp:9391
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\lasermouse.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\newframehandler.cpp:430
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\newframehandler.cpp:480
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\rendererutils.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\scenegraph.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\scenegraphrenderer.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\scenegraphrenderer.cpp:1014
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\scenegraphrenderer.cpp:1125
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\scenegraphrenderer.cpp:1180
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\simpledraw.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\standaloneoverlays.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\standaloneoverlays.cpp:37
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\systemlayer.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\systemlayer.cpp:1018
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\systemlayer.cpp:1956
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\trackeddevicerenderer.cpp:33
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\trackeddevicerenderer.cpp:334
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\vrcompositor.cpp:1118
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\vrcompositor.cpp:1368
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\vrcompositor.cpp:1378
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\vrcompositor.cpp:1481
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\vrcompositor.cpp:1750
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\vrcompositor.cpp:2031
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\vrcompositor.cpp:259
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\vrcompositor.cpp:470
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\vrcompositor.cpp:6019
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\vrcompositor.cpp:860
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\vrmotionvectors.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\vrcompositor\vrmotionvectors.cpp:2188
 cached.last.poseIsValid
 callout-transform
 camera

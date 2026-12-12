@@ -60,15 +60,15 @@
 .?AVApiLayerInterface@@
 .?AVCharReader@Json@@
 .?AVCharReaderBuilder@Json@@
-.?AVDebugUtilsLogRecorder@?A0x5a548dd3@@
-.?AVDebuggerLoaderLogRecorder@?A0x5a548dd3@@
+.?AVDebugUtilsLogRecorder@?A0x8ea376b8@@
+.?AVDebuggerLoaderLogRecorder@?A0x8ea376b8@@
 .?AVException@Json@@
 .?AVFactory@CharReader@Json@@
 .?AVImpl@CharReader@Json@@
 .?AVLoaderInstance@@
 .?AVLoaderLogRecorder@@
 .?AVLogicError@Json@@
-.?AVOstreamLoaderLogRecorder@?A0x5a548dd3@@
+.?AVOstreamLoaderLogRecorder@?A0x8ea376b8@@
 .?AVOurCharReader@Json@@
 .?AVOurImpl@OurCharReader@Json@@
 .?AVRuntimeError@Json@@
@@ -152,7 +152,6 @@
 ??Bid@locale@std@@QEAA_KXZ
 ??_7?$basic_ios@DU?$char_traits@D@std@@@std@@6B@
 ??_7ios_base@std@@6B@
-?_BADOFF@std@@3_JB
 ?_Fiopen@std@@YAPEAU_iobuf@@PEBDHH@Z
 ?_Getcat@?$codecvt@DDU_Mbstatet@@@std@@SA_KPEAPEBVfacet@locale@2@PEBV42@@Z
 ?_Getgloballocale@locale@std@@CAPEAV_Locimp@12@XZ
@@ -164,6 +163,7 @@
 ?_Pninc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAPEADXZ
 ?_Throw_C_error@std@@YAXH@Z
 ?_Unlock@?$basic_streambuf@DU?$char_traits@D@std@@@std@@UEAAXXZ
+?_Xbad_alloc@std@@YAXXZ
 ?_Xlength_error@std@@YAXPEBD@Z
 ?_Xout_of_range@std@@YAXPEBD@Z
 ?always_noconv@codecvt_base@std@@QEBA_NXZ
@@ -205,6 +205,7 @@ ApiLayerManifestFile::FindManifestFiles - unknown manifest file requested
 Bad escape sequence in string
 Bad unicode escape sequence in string: four digits expected.
 Bad unicode escape sequence in string: hexadecimal digit expected.
+C:\buildworker\steamvr_rel_hotfix_win64\build\src\thirdparty\openxr\loader\Retail\win64\2017\openxr_loader.pdb
 CloseHandle
 Completed loader terminator
 Completed loader trampoline
@@ -286,6 +287,7 @@ OpenXR-Loader
 OutputDebugStringA
 PERF
 QueryPerformanceCounter
+RSDS.hG\n
 ReadLayerDataFilesInRegistry - failed to read registry location 
 ReadRuntimeDataFilesInRegistry - failed to open registry key 
 ReadRuntimeDataFilesInRegistry - failed to read registry value 
@@ -389,7 +391,6 @@ _cexit
 _configure_narrow_argv
 _crt_atexit
 _dtest
-_errno
 _execute_onexit_table
 _finite
 _fseeki64
@@ -398,7 +399,6 @@ _initialize_narrow_environment
 _initialize_onexit_table
 _initterm
 _initterm_e
-_invalid_parameter_noinfo
 _invalid_parameter_noinfo_noreturn
 _isnan
 _lock_file
@@ -427,7 +427,7 @@ assert json failed
 bad allocation
 bad array new length
 bad cast
-c:\buildslave\steamvr_rel_win64\build\src\thirdparty\openxr\loader\Retail\win64\2017\openxr_loader.pdb
+c'Q)M5
 collectComments
 deque<T> too long
 description
@@ -452,6 +452,7 @@ fgetpos
 file_format_version
 flags must be 0.
 fputc
+fread
 free
 fsetpos
 functions

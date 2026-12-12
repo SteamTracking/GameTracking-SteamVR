@@ -304,6 +304,7 @@ Bad dynamic_cast!
 Bad escape sequence in string
 Bad unicode escape sequence in string: four digits expected.
 Bad unicode escape sequence in string: hexadecimal digit expected.
+C:\buildworker\steamvr_rel_hotfix_win32\build\src\vrpathreg\Retail\win32\2017\vrpathreg.pdb
 Cannot search for empty driver name\n
 ChangeTimerQueueTimer
 CloseHandle
@@ -592,7 +593,8 @@ __pascal
 __ptr64
 __restrict
 __stdcall
-__swift
+__swift_1
+__swift_2
 __thiscall
 __unaligned
 __vectorcall
@@ -639,6 +641,7 @@ aDJ=
 abcdefghijklmnopqrstuvwxyz
 acos
 activateOtherDriversWhenEnabled
+adddriver
 additional six characters expected to parse unicode surrogate pair.
 address family not supported
 address in use
@@ -668,7 +671,6 @@ bad function call
 bad locale name
 bad message
 broken pipe
-c:\buildslave\steamvr_rel_win32\build\src\vrpathreg\Retail\win32\2017\vrpathreg.pdb
 ceil
 collectComments
 commentStyle
@@ -807,6 +809,7 @@ r7Yr7=
 read only file system
 redirectsDisplay
 rejectDupKeys
+removedriver
 removedriverswithname
 resource deadlock would occur
 resource unavailable try again
@@ -814,6 +817,11 @@ resourceOnly
 restrict(
 result out of range
 runtime
+setconfig
+setlog
+setruntime
+setthis
+show
 showEnableInSettings
 sinh
 snan)

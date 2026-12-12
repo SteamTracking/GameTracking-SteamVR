@@ -824,6 +824,10 @@ var CLSTAMP = "steamdb";
             (_[(_.IsDedicatedVRHeadset_Bool = 1058)] =
               "IsDedicatedVRHeadset_Bool"),
             (_[(_.HasEyeTracker_Bool = 1060)] = "HasEyeTracker_Bool"),
+            (_[(_.HWSurveyManufacturerName_String = 1063)] =
+              "HWSurveyManufacturerName_String"),
+            (_[(_.HWSurveyModelNumber_String = 1064)] =
+              "HWSurveyModelNumber_String"),
             (_[(_.ReportsTimeSinceVSync_Bool = 2e3)] =
               "ReportsTimeSinceVSync_Bool"),
             (_[(_.SecondsFromVsyncToPhotons_Float = 2001)] =

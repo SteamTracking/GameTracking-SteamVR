@@ -205,7 +205,6 @@
 ??_7codecvt_base@std@@6B@
 ??_7facet@locale@std@@6B@
 ??_7ios_base@std@@6B@
-?_BADOFF@std@@3_JB
 ?_Decref@facet@locale@std@@UAEPAV_Facet_base@3@XZ
 ?_Getcat@?$ctype@D@std@@SAIPAPBVfacet@locale@2@PBV42@@Z
 ?_Getcoll@_Locinfo@std@@QBE?AU_Collvec@@XZ
@@ -289,6 +288,7 @@ Bluetooth Link shutdown (%.2f seconds)\n
 Bluetooth Link was not able to start. (Status: %d, Error %s)\n
 Bluetooth service shutdown.\n
 Bootloader Mode
+C:\buildworker\steamvr_rel_hotfix_win32\build\src\vivelinklib\Retail\win32\2017\vivelinklib.pdb
 CHARS -S %4.4X -E %4.4X
 CMD=BASE_STATION_BS_BLE_FOTA
 CMD=BASE_STATION_BS_MCU_FOTA
@@ -720,7 +720,6 @@ bin_file
 blank
 bootloader
 buffer error
-c:\buildslave\steamvr_rel_win32\build\src\vivelinklib\Retail\win32\2017\vivelinklib.pdb
 calloc
 ceil
 cntrl

@@ -5710,19 +5710,8 @@ var CLSTAMP = "steamdb";
       const _ = (0, _._)(() =>
         _._.m_bRoomViewMonochrome
           ? _.createElement(_._, {
-              name: "/settings/camera/monochromeTintHue",
-              min: 0,
-              max: 1,
-              detents: [0.67],
+              nameHue: "/settings/camera/monochromeTintHue",
               label: (0, _._)("#Settings_Camera_Color_Tint"),
-              valueStyleVariant: _._.OnHandle,
-              renderValue: (_) => {
-                var _;
-                return null !== (_ = null == _ ? void 0 : _.toFixed(2)) &&
-                  void 0 !== _
-                  ? _
-                  : "-";
-              },
             })
           : null,
       );
@@ -5825,10 +5814,33 @@ var CLSTAMP = "steamdb";
       let _ = class extends _._ {
         constructor(_) {
           super(_),
+            (this.m_bPageEnabledRoomView = !1),
             (this.state = {
               cameraRateValue: this.fetchCameraRate(),
               showCameraTest: !1,
             });
+        }
+        componentDidMount() {
+          this.props.active && this.onPageShown();
+        }
+        componentDidUpdate(_) {
+          this.props.active && !_.active
+            ? this.onPageShown()
+            : !this.props.active && _.active && this.onPageHidden();
+        }
+        componentWillUnmount() {
+          this.onPageHidden();
+        }
+        onPageShown() {
+          (null === VRHTML || void 0 === VRHTML
+            ? void 0
+            : VRHTML.IsSteamFrame()) &&
+            !_._.roomViewEnabled &&
+            ((0, _._)(!0), (this.m_bPageEnabledRoomView = !0));
+        }
+        onPageHidden() {
+          this.m_bPageEnabledRoomView &&
+            ((0, _._)(!1), (this.m_bPageEnabledRoomView = !1));
         }
         cameraEnabled() {
           return _._.settings.get(_._);
@@ -7429,7 +7441,7 @@ var CLSTAMP = "steamdb";
           }),
           _.createElement(_._, {
             label: (0, _._)("#Settings_VersionInfo_WebpackBuildTime"),
-            value: new Date(1796081291e3).toLocaleString() + "",
+            value: new Date(1796953147e3).toLocaleString() + "",
           }),
           _.createElement(_._, {
             label: (0, _._)("#Settings_VersionInfo_SteamVRHmdTrackingInfo"),
@@ -15853,6 +15865,8 @@ var CLSTAMP = "steamdb";
           };
         }
         onSliderChanged(_) {
+          this.props.nameHue &&
+            _._.SetSettingsValue(this.props.nameHue, _ > 360 ? -1 : _ / 360);
           let _ = [255, 255, 255];
           if (
             (_ <= 360 && (_ = _.HSLToRGB(_, 1, 0.5).map((_) => 255 * _)),
@@ -15877,18 +15891,24 @@ var CLSTAMP = "steamdb";
               });
         }
         render() {
-          let _, _, _;
-          this.props.nameR && this.props.nameG && this.props.nameB
-            ? ((_ = _._.settings.get(this.props.nameR)),
-              (_ = _._.settings.get(this.props.nameG)),
-              (_ = _._.settings.get(this.props.nameB)))
-            : this.props.value &&
-              ((_ = this.props.value._),
-              (_ = this.props.value._),
-              (_ = this.props.value._));
-          const _ = _.RGBtoHueLuminance(_, _, _),
-            _ = 360 / (1 - _.WHITE_SIZE_PERCENT),
+          const _ = 360 / (1 - _.WHITE_SIZE_PERCENT);
+          let _;
+          if (this.props.nameHue) {
+            const _ = _._.settings.get(this.props.nameHue);
+            _ = _ < 0 ? _ : 360 * Math.min(_, 1);
+          } else {
+            let _, _, _;
+            this.props.nameR && this.props.nameG && this.props.nameB
+              ? ((_ = _._.settings.get(this.props.nameR)),
+                (_ = _._.settings.get(this.props.nameG)),
+                (_ = _._.settings.get(this.props.nameB)))
+              : this.props.value &&
+                ((_ = this.props.value._),
+                (_ = this.props.value._),
+                (_ = this.props.value._));
+            const _ = _.RGBtoHueLuminance(_, _, _);
             _ = 255 == _ && 255 == _ && 255 == _ ? _ : _.hue;
+          }
           return _.createElement(_, {
             additionalClassName: "Hue",
             label: this.props.label,
@@ -33229,9 +33249,6 @@ var CLSTAMP = "steamdb";
                     componentProps: {
                       inputFocus: {
                         steamInputAppID: _.bStreamingClient ? _._ : _.appid,
-                        vrClientPID: _.bStreamingClient
-                          ? _.unClientPID
-                          : void 0,
                       },
                     },
                   }),

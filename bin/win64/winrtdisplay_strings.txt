@@ -101,6 +101,7 @@
 ?_Xlength_error@std@@YAXPEBD@Z
 ASSERT: "%s" at %s:%d.\n
 C++/WinRT version:1.0.190111.3
+C:\buildworker\steamvr_rel_hotfix_win64\build\src\winrtdisplay\Retail\win64\2017\winrtdisplay.pdb
 CWinRTDisplay::GetDisplayModes
 CWinRTDisplay::SetDisplayMode
 CloseHandle
@@ -215,8 +216,7 @@ api-ms-win-crt-stdio-l1-1-0.dll
 api-ms-win-crt-string-l1-1-0.dll
 bad allocation
 bad array new length
-c:\buildslave\steamvr_rel_win64\build\src\winrtdisplay\Retail\win64\2017\winrtdisplay.pdb
-c:\buildslave\steamvr_rel_win64\build\src\winrtdisplay\src\winrtdisplay.cpp
+c:\buildworker\steamvr_rel_hotfix_win64\build\src\winrtdisplay\src\winrtdisplay.cpp
 d3d11.dll
 dxgi.dll
 free
